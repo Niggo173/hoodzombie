@@ -1,0 +1,48 @@
+---
+import type { Locale } from '../content/types';
+import { t, dateLabel } from '../i18n';
+import { pageUrl, project } from '../config';
+import { features } from '../content/features';
+import { news } from '../content/project';
+import Artwork from './Artwork.astro';
+import Wordmark from './Wordmark.astro';
+import Icon from './Icon.astro';
+const { lang } = Astro.props as { lang: Locale };
+---
+<section class="hero" aria-labelledby="hero-title">
+  <div class="hero-art"><Artwork eager alt={t(lang,'KI-generierte Nightfall-Konzeptgrafik: Helikopter über einer brennenden, von Zombies überlaufenen Stadt.','AI-generated Nightfall concept art: a helicopter above a burning city overrun by zombies.')}/><span class="hero-art-origin">NIGHTFALL · {t(lang,'KI-KONZEPTGRAFIK','AI CONCEPT ART')}</span></div>
+  <div class="hero-shade"></div>
+  <div class="atmosphere" aria-hidden="true"><i/><i/><i/><i/><i/><i/><i/><i/></div>
+  <div class="hero-topline"><span><span class="crosshair">+</span> MINECRAFT JAVA EDITION <span class="dim">/</span> CO-OP SURVIVAL</span><span class="hero-edition">NIGHTFALL <span class="dim">—</span> 01</span></div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <p class="eyebrow hero-kicker"><span class="dash"/>{t(lang, 'Die Welt hat sich verändert.', 'The world has changed.')}</p>
+      <h1 id="hero-title"><Wordmark large/></h1>
+      <p class="hero-slogan">{t(lang, 'Überleben ist erst', 'Survival is only')}<br/><span>{t(lang, 'der Anfang.', 'the beginning.')}</span></p>
+      <p class="hero-description">{t(lang,'Verlassene Städte. Neue Verbündete. Eine Welt, die nichts verzeiht. Holt sie euch zurück — gemeinsam.','Abandoned cities. New allies. A world that forgives nothing. Take it back — together.')}</p>
+      <div class="hero-actions"><a class="button primary" href={pageUrl(lang, 'game')}>{t(lang,'Die Welt entdecken','Discover the world')}<Icon/></a><a class="text-link" href={pageUrl(lang,'wiki')}><Icon name="book" size={18}/>{t(lang,'Zum Feldhandbuch','Open the field guide')}<span>↗</span></a></div>
+      <p class="hero-private"><span class="status-dot"/>{t(lang, 'Privates Projekt. Überleben auf Einladung.', 'Private project. Survival by invitation.')}</p>
+    </div>
+  </div>
+  <div class="hero-bottom"><a href="#world" class="scroll-hint"><span class="scroll-line"/>{t(lang,'WEITER INS UNBEKANNTE','INTO THE UNKNOWN')}<Icon name="down" size={15}/></a><span class="art-label">{t(lang,'KI-generierte Konzeptgrafik · keine Spielaufnahme','AI-generated concept art · not gameplay footage')}</span><a href={pageUrl(lang,'server')} class="hero-status"><span class="status-dot"/>{t(lang,'Private Spielgruppe','Private player group')}<Icon name="chevron" size={14}/></a></div>
+</section>
+<section id="world" class="intro-section section wrap">
+  <div class="section-heading"><p class="eyebrow"><span class="accent">01 /</span> {t(lang,'WILLKOMMEN NACH DEM ENDE','WELCOME TO THE AFTERMATH')}</p><span class="micro-label">SURVIVE. BUILD. RECLAIM.</span></div>
+  <div class="intro-grid"><h2>{t(lang,'Die Zivilisation ist gefallen.','Civilisation has fallen.')}<br/><span class="muted">{t(lang,'Wir noch nicht.','We haven’t.')}</span></h2><div class="intro-copy"><p class="lead">{t(lang,'Die Straßen gehören den Toten. Was ihr daraus macht, gehört euch.','The streets belong to the dead. What comes next belongs to you.')}</p><p>{t(lang,'HoodZombie verbindet die Freiheit von Minecraft mit einer rauen Zombieapokalypse: Beute sichern, eine Basis errichten und mit eurem Team über den nächsten Tag hinausdenken. Ein unabhängiges Survival-Projekt für einen privaten Freundeskreis.','HoodZombie brings Minecraft’s freedom into a harsh zombie apocalypse: secure supplies, build a base and help your team plan beyond the next day. An independent survival project for a private group of friends.')}</p><a class="text-link" href={pageUrl(lang,'about')}>{t(lang,'Die Geschichte hinter dem Projekt','The story behind the project')}<Icon size={18}/></a></div></div>
+  <div class="survival-pillars">{[
+    ['01',t(lang,'Jeder Ausflug zählt.','Every run matters.'),t(lang,'Lies die Straßen. Sichere Vorräte. Kenne deinen Rückweg.','Read the streets. Secure supplies. Know your way back.')],
+    ['02',t(lang,'Deine Basis bleibt.','Your base endures.'),t(lang,'Baue einen Rückzugsort, der mehr als eine Nacht übersteht.','Build a refuge that can survive more than a single night.')],
+    ['03',t(lang,'Niemand überlebt allein.','Nobody survives alone.'),t(lang,'Teilt Ausrüstung, Aufgaben und das Risiko.','Share equipment, responsibilities and the risk.')],
+  ].map(([n,title,copy]) => <div><span class="pillar-number">{n}</span><h3>{title}</h3><p>{copy}</p></div>)}</div>
+</section>
+<section class="world-spotlight">
+  <div class="spotlight-image"><Artwork name="outbreak" alt={t(lang,'KI-generierte Outbreak-Konzeptgrafik einer verlassenen Stadt im Sonnenuntergang.','AI-generated Outbreak concept art of an abandoned city at sunset.')}/><span class="image-caption">OUTBREAK / {t(lang,'KI-KONZEPTGRAFIK','AI CONCEPT ART')}</span></div>
+  <div class="spotlight-copy"><p class="eyebrow"><span class="accent">02 /</span> {t(lang,'DIE WELT DRAUSSEN','THE WORLD OUTSIDE')}</p><h2>{t(lang,'Kein sicherer Weg.','No safe route.')}<br/>{t(lang,'Nur dein nächster.','Only your next one.')}</h2><p>{t(lang,'Horden machen aus jeder Straße eine Entscheidung. Zwischen überwucherten Ruinen und knappen Vorräten zählt Vorbereitung mehr als Mut.','Hordes turn every street into a decision. Among overgrown ruins and dwindling supplies, preparation matters more than courage.')}</p><a class="text-link" href={pageUrl(lang,'features')}>{t(lang,'Die Spielmechaniken kennenlernen','Explore the game systems')}<Icon/></a></div>
+</section>
+<section class="section wrap feature-overview">
+  <div class="section-heading"><div><p class="eyebrow"><span class="accent">03 /</span> {t(lang,'DEIN PLAN FÜR MORGEN','YOUR PLAN FOR TOMORROW')}</p><h2>{t(lang,'Mehr als die nächste Nacht.','Beyond the next night.')}</h2></div><a class="text-link" href={pageUrl(lang,'features')}>{t(lang,'Alle Features','All features')}<Icon/></a></div>
+  <div class="feature-list">{features.filter(f=>f.status !== 'planned').slice(0,6).map((feature,i) => <a href={pageUrl(lang,`features#${feature.id}`)} class="feature-row"><span class="row-index">{String(i+1).padStart(2,'0')}</span><h3>{feature.title[lang]}</h3><p>{feature.summary[lang]}</p><Icon/></a>)}</div>
+  <p class="source-note">{t(lang,'Die Features beschreiben den freigegebenen Gameplaystand 0.9.2 mit migration.1. Die vollständige Integration in Launcher 0.5.1 ist noch in Entwicklung.','Features describe approved gameplay 0.9.2 with migration.1. Full integration into launcher 0.5.1 is still in development.')}</p>
+</section>
+<section class="launcher-band"><div class="wrap launcher-band-inner"><div><p class="eyebrow"><Icon name="monitor" size={17}/> HOODZOMBIE LAUNCHER</p><h2>{t(lang,'Dein Weg zurück.','Your way back.')}</h2><p>{t(lang,'Eine eigene Instanz. Geprüfte Dateien. Dein persönliches Setup. Der Windows-Launcher entsteht für unsere eingeladene Spielgruppe.','A dedicated instance. Verified files. Your personal setup. Our Windows launcher is being built for invited players.')}</p></div><div class="launcher-band-action"><span class="version-tag">v{project.launcherVersion} / {t(lang,'LOKALER STAND','LOCAL BUILD')}</span><a class="button primary" href={pageUrl(lang,'launcher')}>{t(lang,'Launcher kennenlernen','Explore the launcher')}<Icon/></a><small>{t(lang,'Noch kein öffentlicher Download.','No public download yet.')}</small></div></div></section>
+<section class="section wrap latest-news"><div class="section-heading"><div><p class="eyebrow"><span class="accent">04 /</span> {t(lang,'AUS DER ENTWICKLUNG','FROM DEVELOPMENT')}</p><h2>{t(lang,'Lagebericht.','Situation report.')}</h2></div><a class="text-link" href={pageUrl(lang,'news')}>{t(lang,'Alle Meldungen','All updates')}<Icon/></a></div><div class="news-grid">{news.slice(0,3).map((item,i)=><article class="news-card"><a class="news-image" href={pageUrl(lang,`news/${item.id}`)} tabindex="-1" aria-hidden="true"><Artwork name={item.art} sizes="(max-width: 700px) 100vw, 33vw"/><span class="image-number">0{i+1}</span></a><div class="news-meta"><span>{item.category === 'launcher' ? 'LAUNCHER' : t(lang,'ENTWICKLUNG','DEVELOPMENT')}</span><time datetime={item.date}>{dateLabel(item.date,lang)}</time></div><h3><a href={pageUrl(lang,`news/${item.id}`)}>{item.title[lang]}</a></h3><p>{item.summary[lang]}</p><a class="text-link" href={pageUrl(lang,`news/${item.id}`)}>{t(lang,'Bericht lesen','Read report')}<Icon size={17}/></a></article>)}</div></section>

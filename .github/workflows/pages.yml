@@ -1,0 +1,56 @@
+name: Reviewed website publication
+on:
+  workflow_dispatch:
+    inputs:
+      confirmation:
+        description: 'Owner approval: enter PUBLISH after reviewing the exact website-only repository'
+        required: true
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: hoodzombie-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: inputs.confirmation == 'PUBLISH' && vars.PUBLICATION_APPROVED == 'true'
+    runs-on: ubuntu-latest
+    env:
+      HOODZOMBIE_OPERATOR_NAME: ${{ secrets.HOODZOMBIE_OPERATOR_NAME }}
+      HOODZOMBIE_OPERATOR_ADDRESS: ${{ secrets.HOODZOMBIE_OPERATOR_ADDRESS }}
+      HOODZOMBIE_OPERATOR_EMAIL: ${{ secrets.HOODZOMBIE_OPERATOR_EMAIL }}
+    steps:
+      - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7.2.0
+        with:
+          node-version: '24'
+          cache: npm
+      - run: npm ci --no-audit
+      - run: node tools/check-publication.mjs
+      - run: npm run check
+      - run: npm run build:pages
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+          BASE_PATH: ${{ vars.BASE_PATH }}
+          ALLOW_INDEXING: ${{ vars.ALLOW_INDEXING || 'false' }}
+      - run: npm test
+        env:
+          TEST_BUILD_DIR: dist-pages
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist-pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy reviewed website build
+        id: deployment
+        uses: actions/deploy-pages@v4

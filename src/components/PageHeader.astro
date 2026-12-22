@@ -1,0 +1,11 @@
+---
+import { t } from '../i18n';
+import { pageUrl } from '../config';
+import type { Locale } from '../content/types';
+import Artwork from './Artwork.astro';
+const { lang, title, description, eyebrow, art = false } = Astro.props as { lang: Locale; title: string; description?: string; eyebrow?: string; art?: boolean };
+---
+<header class:list={['page-heading', { 'page-heading-art': art }]}>
+  {art && <div class="page-heading-image"><Artwork eager/><div/></div>}
+  <div class="wrap"><div class="breadcrumbs"><a href={pageUrl(lang)}>{t(lang,'Startseite','Home')}</a><span>/</span><span>{title}</span></div><p class="eyebrow"><span class="crosshair">+</span> {eyebrow || 'HOODZOMBIE / FIELD NOTES'}</p><h1>{title}</h1>{description && <p class="page-description">{description}</p>}</div>
+</header>

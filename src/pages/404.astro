@@ -1,0 +1,7 @@
+---
+import SiteLayout from '../layouts/SiteLayout.astro';
+import { pageUrl } from '../config';
+---
+<SiteLayout lang="de" title="404 · Keine Spur / No trail found" description="Diese Seite wurde nicht gefunden. This page could not be found." noindex>
+<section class="not-found wrap"><span class="eyebrow">SIGNAL LOST / 404</span><h1>Keine Spur.<br/><span class="muted" lang="en">No trail found.</span></h1><p>Die gesuchte Seite liegt außerhalb unserer Route.<br/><span lang="en">This page is off our route.</span></p><div><a class="button primary" href={pageUrl('de')}>Zur Startseite →</a><a class="button outline" href={pageUrl('en')} lang="en">Back to home →</a></div></section>
+</SiteLayout>

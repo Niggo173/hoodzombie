@@ -1,0 +1,18 @@
+---
+import type { Locale } from '../content/types';
+import type { PublicOperator } from '../operator';
+import { t } from '../i18n';
+const { lang, operator } = Astro.props as { lang: Locale; operator: PublicOperator | null };
+---
+<section id="operator" class="operator-details">
+  <h2>{t(lang, 'Betreiber und Verantwortlicher', 'Operator and data controller')}</h2>
+  {operator ? <><address>
+    <strong>{operator.ownerName}</strong><br/>
+    <span>{operator.postalAddress}</span><br/>
+    <a href={`mailto:${operator.publicEmail}`}>{operator.publicEmail}</a>
+  </address><p>{t(lang, 'Privates Hobbyprojekt ohne Verkauf, Werbung, Spenden oder sonstige Monetarisierung.', 'Private hobby project with no sales, advertising, donations or other monetisation.')}</p></> : <p class="notice">{t(lang, 'Lokale Vorschau ohne Betreiberangaben. Für eine Veröffentlichung sind die freigegebenen Build-Werte erforderlich.', 'Local preview without operator details. Publication requires the approved build values.')}</p>}
+</section>
+<style>
+  address { font-style: normal; line-height: 1.8; overflow-wrap: anywhere; }
+  address a { text-decoration: underline; text-underline-offset: .2em; }
+</style>

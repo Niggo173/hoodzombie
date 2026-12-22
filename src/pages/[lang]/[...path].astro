@@ -1,0 +1,31 @@
+---
+import type { Locale } from '../../content/types';
+import { project } from '../../config';
+import { pageNames, descriptions, t } from '../../i18n';
+import { wikiArticles } from '../../content/wiki';
+import { news } from '../../content/project';
+import SiteLayout from '../../layouts/SiteLayout.astro';
+import Home from '../../components/Home.astro';
+import Wiki from '../../components/Wiki.astro';
+import Features from '../../components/Features.astro';
+import Launcher from '../../components/Launcher.astro';
+import Updates from '../../components/Updates.astro';
+import Gallery from '../../components/Gallery.astro';
+import Information from '../../components/Information.astro';
+export function getStaticPaths() {
+  return project.languages.flatMap(lang => [
+    ...Object.keys(pageNames).map(slug=>({params:{lang,path:slug||undefined}})),
+    ...wikiArticles.map(a=>({params:{lang,path:`wiki/${a.id}`}})),
+    ...news.map(a=>({params:{lang,path:`news/${a.id}`}})),
+  ]);
+}
+const lang = Astro.params.lang as Locale;
+const slug = Astro.params.path || '';
+const wikiArticle = slug.startsWith('wiki/') ? wikiArticles.find(a=>a.id===slug.slice(5)) : undefined;
+const newsArticle = slug.startsWith('news/') ? news.find(a=>a.id===slug.slice(5)) : undefined;
+const title = wikiArticle?.title[lang] || newsArticle?.title[lang] || pageNames[slug]?.[lang] || 'HoodZombie';
+const description = wikiArticle?.summary[lang] || newsArticle?.summary[lang] || descriptions[slug]?.[lang] || `${title} — ${t(lang,'Das private HoodZombie Survival-Projekt.','The private HoodZombie survival project.')}`;
+---
+<SiteLayout lang={lang} slug={slug} title={title} description={description} home={slug===''}>
+  {slug==='' ? <Home lang={lang}/> : slug==='wiki'||wikiArticle ? <Wiki lang={lang} article={wikiArticle}/> : slug==='game'||slug==='features' ? <Features lang={lang} game={slug==='game'}/> : slug==='launcher' ? <Launcher lang={lang}/> : slug==='news'||newsArticle ? <Updates lang={lang} mode="news" article={newsArticle}/> : slug==='patchnotes' ? <Updates lang={lang} mode="patchnotes"/> : slug==='gallery' ? <Gallery lang={lang}/> : <Information lang={lang} mode={slug}/>}
+</SiteLayout>

@@ -1,0 +1,9 @@
+---
+import { pageUrl, asset } from '../config';
+import '../styles/global.css';
+import '@fontsource/anton/latin-400.css';
+import '@fontsource/barlow/latin-400.css';
+---
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><title>HoodZombie — Sprache / Language</title><meta name="robots" content="noindex, nofollow"/><link rel="icon" href={asset('mark.svg')}/></head><body><main class="language-entry"><img src={asset('mark.svg')} width="64" height="72" alt=""/><h1>HOOD<span class="accent">ZOMBIE</span></h1><p>Sprache wählen / Choose your language</p><div><a class="button primary" href={pageUrl('de')}>Deutsch →</a><a class="button outline" href={pageUrl('en')} lang="en">English →</a></div></main><script define:vars={{de:pageUrl('de'),en:pageUrl('en')}}>
+let selected;try {const expiry=localStorage.getItem('hz.lang.expiresAt');if(expiry===null||Number(expiry)>Date.now())selected=localStorage.getItem('hz.lang');else {localStorage.removeItem('hz.lang');localStorage.removeItem('hz.lang.expiresAt')}}catch{};if(selected!=='de'&&selected!=='en')selected=(navigator.languages?.[0]||navigator.language||'de').toLowerCase().startsWith('de')?'de':'en';location.replace(selected==='de'?de:en);
+</script></body></html>

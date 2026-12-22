@@ -1,0 +1,71 @@
+---
+import '@fontsource/anton/latin-400.css';
+import '@fontsource/barlow/latin-400.css';
+import '@fontsource/barlow/latin-500.css';
+import '@fontsource/barlow/latin-600.css';
+import '@fontsource/barlow/latin-700.css';
+import '../styles/global.css';
+import type { Locale } from '../content/types';
+import { project, pageUrl, asset, withBase } from '../config';
+import { t, pageNames } from '../i18n';
+import Wordmark from '../components/Wordmark.astro';
+import Icon from '../components/Icon.astro';
+interface Props { lang: Locale; slug?: string; title: string; description: string; home?: boolean; noindex?: boolean }
+const { lang, slug = '', title, description, home = false, noindex = false } = Astro.props;
+const other = lang === 'de' ? 'en' : 'de';
+const canonical = Astro.site && !noindex ? new URL(pageUrl(lang, slug), Astro.site).href : undefined;
+const indexable = import.meta.env.ALLOW_INDEXING === true && !noindex;
+const nav = ['game', 'features', 'wiki', 'news', 'gallery'];
+---
+<!DOCTYPE html>
+<html lang={lang} data-effects="on">
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1"/>
+    <meta name="theme-color" content="#101510"/>
+    <title>{title} — HoodZombie</title>
+    <meta name="description" content={description}/>
+    <meta name="robots" content={indexable ? 'index, follow' : 'noindex, nofollow'}/>
+    <link rel="icon" type="image/svg+xml" href={asset('mark.svg')}/>
+    {canonical && <link rel="canonical" href={canonical}/>}
+    {Astro.site && !noindex && project.languages.map(locale => <link rel="alternate" hreflang={locale} href={new URL(pageUrl(locale, slug), Astro.site).href}/>)}
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content={`${title} — HoodZombie`}/>
+    <meta property="og:description" content={description}/>
+    <meta property="og:locale" content={lang === 'de' ? 'de_DE' : 'en_GB'}/>
+    {Astro.site && <meta property="og:image" content={new URL(asset('nightfall-1280.webp'), Astro.site).href}/>}
+    {canonical && <meta property="og:url" content={canonical}/>}
+    <script is:inline>
+      try { const expiry=localStorage.getItem('hz.effects.expiresAt'); if (localStorage.getItem('hz.effects') === 'off' && (expiry===null || Number(expiry)>Date.now())) document.documentElement.dataset.effects = 'off'; } catch {}
+    </script>
+  </head>
+  <body data-lang={lang} data-base={withBase('')}>
+    <a class="skip-link" href="#main">{t(lang, 'Zum Inhalt', 'Skip to content')}</a>
+    <header class:list={['site-header', { 'header-home': home }]}>
+      <a class="brand" href={pageUrl(lang)}><Wordmark mark/><small>SURVIVE. BUILD. RECLAIM.</small></a>
+      <button class="menu-toggle" aria-label={t(lang, 'Menü öffnen', 'Open menu')} aria-expanded="false" aria-controls="main-nav"><Icon name="menu"/></button>
+      <nav id="main-nav" aria-label={t(lang, 'Hauptnavigation', 'Main navigation')}>
+        {nav.map(key => <a href={pageUrl(lang, key)} aria-current={slug.split('/')[0] === key ? 'page' : undefined}>{pageNames[key][lang]}</a>)}
+        <div class="nav-mobile-extra">
+          {['launcher', 'server', 'patchnotes', 'faq', 'about'].map(key => <a href={pageUrl(lang, key)}>{pageNames[key][lang]}</a>)}
+        </div>
+      </nav>
+      <div class="header-actions">
+        <a class="language-switch" href={pageUrl(other, slug)} data-language={other} lang={other} hreflang={other} aria-label={t(lang, 'DE / EN — Switch to English', 'DE / EN — Auf Deutsch wechseln')}><span class:list={{ selected: lang === 'de' }}>DE</span><span class="language-divider">/</span><span class:list={{ selected: lang === 'en' }}>EN</span></a>
+        <a class="header-cta" href={pageUrl(lang, 'launcher')}><Icon name="monitor" size={17}/><span>Launcher</span><Icon size={16}/></a>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"><slot/></main>
+    <footer class="site-footer">
+      <div class="footer-top wrap">
+        <div class="footer-brand"><a href={pageUrl(lang)} aria-label="HoodZombie Home"><Wordmark mark/></a><p>{t(lang, 'Eine verlassene Welt. Eine gemeinsame Zukunft.', 'An abandoned world. A shared future.')}</p><span class="eyebrow"><i class="status-dot"/>{t(lang, 'Private Entwicklungsphase', 'Private development')}</span></div>
+        <div><h2>{t(lang, 'Entdecken', 'Explore')}</h2>{['game','features','gallery','about'].map(key => <a href={pageUrl(lang,key)}>{pageNames[key][lang]}</a>)}</div>
+        <div><h2>{t(lang, 'Feldhandbuch', 'Field guide')}</h2>{['wiki','faq','patchnotes','server'].map(key => <a href={pageUrl(lang,key)}>{pageNames[key][lang]}</a>)}</div>
+        <div><h2>{t(lang, 'Projekt', 'Project')}</h2>{['launcher','launcher/application','privacy','contact','legal'].map(key => <a href={pageUrl(lang,key)}>{pageNames[key][lang]}</a>)}{project.community.enabled && project.community.links.map(link=><a href={link.url}>{link.label} ↗</a>)}</div>
+      </div>
+      <div class="footer-disclaimer wrap"><Icon name="shield" size={19}/><div><p lang="en">Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.</p><p>{t(lang,'Unabhängiges Fanprojekt · Nightfall, Outbreak und Projektlogo mit ChatGPT erstellt. Motive: KI-generierte Konzeptgrafiken.','Independent fan project · Nightfall, Outbreak and the project logo created with ChatGPT. Artwork: AI-generated concept art.')}</p></div></div>
+      <div class="footer-bottom wrap"><span>© {project.contentDate.slice(0,4)} HoodZombie <span class="muted">/ Website {project.websiteVersion}</span></span><button class="effects-toggle" aria-pressed="false" data-on={t(lang,'Effekte: an','Effects: on')} data-off={t(lang,'Effekte: aus','Effects: off')}><Icon name="spark" size={14}/><span>{t(lang,'Effekte: an','Effects: on')}</span></button><a href="#main">{t(lang,'Nach oben','Back to top')} ↑</a></div>
+    </footer>
+    <script src="../scripts/site.ts"></script>
+  </body>
+</html>

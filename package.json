@@ -1,0 +1,31 @@
+{
+  "name": "hoodzombie-website",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "dev": "node tools/astro.mjs dev --host 127.0.0.1",
+    "check": "node tools/astro.mjs check",
+    "build": "node tools/build.mjs",
+    "build:pages": "node tools/build.mjs --pages",
+    "preview": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "playwright test",
+    "audit:scope": "node tools/audit-scope.mjs",
+    "export:repository": "node tools/export-repository.mjs"
+  },
+  "dependencies": {
+    "astro": "7.5.2",
+    "@fontsource/anton": "5.3.1",
+    "@fontsource/barlow": "5.3.1"
+  },
+  "devDependencies": {
+    "@astrojs/check": "0.9.12",
+    "typescript": "~5.9.3",
+    "@playwright/test": "1.66.1",
+    "@axe-core/playwright": "^4.11.0",
+    "sharp": "^0.34.5",
+    "lighthouse": "^13.0.1"
+  }
+}

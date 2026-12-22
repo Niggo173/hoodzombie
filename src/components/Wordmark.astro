@@ -1,0 +1,9 @@
+---
+interface Props { large?: boolean; mark?: boolean }
+const { large = false, mark = false } = Astro.props;
+import { asset } from '../config';
+---
+<span class:list={['wordmark', { 'wordmark-large': large }]}>
+  {mark && <img src={asset('mark.svg')} width="34" height="38" alt=""/>}
+  <span>HOOD<span class="accent">ZOMBIE</span></span>
+</span>
