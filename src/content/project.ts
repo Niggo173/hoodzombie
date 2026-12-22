@@ -1,7 +1,8 @@
-import type { FAQ, NewsArticle, Release } from './types';
+import type { FAQ, Localized, NewsArticle, Release, Section } from './types';
+import canonicalContent from './imported/gameplay-0.9.2-v2.json' with { type: 'json' };
 
 /** Public editorial summaries only. Provenance and review notes stay in docs. */
-export const faqs: FAQ[] = [
+const websiteFaqs: FAQ[] = [
   {
     id: 'what-is-hoodzombie', category: 'general',
     question: { de: 'Was ist HoodZombie?', en: 'What is HoodZombie?' },
@@ -30,16 +31,16 @@ export const faqs: FAQ[] = [
     id: 'download', category: 'launcher',
     question: { de: 'Wo kann ich den Launcher herunterladen?', en: 'Where can I download the launcher?' },
     answer: {
-      de: 'Diese Website bietet weiterhin keinen öffentlichen Installer an. Der abgeschlossene lokale Launcherstand ist 0.5.0 mit integriertem Client 0.9.1. Die vollständige Integration von Gameplay 0.9.2 mit Installationsrevision migration.1 wird separat für Launcher 0.5.1 entwickelt und ist hier noch nicht als fertig freigegeben. Minecraft-Dienstfreigabe und persönliche Anmeldung bleiben ausstehend. Ein späterer Download benötigt eine ausdrücklich freigegebene Version mit Systemhinweisen und passenden SHA-256-Prüfsummen.',
-      en: 'This website still offers no public installer. The completed local launcher version is 0.5.0 with client 0.9.1 integrated. Full integration of gameplay 0.9.2 with installer revision migration.1 is separate work for launcher 0.5.1 and is not presented here as complete. Minecraft Services approval and personal sign-in remain pending. A future download requires an explicitly approved version with system information and matching SHA-256 checksums.',
+      de: 'Diese Website bietet keinen öffentlichen Installer an. Launcher 0.5.1 ist lokal mit Client und Serverkompatibilität 0.9.2 sowie Installationsrevision migration.1 fertig. Das ist keine öffentliche Verteilungsfreigabe: Produktive HTTPS-Quellen für Freunde, konkrete Verteilungsrechte und die tatsächliche Minecraft-Dienstfreigabe fehlen weiterhin. Persönliche Anmeldung und Spielabnahme bleiben getrennte Schritte.',
+      en: 'This website offers no public installer. Launcher 0.5.1 is complete locally with client and server compatibility 0.9.2 and installer revision migration.1. That is not public distribution approval: production HTTPS sources for friends, specific distribution rights and actual Minecraft Services approval remain pending. Personal sign-in and gameplay acceptance are separate steps.',
     },
   },
   {
     id: 'approval', category: 'launcher',
     question: { de: 'Ist die Microsoft-Anmeldung schon freigegeben?', en: 'Has Microsoft sign-in been approved yet?' },
     answer: {
-      de: 'Die eigene öffentliche Anwendung wurde am 20. Dezember 2026 registriert und geprüft. Die Minecraft-Dienstfreigabe ist ein eigener, weiterhin offener Schritt; ein Review-Antrag wurde nicht eingereicht. Der direkte Anmeldeweg bleibt auch in Launcher 0.5.0 gesperrt. Eine neue Launcher- oder Gameplayversion erteilt keine Dienstfreigabe und beweist keinen persönlichen Microsoft-Login.',
-      en: 'The project’s own public-client application was registered and checked on 20 December 2026. Minecraft Services approval is a separate step and remains pending; no review application has been submitted. Direct sign-in remains disabled in launcher 0.5.0 as well. A new launcher or gameplay version does not grant service approval or establish a personal Microsoft sign-in.',
+      de: 'Die eigene öffentliche Anwendung wurde am 20. Dezember 2026 registriert und geprüft. Die Minecraft-Dienstfreigabe bleibt ein eigener offener Schritt; ein Review-Antrag wurde nicht eingereicht. Der direkte Anmeldeweg bleibt auch im lokal fertigen Launcher 0.5.1 gesperrt. Eine neue Launcher- oder Gameplayversion erteilt keine Dienstfreigabe und beweist keinen persönlichen Microsoft-Login.',
+      en: 'The project’s own public-client application was registered and checked on 20 December 2026. Minecraft Services approval remains a separate pending step; no review application has been submitted. Direct sign-in stays disabled in the locally completed launcher 0.5.1 as well. A new launcher or gameplay version does not grant service approval or establish a personal Microsoft sign-in.',
     },
   },
   {
@@ -67,27 +68,27 @@ export const faqs: FAQ[] = [
     },
   },
   {
-    id: 'versions', category: 'technical',
+    id: 'version-tracks', category: 'technical',
     question: { de: 'Warum werden unterschiedliche Versionsnummern angezeigt?', en: 'Why are different version numbers listed?' },
     answer: {
-      de: 'Website 1.0.1, Launcher und Gameplay haben getrennte Versionsstände. Der abgeschlossene Launcher 0.5.0 integriert Client 0.9.1 mit gezielter Kompatibilität zum damaligen Gameplay-Server 0.9.0. Der bisherige Gameplayclient und Server sind inzwischen lokal auf 0.9.2 mit Installationsrevision migration.1 aktualisiert. Die vollständige Übernahme dieses Stands in Launcher 0.5.1 ist parallele Entwicklung und noch nicht als abgeschlossen bestätigt. Frühere 0.8.0-Angaben bleiben als historische Rückfallstände erhalten.',
-      en: 'Website 1.0.1, the launcher and gameplay have separate versions. The completed launcher 0.5.0 integrates client 0.9.1 with specific compatibility for the server version used at that time, gameplay 0.9.0. The existing gameplay client and server have since been updated locally to 0.9.2 with installer revision migration.1. Full adoption in launcher 0.5.1 is parallel development and has not been confirmed complete. Earlier 0.8.0 references are retained as historical fallback versions.',
+      de: 'Website 1.0.1, Launcher und Gameplay werden getrennt versioniert. Aktuell ist Launcher 0.5.1 lokal mit Client und Server 0.9.2 sowie Installationsrevision migration.1 fertig: Minecraft 1.20.1, Forge 47.4.32, Java 17, 37 Client- und 32 Server-JARs. Launcher 0.5.0 mit Client 0.9.1 und Server 0.9.0 bleibt ein historischer Rückfallstand. Websiteveröffentlichung, Modpackverteilung, Minecraft-Dienstfreigabe und persönlicher Spielbeitritt sind getrennte Aussagen.',
+      en: 'Website 1.0.1, the launcher and gameplay are versioned separately. Launcher 0.5.1 is now complete locally with client and server 0.9.2 and installer revision migration.1: Minecraft 1.20.1, Forge 47.4.32, Java 17, 37 client and 32 server JARs. Launcher 0.5.0 with client 0.9.1 and server 0.9.0 remains a historical fallback. Website publication, modpack distribution, Minecraft Services approval and a personal game join are separate claims.',
     },
   },
   {
     id: 'updates', category: 'launcher',
     question: { de: 'Wie funktionieren Updates, Reparatur und Rollback?', en: 'How do updates, repair and rollback work?' },
     answer: {
-      de: 'Launcher 0.5.0 prüft signierte Releaseangaben, Dateigrößen und SHA-256. Er unterstützt fortsetzbare Übertragungen, gezielte Reparatur und vollständige private Profilsicherungen für einen bewusst gewählten Restore. Der aktuelle lokale Identitätshinweis bleibt auch bei vollständiger Wiederherstellung erhalten; eine alte Sicherung ersetzt ihn nicht. Persönliche Optionen und unbekannte Dateien werden nicht pauschal gelöscht. Der signierte Launcherupdater ist für installierte NSIS-Versionen vorbereitet und lokal geprüft; portable EXEs werden manuell ersetzt. Produktive HTTPS-Quellen und die öffentliche Verteilung sind noch nicht eingerichtet.',
-      en: 'Launcher 0.5.0 verifies signed release information, file sizes and SHA-256. It supports resumable transfers, targeted repair and complete private profile snapshots for a deliberately selected restore. The current local identity hint is preserved even during a full restore; an older snapshot does not replace it. Personal options and unknown files are not removed by blanket clean-up. The signed launcher updater is prepared and locally tested for installed NSIS versions; portable executables are replaced manually. Production HTTPS sources and public distribution have not yet been configured.',
+      de: 'Launcher 0.5.1 prüft signierte Releaseangaben, Installationsrevision, Dateigrößen und SHA-256. Er unterstützt fortsetzbare Übertragungen, gezielte Reparatur und vollständige private Profilsicherungen. Ein verpflichtendes Revisionsupdate wird auch bei derselben Paketversionsnummer erkannt. Der gesamte aktuelle Identitätsordner bleibt beim Restore erhalten. Zusätzliche persönliche JARs werden nicht gelöscht, aber als Konflikt vor Verifikation oder Vorbereitung gemeldet. Der signierte Updater ist für installierte NSIS-Versionen vorbereitet; portable EXEs werden manuell ersetzt. Produktive HTTPS-Quellen und öffentliche Verteilung sind nicht eingerichtet.',
+      en: 'Launcher 0.5.1 verifies signed release information, installer revision, file sizes and SHA-256. It supports resumable transfers, targeted repair and complete private profile snapshots. A mandatory revision update is recognised even when the package version number is unchanged. The entire current identity directory is preserved during restore. Additional personal JARs are not deleted but are reported as conflicts before verification or preparation. The signed updater is prepared for installed NSIS versions; portable executables are replaced manually. Production HTTPS sources and public distribution are not configured.',
     },
   },
   {
     id: 'migration-revision', category: 'technical',
     question: { de: 'Was bedeutet 0.9.2 mit Installationsrevision migration.1?', en: 'What does 0.9.2 with installer revision migration.1 mean?' },
     answer: {
-      de: 'Die Gameplayversion bleibt 0.9.2. migration.1 ist eine gesonderte Korrektur der Installationsregeln, keine neue Modsammlung oder Preisänderung. Sie erhält genau bekannte vorhandene Hordes-Anpassungen und eine bereits passende Rucksackkonfiguration; unbekannte Änderungen stoppen zur Prüfung. Das korrigierte Bundle und seine Prüfsummen gehören zusammen. Nur auf die Versionsnummer zu schauen oder fehlende Vorgabedateien zu ergänzen reicht deshalb nicht. Die bisherige Gameplayinstallation ist damit lokal aktualisiert; der entsprechende native Launcherpfad ist noch Gegenstand von 0.5.1.',
-      en: 'The gameplay version remains 0.9.2. migration.1 is a separate correction to installation rules, rather than a new mod set or price change. It preserves specifically recognised existing Hordes customisations and an already matching backpack configuration; unknown changes stop for review. The corrected bundle and its checksums belong together. Looking only at the version number or adding missing defaults is therefore insufficient. The existing gameplay installation has been updated locally with this revision; the corresponding native launcher path is still part of the 0.5.1 work.',
+      de: 'Die Gameplayversion bleibt 0.9.2. migration.1 bezeichnet korrigierte Installationsregeln, keine neue Modsammlung oder Preisänderung. Launcher 0.5.1 übernimmt die eng bekannte Hordes-Migration mit vollständigem Seed und Erhaltungsregeln; unbekannte Anpassungen stoppen zur Prüfung. Paketversion und signierte Installationsidentität gehören zusammen. Die zusätzliche native Rucksack-Erhaltungsregel der Gameplayinstallation ist serverexklusiv und wurde nicht in den Launcherclient importiert.',
+      en: 'The gameplay version remains 0.9.2. migration.1 identifies corrected installation rules, not a new mod set or price change. Launcher 0.5.1 adopts the narrowly recognised Hordes migration with a complete seed and preservation rules; unknown customisations stop for review. Package version and signed installation identity belong together. The gameplay installation’s additional native backpack preservation rule is server-only and was not imported into the launcher client.',
     },
   },
   {
@@ -102,8 +103,8 @@ export const faqs: FAQ[] = [
     id: 'profile-restore', category: 'privacy',
     question: { de: 'Ersetzt eine Profilsicherung meinen neuesten Skin-Hinweis?', en: 'Does a profile snapshot replace my latest skin hint?' },
     answer: {
-      de: 'Nein. Der aktuelle persönliche Ordner hoodzombie-client/ bleibt im abgeschlossenen Launcherstand 0.5.0 bei Update, Reparatur und vollständigem Restore physisch unangetastet. Auch ungültige oder unbekannte Hinweise und das aktuelle Fehlen des Ordners werden erhalten. Vollständige Sicherungen enthalten persönliche Daten, bleiben privat und sind keine Modpackdownloads. Nach einem Restore sind aktuelle Releasefreigabe, Anmeldung und Kompatibilität vor einem späteren Spielstart erneut zu prüfen.',
-      en: 'No. In the completed launcher 0.5.0 implementation, the current personal hoodzombie-client/ directory remains physically untouched during updates, repair and full restore. Invalid or unknown hints, and the directory’s current absence, are preserved too. Complete snapshots contain personal data, remain private and are not modpack downloads. After a restore, current release approval, authentication and compatibility must be checked again before a later game launch.',
+      de: 'Nein. Der gesamte aktuelle persönliche Ordner hoodzombie-client/ bleibt in Launcher 0.5.1 bei Update, Reparatur und vollständigem Restore physisch unangetastet. Auch ungültige oder unbekannte Dateien und die aktuelle Abwesenheit bleiben erhalten. Vollständige Sicherungen enthalten persönliche Daten, bleiben privat und sind keine Modpackdownloads. Nach einem Restore sind aktuelle Releasefreigabe, Anmeldung und Kompatibilität vor einem späteren Spielstart erneut zu prüfen.',
+      en: 'No. The entire current personal hoodzombie-client/ directory remains physically untouched in launcher 0.5.1 during updates, repair and full restore. Invalid or unknown files and current absence are preserved too. Complete snapshots contain personal data, remain private and are not modpack downloads. After a restore, current release approval, authentication and compatibility must be checked again before a later game launch.',
     },
   },
   {
@@ -156,7 +157,7 @@ export const faqs: FAQ[] = [
   },
 ];
 
-export const news: NewsArticle[] = [
+const editorialNews: NewsArticle[] = [
   {
     id: 'gameplay-092-migration1', date: '2026-12-22', category: 'development', art: 'outbreak',
     title: { de: 'Gameplay 0.9.2: lokal installiert, Bestand erhalten', en: 'Gameplay 0.9.2: installed locally, existing data preserved' },
@@ -265,7 +266,7 @@ export const news: NewsArticle[] = [
   },
 ];
 
-export const releases: Release[] = [
+const editorialReleases: Release[] = [
   {
     id: 'gameplay-092-migration1', product: 'gameplay', version: '0.9.2',
     status: { de: 'Lokal produktiv installiert · Installationsrevision migration.1', en: 'Installed locally in production · installer revision migration.1' },
@@ -282,13 +283,13 @@ export const releases: Release[] = [
       en: ['Paid NPC equipment is returned through the project’s own roster even if native owner status was lost. Historically lost items or dead NPCs are not replaced retroactively.', 'Corrected the tested escort waiting states and mounted cargo access.', 'Corrected the specific TaCZ/minimap overlap and lengthy German and English wound labels.', 'Native Hordes regeneration no longer replaces the intended infection rules with unwanted defaults: antidote-only cure, no golden-apple immunity, armour below complete immunity.'],
     },
     known: {
-      de: ['Die produktive Installation ist kein persönlicher Login oder neuer Spielerbeitritt. Sichtbare Darstellung, echte Tasten/Ton, AH-6-Richtungssteuerung und konkrete NPC-Distanz-/Zielwechsel bleiben persönliche Abnahmepunkte.', 'Ein normaler Spieler-Missionsabbruch ist weiterhin nicht implementiert. Preise bleiben vorläufige Testwerte.', 'Vollständige native Übernahme in den separaten Launcher wird für 0.5.1 entwickelt und ist noch nicht als abgeschlossen bestätigt.', 'Kein öffentlicher Download und keine neue Minecraft-Dienstfreigabe.'],
-      en: ['The production installation is not a personal sign-in or new player join. Visible rendering, actual keys and sound, AH-6 directional control and specific NPC range and target changes remain personal acceptance tasks.', 'Normal player-initiated mission cancellation remains unimplemented. Prices remain provisional test values.', 'Full native adoption in the separate launcher is being developed for 0.5.1 and has not been confirmed complete.', 'No public download or new Minecraft Services approval.'],
+      de: ['Die produktive Installation ist kein persönlicher Login oder neuer Spielerbeitritt. Sichtbare Darstellung, echte Tasten/Ton, AH-6-Richtungssteuerung und konkrete NPC-Distanz-/Zielwechsel bleiben persönliche Abnahmepunkte.', 'Ein normaler Spieler-Missionsabbruch ist weiterhin nicht implementiert. Preise bleiben vorläufige Testwerte.', 'Die vollständige native Übernahme in Launcher 0.5.1 ist inzwischen lokal abgeschlossen; persönliche Anmeldung und Spielabnahme bleiben davon getrennt.', 'Kein öffentlicher Download und keine neue Minecraft-Dienstfreigabe.'],
+      en: ['The production installation is not a personal sign-in or new player join. Visible rendering, actual keys and sound, AH-6 directional control and specific NPC range and target changes remain personal acceptance tasks.', 'Normal player-initiated mission cancellation remains unimplemented. Prices remain provisional test values.', 'Full native adoption in launcher 0.5.1 is now complete locally; personal sign-in and gameplay acceptance remain separate.', 'No public download or new Minecraft Services approval.'],
     },
   },
   {
     id: 'launcher-050', product: 'launcher', version: '0.5.0',
-    status: { de: 'Abgeschlossener lokaler Stand · Client 0.9.1 integriert', en: 'Completed local version · client 0.9.1 integrated' },
+    status: { de: 'Historischer lokaler Stand · Client 0.9.1 integriert', en: 'Historical local version · client 0.9.1 integrated' },
     added: {
       de: ['Releaseverwaltung mit verpflichtenden oder optionalen Updates, Mindestversionen und gezielten Sperren.', 'Fortsetzbare Downloads mit Pause, Abbruch und abschließender vollständiger Dateiprüfung.', 'Signierte Inhalts- und Wartungsdokumente mit getrennten Vertrauensrollen.', 'Vollständige private Profilsicherungen mit bewusst bestätigter Wiederherstellung.', 'Vorbereiteter signierter Launcherupdater für installierte NSIS-Versionen; portable EXEs bleiben manuell austauschbar.'],
       en: ['Release management with mandatory or optional updates, minimum versions and targeted blocks.', 'Resumable downloads with pause, cancellation and final verification of complete files.', 'Signed content and maintenance documents with separate trust roles.', 'Complete private profile snapshots with deliberately confirmed restoration.', 'Prepared signed launcher updater for installed NSIS versions; portable executables remain manually replaceable.'],
@@ -302,25 +303,36 @@ export const releases: Release[] = [
       en: ['Formerly managed personal default files can leave management while retaining their actual bytes.', 'Restore verification uses the actually installed manifest and handles interrupted transactions before verification.', 'Multiple-start handling, transfer resumption and version binding were refined in the documented local completion work.'],
     },
     known: {
-      de: ['Der neuere produktiv lokale Gameplaystand 0.9.2 / migration.1 ist eine gesonderte Integration für 0.5.1.', 'Produktive öffentliche Quellen, reale Minecraft-Dienstfreigabe und persönliche Login-/Spielabnahme fehlen weiterhin.', 'Lokale signierte Testinstallation und synthetische Profilprüfungen sind keine reale persönliche Anmeldung oder Spielsitzung.', 'Kein universeller automatischer Windows-Installerrollback und keine allgemeine Stromausfallgarantie.'],
-      en: ['The newer locally deployed gameplay version 0.9.2 / migration.1 requires separate integration for 0.5.1.', 'Production public sources, actual Minecraft Services approval and personal sign-in and gameplay acceptance are still pending.', 'Local signed test installation and synthetic profile checks are not a real personal sign-in or play session.', 'No universal automatic Windows installer rollback or general power-loss guarantee.'],
+      de: ['Die damals noch getrennte Integration von Gameplay 0.9.2 / migration.1 ist inzwischen mit Launcher 0.5.1 lokal abgeschlossen.', 'Produktive öffentliche Quellen, reale Minecraft-Dienstfreigabe und persönliche Login-/Spielabnahme fehlen weiterhin.', 'Lokale signierte Testinstallation und synthetische Profilprüfungen sind keine reale persönliche Anmeldung oder Spielsitzung.', 'Kein universeller automatischer Windows-Installerrollback und keine allgemeine Stromausfallgarantie.'],
+      en: ['The integration of gameplay 0.9.2 / migration.1, separate at the time, is now complete locally in launcher 0.5.1.', 'Production public sources, actual Minecraft Services approval and personal sign-in and gameplay acceptance are still pending.', 'Local signed test installation and synthetic profile checks are not a real personal sign-in or play session.', 'No universal automatic Windows installer rollback or general power-loss guarantee.'],
     },
   },
   {
-    id: 'launcher-051-development', product: 'launcher', version: '0.5.1',
-    status: { de: 'Parallele Entwicklung · vollständige 0.9.2-Integration noch offen', en: 'Parallel development · full 0.9.2 integration pending' },
-    added: { de: [], en: [] }, changed: { de: [], en: [] }, fixed: { de: [], en: [] },
+    id: 'launcher-051', product: 'launcher', version: '0.5.1',
+    status: { de: 'Lokal fertig · Client/Server 0.9.2 · migration.1', en: 'Complete locally · client/server 0.9.2 · migration.1' },
+    added: {
+      de: ['Eng typisierte Hordes-Bestandsmigration mit 38 Policyzielen, exakten Vorhashes und Erhaltungsregeln.', 'Signierte Installationsidentität für Gleichversionskorrekturen und erneute Revisionsprüfung nach langer Vorbereitung.', 'Erweiterte strukturierte DE/EN-Inhalte mit tatsächlichen Forschungs-, Stufen- und Katalogdaten.'],
+      en: ['Narrowly typed Hordes migration with 38 policy targets, exact preimage hashes and preservation rules.', 'Signed installation identity for same-version corrections and renewed revision checks after lengthy preparation.', 'Expanded structured German and English content with actual research, level and catalog data.'],
+    },
+    changed: {
+      de: ['Tatsächlicher Client 0.9.2 mit Installationsrevision migration.1 integriert; gezielte Kompatibilität zum Server 0.9.2.', 'Aktuelle vollständige Brückenablage, Skincache, manuelle Profilauswahl und persönliche Tasten bleiben geschützt.', 'Zusätzliche persönliche JARs bleiben erhalten und werden vor Verifikation oder Vorbereitung als Konflikt gemeldet.'],
+      en: ['Integrated the actual client 0.9.2 with installer revision migration.1 and targeted compatibility with server 0.9.2.', 'The entire current bridge directory, skin cache, manual profile choice and personal keybindings remain protected.', 'Additional personal JARs are preserved and reported as conflicts before verification or preparation.'],
+    },
+    fixed: {
+      de: ['Revisionsidentität bleibt bei der letzten Freigabeprüfung nach Vorbereitung erhalten.', 'Hordes-Fehlercodes bleiben auch unter Transaktionskontext sichtbar.', 'Contentexport verwendet das strikte image-Vertragsfeld; nativer Loader und Publisher wurden danach erneut geprüft.'],
+      en: ['Revision identity is retained at the final approval check after preparation.', 'Hordes error codes remain visible within transaction context.', 'Content export uses the strict image contract field; native loader and publisher were rechecked afterwards.'],
+    },
     known: {
-      de: ['Entwicklungsziel ist die vollständige Übernahme von Gameplay 0.9.2 mit Installationsrevision migration.1 in den bestehenden nativen Launcherpfad.', 'Fingerprintgebundene Hordes-Migration, eng begrenzte Erhaltungsregeln, Unknown-Stop und die Unterscheidung derselben Paketversion mit neuer Installationsrevision müssen im eigenen Launcherauftrag nachgewiesen werden.', 'Noch kein abgeschlossener Übergabe- oder Freigabenachweis für diesen Stand. Keine fertigen 0.5.1-Funktionen, Binärdateien oder Testergebnisse werden hier behauptet.'],
-      en: ['The development target is full adoption of gameplay 0.9.2 with installer revision migration.1 in the existing native launcher path.', 'Fingerprint-bound Hordes migration, narrowly scoped preservation rules, stopping on unknown changes and distinguishing a new installer revision of the same package version require evidence from the separate launcher work.', 'No completed handoff or approval evidence for this version yet. This entry does not claim finished 0.5.1 features, binaries or test results.'],
+      de: ['Minecraft-Dienstfreigabe ausstehend und direkte Anmeldung gesperrt. Kein öffentlicher Installer oder produktiver HTTPS-Modpackfeed.', 'Persönliche Anmeldung, regulärer Join, sichtbare Piloten-/Tasten-/Ton-/Spielabnahme und ein frischer fremder Windows-PC bleiben getrennte offene Abnahmen.', 'Die lokale technische Abschlussprüfung ist kein neuer Gameplay-, RAM-/FPS- oder Audioverbesserungsnachweis.'],
+      en: ['Minecraft Services approval is pending and direct sign-in is blocked. No public installer or production HTTPS modpack feed.', 'Personal sign-in, a normal join, visible pilot, keys, sound and gameplay acceptance, and a fresh separate Windows PC remain distinct open checks.', 'Local technical completion is not new evidence of gameplay, RAM/FPS or audio improvements.'],
     },
   },
   {
     id: 'website-101', product: 'website', version: '1.0.1',
     status: { de: 'Für GitHub Pages vorbereitet · Veröffentlichung freigegeben', en: 'Prepared for GitHub Pages · publication authorised' },
     added: {
-      de: ['Aktuelle Einordnung von Gameplay 0.9.2 / migration.1, abgeschlossenem Launcher 0.5.0 und paralleler 0.5.1-Entwicklung.', 'Neue DE/EN-Projektmeldungen und FAQ zu Bestandsmigration, Infektionsregeln und privaten Profilsicherungen.', 'Betreiber-, Kontakt- und Datenschutzbereiche mit ausdrücklich zur Veröffentlichung freigegebenen Angaben.'],
-      en: ['Current explanation of gameplay 0.9.2 / migration.1, the completed launcher 0.5.0 and parallel 0.5.1 development.', 'New German and English reports and FAQ covering migration, infection rules and private profile snapshots.', 'Operator, contact and privacy sections containing details explicitly approved for publication.'],
+      de: ['Aktuelle Einordnung des lokal fertigen Launchers 0.5.1 mit Client/Server 0.9.2 und Installationsrevision migration.1.', 'Geprüfter kanonischer DE/EN-Feed mit Meldungen, Patchnotes, Anleitung und FAQ; zusätzliche Websiteartikel und historische Versionen bleiben erhalten.', 'Betreiber-, Kontakt- und Datenschutzbereiche mit ausdrücklich zur Veröffentlichung freigegebenen Angaben.'],
+      en: ['Current explanation of the locally completed launcher 0.5.1 with client/server 0.9.2 and installer revision migration.1.', 'Verified canonical German and English feed with news, patch notes, guide steps and FAQ; additional website articles and historical versions are retained.', 'Operator, contact and privacy sections containing details explicitly approved for publication.'],
     },
     changed: {
       de: ['Ältere News und Versionsstände bleiben mit ihrem ursprünglichen Zeitpunkt und ausdrücklichem Archivkontext erhalten.', 'Die vom Eigentümer für öffentliche Verwendung bestätigten Projektmotive werden als KI-generierte Konzeptgrafiken eingeordnet; tatsächliche Oberflächenaufnahmen bleiben getrennt.'],
@@ -348,8 +360,8 @@ export const releases: Release[] = [
     },
     fixed: { de: [], en: [] },
     known: {
-      de: ['Die Brücke ist kein Anmelde- oder Lizenznachweis.', 'Die seinerzeit offene technische Launcherintegration wurde später mit 0.5.0 abgeschlossen. Persönliche Anmeldung, sichtbarer Accountwechsel und gemeinsame Sound-/Leistungstests bleiben davon getrennt.', 'Der bisherige Gameplayclient wurde inzwischen lokal auf 0.9.2 / migration.1 aktualisiert. Der aktuelle separate Launcherstand 0.5.0 behält seine abgeschlossene 0.9.1-Integration; kein öffentlicher Download.'],
-      en: ['The bridge is not authentication or proof of entitlement.', 'The technical launcher integration that was pending at the time was subsequently completed in 0.5.0. Personal sign-in, visible account switching and shared sound and performance testing remain separate.', 'The existing gameplay client has since been updated locally to 0.9.2 / migration.1. The current separate launcher 0.5.0 retains its completed 0.9.1 integration; no public download.'],
+      de: ['Die Brücke ist kein Anmelde- oder Lizenznachweis.', 'Die seinerzeit offene technische Launcherintegration wurde später mit 0.5.0 abgeschlossen. Persönliche Anmeldung, sichtbarer Accountwechsel und gemeinsame Sound-/Leistungstests bleiben davon getrennt.', 'Launcher 0.5.0 mit 0.9.1 ist inzwischen historisch. Aktuell ist Launcher 0.5.1 lokal mit Client/Server 0.9.2 und migration.1 fertig; kein öffentlicher Download.'],
+      en: ['The bridge is not authentication or proof of entitlement.', 'The technical launcher integration that was pending at the time was subsequently completed in 0.5.0. Personal sign-in, visible account switching and shared sound and performance testing remain separate.', 'Launcher 0.5.0 with 0.9.1 is now historical. Launcher 0.5.1 is currently complete locally with client/server 0.9.2 and migration.1; no public download.'],
     },
   },
   {
@@ -408,8 +420,8 @@ export const releases: Release[] = [
       en: ['Added revalidation of relevant Forge libraries before launch.', 'Corrected the Quick Play data format and separated direct preparation from the official-launcher fallback.'],
     },
     known: {
-      de: ['Kein Review-Antrag eingereicht; persönliche echte Anmeldung und direkter Spielbeitritt nicht abgenommen.', 'Die historischen 0.4.0-Binärdateien wurden vor der App-Registrierung gebaut; eine spätere Dienstfreigabe benötigt eine passende neu gebaute Anwendung.', 'Produktive Modpack- und Launcherupdatequellen für Freunde fehlen weiterhin.', 'Die geprüfte Modpackintegration dieses historischen Builds war 0.8.0. Der spätere abgeschlossene Launcher 0.5.0 integriert 0.9.1; 0.5.1 / 0.9.2 wird separat entwickelt.'],
-      en: ['No review application submitted; personal live sign-in and direct gameplay joining are not validated.', 'The historical 0.4.0 binaries predate app registration; any future service approval requires an appropriately rebuilt application.', 'Production modpack and launcher update sources for friends are still missing.', 'This historical build’s verified modpack integration was 0.8.0. The later completed launcher 0.5.0 integrates 0.9.1; 0.5.1 / 0.9.2 is separate development.'],
+      de: ['Kein Review-Antrag eingereicht; persönliche echte Anmeldung und direkter Spielbeitritt nicht abgenommen.', 'Die historischen 0.4.0-Binärdateien wurden vor der App-Registrierung gebaut; eine spätere Dienstfreigabe benötigt eine passende neu gebaute Anwendung.', 'Produktive Modpack- und Launcherupdatequellen für Freunde fehlen weiterhin.', 'Die geprüfte Modpackintegration dieses historischen Builds war 0.8.0. Später folgten Launcher 0.5.0 mit 0.9.1 und der lokal fertige Launcher 0.5.1 mit 0.9.2 / migration.1.'],
+      en: ['No review application submitted; personal live sign-in and direct gameplay joining are not validated.', 'The historical 0.4.0 binaries predate app registration; any future service approval requires an appropriately rebuilt application.', 'Production modpack and launcher update sources for friends are still missing.', 'This historical build’s verified modpack integration was 0.8.0. It was followed by launcher 0.5.0 with 0.9.1 and the locally completed launcher 0.5.1 with 0.9.2 / migration.1.'],
     },
   },
   {
@@ -484,3 +496,92 @@ export const releases: Release[] = [
     },
   },
 ];
+
+/** Pinned local input: validated against the completed 0.5.1 handoff before use. */
+export const projectContentSource = {
+  file: 'gameplay-0.9.2-v2.json',
+  sha256: '3d3960bab2ce85565067b6460f48caf1e73837487bf87c5a81fbabb8b61549dd',
+  revision: canonicalContent.revision,
+  publishedAt: canonicalContent.publishedAt,
+  releaseInfo: canonicalContent.releaseInfo,
+} as const;
+
+export const guideSteps = canonicalContent.guideSteps;
+
+const canonicalFaqCategories: Record<string, string> = {
+  versions: 'technical', approval: 'launcher', identity: 'privacy', controls: 'technical',
+  loot: 'general', missions: 'general', 'backpack-death': 'general', npc: 'general',
+  vehicle: 'general', 'research-purchase': 'general', 'economy-hours': 'general',
+  restore: 'technical', 'hordes-conflict': 'technical', apples: 'general',
+  'contract-delivery': 'general', bank: 'general',
+};
+const canonicalFaqs: FAQ[] = canonicalContent.faq.map(faq => ({ ...faq, category: canonicalFaqCategories[faq.id] ?? 'general' }));
+const canonicalFaqIds = new Set(canonicalFaqs.map(faq => faq.id));
+export const faqs: FAQ[] = [
+  ...canonicalFaqs,
+  ...websiteFaqs.filter(faq => !canonicalFaqIds.has(faq.id) && !(faq.id === 'infection-cure' && canonicalFaqIds.has('apples'))),
+];
+
+type CanonicalItem = (typeof canonicalContent.items)[number];
+const paragraphs = (value: string): string[] => value.split(/\n\s*\n/).map(part => part.trim()).filter(Boolean);
+const visibleItems = canonicalContent.items.filter(item =>
+  (item.status === 'approved' || item.status === 'published') && item.visibility === 'public' &&
+  Number.isFinite(Date.parse(item.publishedAt)) && Date.parse(item.publishedAt) <= Date.now(),
+);
+const isHistoricalItem = (item: CanonicalItem) => item.id === 'patch-client-091' || item.id === 'patch-gameplay-090';
+function itemSections(item: CanonicalItem, lang: 'de' | 'en'): Section[] {
+  const sections: Section[] = [{ heading: item.title[lang], paragraphs: paragraphs(item.body[lang]) }];
+  if (isHistoricalItem(item)) sections.unshift({
+    heading: lang === 'de' ? 'Historische Versionsmeldung' : 'Historical version notice',
+    paragraphs: [lang === 'de'
+      ? 'Diese Meldung beschreibt den damaligen Stand. Aktuell ist Launcher 0.5.1 mit Client/Server 0.9.2 und Installationsrevision migration.1 lokal fertig. Die historische Meldung ist keine aktuelle Serverstatusanzeige.'
+      : 'This notice describes the position at that time. Launcher 0.5.1 with client/server 0.9.2 and installer revision migration.1 is now complete locally. The historical notice is not a current server-status display.'],
+  });
+  return sections;
+}
+const canonicalNews: NewsArticle[] = visibleItems.map(item => ({
+  id: item.id,
+  date: item.publishedAt.slice(0, 10),
+  category: item.kind === 'launcherPatchnotes' ? 'launcher' : 'development',
+  title: item.title,
+  summary: isHistoricalItem(item)
+    ? { de: `Historische Versionsmeldung: ${item.summary.de}`, en: `Historical version notice: ${item.summary.en}` }
+    : item.summary,
+  sections: { de: itemSections(item, 'de'), en: itemSections(item, 'en') },
+  art: item.id === 'field-manual-092' || item.id === 'gameplay-092' ? 'outbreak' : 'nightfall',
+}));
+const archivedEditorial: NewsArticle[] = editorialNews.map(article => ({
+  ...article,
+  summary: {
+    de: article.summary.de.startsWith('Archiv') ? article.summary.de : `Archiv vor dem Launcher-0.5.1-Abschluss: ${article.summary.de}`,
+    en: /^(Archive|An archive)/.test(article.summary.en) ? article.summary.en : `Archive before launcher 0.5.1 completion: ${article.summary.en}`,
+  },
+  sections: Object.fromEntries((['de', 'en'] as const).map(lang => [lang, [{
+    heading: lang === 'de' ? 'Archiv: Einordnung zum heutigen Stand' : 'Archive: context for the current state',
+    paragraphs: [lang === 'de'
+      ? 'Der folgende Artikel einschließlich seiner damaligen Planungs- und Nachtragshinweise bleibt als historischer Stand erhalten. Die vollständige lokale Integration ist inzwischen mit Launcher 0.5.1, Client/Server 0.9.2 und migration.1 abgeschlossen. Persönlicher Login und Minecraft-Dienstfreigabe sind davon getrennt und weiterhin offen.'
+      : 'The following article, including its planning notes and updates at that time, is retained as a historical record. Full local integration is now complete with launcher 0.5.1, client/server 0.9.2 and migration.1. Personal sign-in and Minecraft Services approval remain separate and pending.'],
+  }, ...article.sections[lang]]])) as Localized<Section[]>,
+}));
+const newsPriority: Record<string, number> = { 'launcher-051': 3, 'release-092-migration1': 2, 'field-manual-092': 1 };
+export const news: NewsArticle[] = [...canonicalNews, ...archivedEditorial].sort((a, b) =>
+  b.date.localeCompare(a.date) || (newsPriority[b.id] ?? 0) - (newsPriority[a.id] ?? 0),
+);
+
+const patchItems = visibleItems.filter(item => item.kind === 'gameplayPatchnotes' || item.kind === 'launcherPatchnotes');
+const canonicalReleaseNotes = new Map(patchItems.map(item => [
+  `${item.kind === 'launcherPatchnotes' ? 'launcher' : 'gameplay'}:${item.version}`, item,
+]));
+export const releases: Release[] = editorialReleases.map(release => {
+  const item = canonicalReleaseNotes.get(`${release.product}:${release.version}`);
+  if (!item) return release;
+  const field = item.id === 'gameplay-092' ? 'fixed' : 'changed';
+  return {
+    ...release,
+    date: item.publishedAt.slice(0, 10),
+    [field]: {
+      de: [...new Set([...release[field].de, ...paragraphs(item.body.de)])],
+      en: [...new Set([...release[field].en, ...paragraphs(item.body.en)])],
+    },
+  };
+}).sort((a, b) => Number(b.id === 'launcher-051') - Number(a.id === 'launcher-051'));

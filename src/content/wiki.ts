@@ -1,10 +1,9 @@
-import type { WikiArticle } from './types';
+import type { Locale, Localized, Section, WikiArticle } from './types';
+import gameplayContent from './imported/gameplay-0.9.2-v2.json' with { type: 'json' };
+import gameplayReference from './imported/gameplay-0.9.2-reference.json' with { type: 'json' };
 
-// Curated DE/EN summaries of the locally installed gameplay 0.9.2 / migration.1.
-// No private source files are imported at build time. Technical tests are not human acceptance.
-// Launcher 0.5.0 is separate; full 0.9.2 integration for 0.5.1 is not claimed complete.
-
-export const wikiArticles: WikiArticle[] = [
+// Additional website guidance, retained alongside the approved canonical content.
+const curatedWikiArticles: WikiArticle[] = [
   {
     "id": "first-steps",
     "category": "getting-started",
@@ -48,7 +47,7 @@ export const wikiArticles: WikiArticle[] = [
           "heading": "Bevor du losziehst",
           "paragraphs": [
             "Lass dir Zugang und den bisherigen freigegebenen Startweg persönlich vom Betreiber erklären. F6 öffnet das Feldterminal mit den zentralen Spielmenüs. Starte mit Nahrung, medizinischen Vorräten, passender Munition und einem geplanten Rückweg.",
-            "Der separate HoodZombie Launcher steht auf 0.5.0. Seine vollständige 0.9.2-Integration wird für 0.5.1 separat entwickelt. Eine Skin-Vorschau ist reine Personalisierung; sie ersetzt weder Anmeldung noch Spielrecht. Die direkte Microsoft-Anmeldung bleibt bis zur Minecraft-Dienstfreigabe gesperrt."
+            "Der separate HoodZombie Launcher 0.5.1 ist lokal fertiggestellt und für Gameplay 0.9.2 mit migration.1 vorbereitet. Es gibt weiterhin keinen öffentlichen Download. Eine Skin-Vorschau ist reine Personalisierung; sie ersetzt weder Anmeldung noch Spielrecht. Die direkte Microsoft-Anmeldung bleibt bis zur Minecraft-Dienstfreigabe gesperrt."
           ]
         }
       ],
@@ -64,7 +63,7 @@ export const wikiArticles: WikiArticle[] = [
           "heading": "Before heading out",
           "paragraphs": [
             "Ask the operator personally for access and the existing approved launch method. F6 opens the field terminal with the central game menus. Start with food, medical supplies, compatible ammunition and a planned return route.",
-            "The separate HoodZombie Launcher is at 0.5.0. Full 0.9.2 integration is being developed separately for 0.5.1. A skin preview is cosmetic; it cannot replace sign-in or entitlement. Direct Microsoft sign-in remains disabled until Minecraft Services approval is granted."
+            "The separate HoodZombie Launcher 0.5.1 is completed locally and prepared for gameplay 0.9.2 with migration.1. There is still no public download. A skin preview is cosmetic; it cannot replace sign-in or entitlement. Direct Microsoft sign-in remains disabled until Minecraft Services approval is granted."
           ]
         }
       ]
@@ -97,7 +96,6 @@ export const wikiArticles: WikiArticle[] = [
       "migration",
       "migration correction",
       "installationsrevision",
-      "0.5.0",
       "0.5.1"
     ],
     "related": [
@@ -124,7 +122,7 @@ export const wikiArticles: WikiArticle[] = [
         {
           "heading": "Launcher und persönliche Abnahme",
           "paragraphs": [
-            "Der separate Launcher bleibt 0.5.0; die vollständige 0.9.2-Integration für 0.5.1 ist parallele Entwicklungsarbeit. Die Website besitzt eine eigene Versionsnummer. Keine dieser Nummern ersetzt die Minecraft-Dienstfreigabe für die direkte Anmeldung.",
+            "Launcher 0.5.1 ist lokal fertiggestellt und integriert Gameplay 0.9.2 mit migration.1. Vollständige Profilsicherungen, gezielte Hordes-Bestandsmigration und der Erhalt der aktuellen Profilhinweise gehören dazu. Die Website besitzt eine eigene Versionsnummer. Die Minecraft-Dienstfreigabe für die direkte Anmeldung steht weiterhin aus; öffentliche Downloads sind nicht freigegeben.",
             "Lokal produktiv installiert bedeutet keine öffentliche Verteilung. Technische native Prüfungen und synthetisch vorbereitete Fälle sind von menschlichen Spieltests getrennt. Gemeinsames Langzeitspiel, Ton und konkrete Flug- beziehungsweise NPC-Grenzfälle bleiben persönliche Abnahmepunkte."
           ]
         }
@@ -147,7 +145,7 @@ export const wikiArticles: WikiArticle[] = [
         {
           "heading": "Launcher and personal acceptance",
           "paragraphs": [
-            "The separate launcher remains 0.5.0; full 0.9.2 integration for 0.5.1 is parallel development work. The website has its own version number. None of those versions replaces Minecraft Services approval for direct sign-in.",
+            "Launcher 0.5.1 is completed locally and integrates gameplay 0.9.2 with migration.1. It includes complete profile snapshots, targeted migration of existing Hordes configuration and preservation of current profile hints. The website has its own version number. Minecraft Services approval for direct sign-in is still pending; public downloads are not approved.",
             "A local production installation does not mean public distribution. Native technical tests and synthetically prepared cases are separate from human playtests. Extended group play, audio and specific flight or NPC boundary cases remain personal acceptance tasks."
           ]
         }
@@ -1757,7 +1755,7 @@ export const wikiArticles: WikiArticle[] = [
           "heading": "Fehler nachvollziehbar melden",
           "paragraphs": [
             "Bewahre die konkrete Fehlermeldung und den Versionsstand auf. Teile nur die zur Diagnose nötigen Angaben mit dem Betreiber; prüfe Protokolle und Screenshots vor Weitergabe auf persönliche Daten. Passwörter, OAuth-Codes und Tokens gehören nie in eine Supportnachricht.",
-            "Eine gesperrte Direktanmeldung im Launcher ist bei ausstehender Minecraft-Dienstfreigabe beabsichtigt. Ein sichtbarer Skin beweist keine Anmeldung. Launcher 0.5.0 und die parallele 0.5.1-Integration sind vom bereits installierten Gameplay 0.9.2 zu unterscheiden."
+            "Eine gesperrte Direktanmeldung im Launcher ist bei ausstehender Minecraft-Dienstfreigabe beabsichtigt. Ein sichtbarer Skin beweist keine Anmeldung. Launcher 0.5.1 integriert den lokal freigegebenen Gameplaystand 0.9.2 / migration.1; daraus folgt keine öffentliche Verfügbarkeit oder persönliche Spielabnahme."
           ]
         },
         {
@@ -1780,7 +1778,7 @@ export const wikiArticles: WikiArticle[] = [
           "heading": "Report a useful, safe error",
           "paragraphs": [
             "Keep the exact error message and version information. Share only necessary details with the operator; review logs and screenshots for personal information before sending them. Passwords, OAuth codes and tokens never belong in a support message.",
-            "Blocked direct sign-in in the launcher is intentional while Minecraft Services approval is pending. A visible skin does not prove authentication. Launcher 0.5.0 and parallel 0.5.1 integration are separate from the already installed gameplay 0.9.2."
+            "Blocked direct sign-in in the launcher is intentional while Minecraft Services approval is pending. A visible skin does not prove authentication. Launcher 0.5.1 integrates the locally approved gameplay 0.9.2 / migration.1; this does not establish public availability or personal gameplay acceptance."
           ]
         },
         {
@@ -1794,3 +1792,243 @@ export const wikiArticles: WikiArticle[] = [
     }
   }
 ];
+
+/** Stable website routes for every reviewed canonical wiki entry. */
+export const canonicalWikiTargets: Record<string, string> = {
+  start: 'first-steps', terminal: 'controls', backpacks: 'backpacks',
+  expeditions: 'missions', personnel: 'recruits', medicine: 'medicine',
+  vehicles: 'vehicles', loot: 'loot', research: 'research', economy: 'economy',
+  bridge: 'bridge', 'planned-world': 'planned-world', 'planned-systems': 'planned-systems',
+  settlement: 'settlement', 'npc-classes': 'npc-classes', factions: 'diplomacy',
+  'catalog-arms': 'catalog-arms', 'catalog-medical': 'catalog-medical',
+  'catalog-supplies': 'catalog-supplies', 'catalog-services': 'catalog-services',
+  recipes: 'recipes', migration: 'migration', troubleshooting: 'troubleshooting',
+};
+
+interface CanonicalWikiEntry {
+  id: string;
+  title: Localized<string>;
+  body: Localized<string>;
+  status: string;
+  visibility?: string;
+  publishedAt?: string;
+}
+type NewArticleDetails = Pick<WikiArticle, 'category' | 'summary' | 'keywords' | 'related'>;
+const newArticleDetails: Record<string, NewArticleDetails> = {
+  bridge: {
+    category: 'getting-started',
+    summary: { de: 'Was der lokale Profilhinweis enthält, wann er entsteht und warum er keine Anmeldung ist.', en: 'What the local profile hint contains, when it is written and why it is not sign-in.' },
+    keywords: ['skin', 'bridge', 'brücke', 'profil', 'profile', 'privacy', 'datenschutz', 'opt-in', 'identity', 'identität'],
+    related: ['first-steps', 'versions', 'migration', 'troubleshooting'],
+  },
+  'planned-world': {
+    category: 'survival',
+    summary: { de: 'Große neue Stadtgebiete, Konvois und NPC-Außenposten bleiben Wünsche. Kleine POIs und fünf Missionstypen sind bereits vorhanden.', en: 'Large new districts, convoys and NPC outposts remain requests. Small POIs and five mission types already exist.' },
+    keywords: ['planned', 'geplant', 'roadmap', 'welt', 'world', 'hospital', 'krankenhaus', 'police', 'polizei', 'convoy', 'konvoi'],
+    related: ['loot', 'missions', 'base-building', 'planned-systems'],
+  },
+  'planned-systems': {
+    category: 'progression',
+    summary: { de: 'Industrie, Kasino, neue Arbeitsberufe und bewaffnete Militärtechnik sind keine aktivierten Systeme.', en: 'Industry, casino, new working professions and armed military technology are not activated systems.' },
+    keywords: ['planned', 'geplant', 'industry', 'industrie', 'casino', 'kasino', 'military', 'militär', 'create', 'jobs', 'berufe'],
+    related: ['research', 'catalog-services', 'npc-classes', 'helicopter'],
+  },
+  settlement: {
+    category: 'community',
+    summary: { de: 'Alle acht Siedlungsstufen mit exakten Übergangskosten, Gebietsmaximum und Claim-Bedingungen.', en: 'All eight settlement levels with exact transition costs, claim limits and territory requirements.' },
+    keywords: ['settlement', 'siedlung', 'levels', 'stufen', 'claims', 'gebiete', 'costs', 'kosten', 'clan', 'hq'],
+    related: ['clans', 'base-building', 'research', 'economy'],
+  },
+  'npc-classes': {
+    category: 'community',
+    summary: { de: 'Sechs aktive Klassen: Forschungsstufe, Fraktion, Mindestruf und Preis pro gebundenem Rekrutierungsvertrag.', en: 'Six active classes: research level, faction, minimum reputation and price per bound recruitment contract.' },
+    keywords: ['NPC', 'classes', 'klassen', 'recruitment', 'rekrutierung', 'contract', 'vertrag', 'reputation', 'ruf', 'personnel', 'personal'],
+    related: ['recruits', 'diplomacy', 'research', 'catalog-services'],
+  },
+  'catalog-arms': {
+    category: 'equipment',
+    summary: { de: 'Konfigurierte Waffen-, Munitions- und Aufsatzangebote mit Stückzahl, persönlichem Kaufpreis und Forschungsgrenze.', en: 'Configured weapon, ammunition and attachment offers with quantities, personal purchase prices and research gates.' },
+    keywords: ['catalog', 'katalog', 'price', 'preis', 'weapon', 'waffe', 'ammo', 'munition', 'attachments', 'aufsätze', 'tacz'],
+    related: ['weapons', 'ammunition', 'research', 'economy'],
+  },
+  'catalog-medical': {
+    category: 'survival',
+    summary: { de: 'Medizin, Arztleistungen und Laborangebote: Menge, Einzelpreis, Freischaltung und Sperrstatus getrennt lesen.', en: 'Medicine, doctor services and laboratory offers: distinguish quantity, individual price, unlock and lock status.' },
+    keywords: ['catalog', 'katalog', 'medicine', 'medizin', 'antidote', 'gegenmittel', 'bandage', 'verband', 'doctor', 'arzt', 'price', 'preis'],
+    related: ['medicine', 'infection', 'revival', 'recipes'],
+  },
+  'catalog-supplies': {
+    category: 'equipment',
+    summary: { de: 'Küche, Versorgung, Kleidung und fünf Rucksackgrößen mit exakten konfigurierten Kaufbedingungen.', en: 'Kitchen, supplies, clothing and five backpack sizes with exact configured purchase requirements.' },
+    keywords: ['catalog', 'katalog', 'supplies', 'versorgung', 'backpack', 'rucksack', 'kitchen', 'küche', 'clothing', 'kleidung', 'trade', 'handel'],
+    related: ['backpacks', 'economy', 'research', 'recipes'],
+  },
+  'catalog-services': {
+    category: 'progression',
+    summary: { de: 'Fahrzeug- und NPC-Verträge, Versorgung und geplante Ausbauangebote. Ein Vertrag ist noch keine reale Einheit.', en: 'Vehicle and NPC contracts, supplies and planned development offers. A contract is not yet a real unit.' },
+    keywords: ['catalog', 'katalog', 'services', 'dienste', 'vehicle', 'fahrzeug', 'NPC', 'contract', 'vertrag', 'fuel', 'treibstoff', 'repair', 'reparatur'],
+    related: ['vehicles', 'fuel-repairs', 'npc-classes', 'planned-systems'],
+  },
+  recipes: {
+    category: 'progression',
+    summary: { de: 'Das freie Pflasterrezept und die Grenzen von Maschinen-, Waffen-, Rucksack- und Fahrzeugrezepten.', en: 'The freely craftable dressing recipe and the limits of machine, weapon, backpack and vehicle recipes.' },
+    keywords: ['recipe', 'rezept', 'crafting', 'herstellung', 'plaster', 'pflaster', 'dye', 'umfärben', 'wool', 'wolle', 'paper', 'papier'],
+    related: ['medicine', 'research', 'catalog-supplies', 'catalog-services'],
+  },
+  migration: {
+    category: 'troubleshooting',
+    summary: { de: 'Bekannte Hordes-Dateien gezielt migrieren, eigene Werte erhalten und vollständige Profile bewusst wiederherstellen.', en: 'Migrate recognised Hordes files narrowly, preserve custom values and deliberately restore complete profiles.' },
+    keywords: ['migration', 'migration.1', 'hordes', 'keep', 'conflict', 'konflikt', 'backup', 'sicherung', 'restore', 'wiederherstellung', 'snapshot'],
+    related: ['versions', 'troubleshooting', 'bridge', 'infection'],
+  },
+};
+
+const additionalRelated: Record<string, string[]> = {
+  'first-steps': ['bridge', 'migration'], controls: ['recipes'],
+  backpacks: ['catalog-supplies', 'recipes'], missions: ['planned-world'],
+  recruits: ['npc-classes', 'catalog-services'], medicine: ['catalog-medical', 'recipes'],
+  vehicles: ['catalog-services', 'migration'], loot: ['planned-world'],
+  research: ['settlement', 'catalog-arms', 'catalog-medical', 'catalog-services'],
+  economy: ['catalog-supplies', 'catalog-services'], diplomacy: ['npc-classes'],
+  troubleshooting: ['migration', 'bridge'],
+};
+
+const branchHeadings: Record<string, Localized<string>> = {
+  food: { de: 'Ernährung und Küche', en: 'Food and kitchens' },
+  medicine: { de: 'Medizin und Forschung', en: 'Medicine and research' },
+  arms: { de: 'Waffenversorgung', en: 'Weapon supply' },
+  defense: { de: 'Verteidigung', en: 'Defence' },
+  logistics: { de: 'Logistik und Transport', en: 'Logistics and transport' },
+  industry: { de: 'Werkstatt und Industrie', en: 'Workshops and industry' },
+  trade: { de: 'Handel', en: 'Trade' },
+  entertainment: { de: 'Freizeit', en: 'Recreation' },
+  diplomacy: { de: 'Personal und Fraktionskontakte', en: 'Personnel and faction contacts' },
+};
+
+const proseHeadings: Record<string, Localized<string[]>> = {
+  start: { de: ['Freigegebener Versionsstand', 'Spielvorbereitung und Anmeldung'], en: ['Approved versions', 'Game preparation and sign-in'] },
+  terminal: { de: ['Feldterminal', 'Standardtasten', 'Persönliche Belegungen'], en: ['Field terminal', 'Default keys', 'Personal bindings'] },
+  backpacks: { de: ['Kauf und Tragen', 'Kapazität und Anpassung', 'Tod und Verlust', 'Kapazitätsgrenzen'], en: ['Purchase and carrying', 'Capacity and customisation', 'Death and loss', 'Capacity limits'] },
+  expeditions: { de: ['Auftragsziele', 'Teilnahme und gemeinsame Belohnung', 'Kontingente und Standorte'], en: ['Mission objectives', 'Participation and shared rewards', 'Quotas and sites'] },
+  personnel: { de: ['Rekrutierung', 'Echte Ausrüstung', 'Diplomatie und Befehle', 'Schutzregeln in 0.9.2'], en: ['Recruitment', 'Real equipment', 'Diplomacy and commands', 'Safeguards in 0.9.2'] },
+  medicine: { de: ['Körperteile, Blut und Infektion', 'Eine Behandlung beginnen', 'Infektion und Rettung', 'Gegenmittel in 0.9.2', 'Rettungsfrist und Arztleistungen'], en: ['Body regions, blood and infection', 'Starting treatment', 'Infection and rescue', 'Antidotes in 0.9.2', 'Rescue window and doctor services'] },
+  vehicles: { de: ['Forschung und persönlicher Kauf', 'Einsteigen, Cargo und Motor', 'Betrieb und Verlust', 'Vertrag und tatsächliche Ausgabe', 'Treibstoff und Reparatur'], en: ['Research and personal purchase', 'Entry, cargo and engine', 'Operation and loss', 'Contract and actual delivery', 'Fuel and repair'] },
+  loot: { de: ['Drei kleine Expeditionsorte', 'Persönliche und gemeinsame Beute', 'Stadtgefahren und Grenzen'], en: ['Three small expedition sites', 'Personal and shared loot', 'City hazards and limits'] },
+  economy: { de: ['Persönliche Marken und Clan-Kasse', 'Testpreise und Fortschritt'], en: ['Personal tokens and clan treasury', 'Test prices and progression'] },
+  bridge: { de: ['Der lokale Hinweis', 'Freiwillige Auswahl', 'Erhalt bei Update und Wiederherstellung'], en: ['The local hint', 'Optional selection', 'Preservation during updates and restoration'] },
+  settlement: { de: ['Stufen und Kosten', 'Gebietsregeln'], en: ['Levels and costs', 'Territory rules'] },
+  'npc-classes': { de: ['Vertrag und Einlösung', 'Geplante Berufsrollen'], en: ['Contract and redemption', 'Planned professions'] },
+  factions: { de: ['Fraktionen und persönlicher Startruf', 'Rufgrenzen und Konsequenzen'], en: ['Factions and initial personal reputation', 'Reputation thresholds and consequences'] },
+  recipes: { de: ['Erlaubte und gesperrte Herstellungswege'], en: ['Allowed and blocked crafting routes'] },
+  migration: { de: ['Gezielte Bestandsmigration', 'Konflikte und vollständige Wiederherstellung'], en: ['Targeted migration of existing files', 'Conflicts and complete restoration'] },
+  troubleshooting: { de: ['Version und Anmeldung', 'Installation und Verbindung', 'Skin, Tasten und Diagnose'], en: ['Version and sign-in', 'Installation and connectivity', 'Skin, controls and diagnostics'] },
+};
+
+/** Approved editorial corrections. The source JSON remains byte-for-byte unchanged. */
+export function canonicalWikiBody(entry: CanonicalWikiEntry, lang: Locale): string {
+  let body = entry.body[lang];
+  if (entry.id === 'vehicles') {
+    body = body.replace(
+      lang === 'de' ? 'Kanisterproduktion, Fuel-Loot und entsprechende Missionsbelohnungen sind nicht aktiv.' : 'Canister production, fuel loot and corresponding mission rewards are inactive.',
+      lang === 'de'
+        ? 'Im Fahrzeugregister stehen Kanisterproduktion sowie Loot- und Missionsbelohnungsflags auf deaktiviert. Daraus folgt keine pauschale Aussage über separate POI-Beutetabellen oder garantierte Kanisterfunde.'
+        : 'The vehicle registry disables canister production and its loot and mission reward flags. This does not establish a general claim about separate POI loot tables or guaranteed canister finds.',
+    );
+  }
+  if (entry.id === 'troubleshooting') {
+    body = body.replace(/127(?:\.0){2}\.1/g, lang === 'de' ? 'Lokaler Loopback' : 'Local loopback');
+  }
+  return body;
+}
+
+function canonicalSections(entry: CanonicalWikiEntry, lang: Locale): Section[] {
+  const blocks = canonicalWikiBody(entry, lang).split(/\n{2,}/).map(block => block.trim()).filter(Boolean);
+  if (entry.id === 'research') {
+    const groups = new Map<string, string[]>();
+    for (const block of blocks.slice(1)) {
+      const techId = block.match(/\[([a-z0-9_]+)\]/)?.[1];
+      const tech = gameplayReference.technologies.find(item => item.id === techId);
+      if (!tech) throw new Error('Unmapped canonical research record');
+      const group = groups.get(tech.branch) ?? [];
+      group.push(block);
+      groups.set(tech.branch, group);
+    }
+    return [
+      { heading: lang === 'de' ? 'Gemeinsame Freischaltung: 38 Technologien, 22 aktiv, 16 geplant oder gesperrt' : 'Shared unlocks: 38 technologies, 22 active, 16 planned or locked', paragraphs: [blocks[0]] },
+      ...[...groups].map(([branch, list]) => ({ heading: branchHeadings[branch][lang], paragraphs: [], list })),
+    ];
+  }
+
+  const sections: Section[] = [];
+  const headings = proseHeadings[entry.id]?.[lang];
+  let proseIndex = 0;
+  let current: Section | undefined;
+  for (const block of blocks) {
+    if (block.endsWith(':') && block.length < 140 && !block.includes(' · ')) {
+      current = { heading: block, paragraphs: [] };
+      sections.push(current);
+      continue;
+    }
+    if (block.includes(' · ')) {
+      if (!current) {
+        current = { heading: headings?.[proseIndex++] ?? (lang === 'de' ? 'Konfigurierte Werte und Voraussetzungen' : 'Configured values and requirements'), paragraphs: [] };
+        sections.push(current);
+      }
+      current.list ??= [];
+      current.list.push(block);
+      continue;
+    }
+    current = {
+      heading: headings?.[proseIndex] ?? (entry.id.startsWith('catalog-')
+        ? (proseIndex === 0 ? (lang === 'de' ? 'Persönlicher Kaufkatalog' : 'Personal purchase catalog') : (lang === 'de' ? 'Bedienung und Grenzen' : 'Use and limits'))
+        : (lang === 'de' ? 'Stand und Grenzen' : 'Status and limits')),
+      paragraphs: [block],
+    };
+    proseIndex += 1;
+    sections.push(current);
+  }
+  return sections;
+}
+
+const canonicalEntries = (gameplayContent.wiki as CanonicalWikiEntry[]).filter(entry =>
+  ['available', 'planned', 'development'].includes(entry.status)
+  && !['hidden', 'draft'].includes(entry.visibility ?? '')
+  && Date.parse(entry.publishedAt ?? gameplayContent.publishedAt) <= Date.now(),
+);
+if (gameplayContent.schemaVersion !== 2 || gameplayContent.revision !== 'gameplay-0.9.2-migration.1-launcher-0.5.1') {
+  throw new Error('Unexpected canonical gameplay content revision');
+}
+
+const mergedWiki = new Map(curatedWikiArticles.map(article => [article.id, article]));
+for (const entry of canonicalEntries) {
+  const id = canonicalWikiTargets[entry.id];
+  if (!id) throw new Error('Canonical wiki entry has no reviewed website mapping');
+  const existing = mergedWiki.get(id);
+  const details = existing ?? newArticleDetails[id];
+  if (!details) throw new Error('Canonical wiki entry has no editorial metadata');
+  const sections: WikiArticle['sections'] = { de: canonicalSections(entry, 'de'), en: canonicalSections(entry, 'en') };
+  // Keep distinct, still-correct website guidance alongside the complete canonical texts.
+  for (const lang of ['de', 'en'] as const) {
+    if (id === 'first-steps' && existing) sections[lang].push({
+      heading: lang === 'de' ? 'Private Spielgruppe und Vorbereitung' : 'Private player group and preparation',
+      paragraphs: [existing.sections[lang][0].paragraphs[0], existing.sections[lang][1].paragraphs[0]],
+    });
+    if (id === 'backpacks' && existing) sections[lang].push(existing.sections[lang][2]);
+    if (id === 'missions' && existing) sections[lang].push(existing.sections[lang][2]);
+    if (id === 'economy' && existing) sections[lang].push(existing.sections[lang][2]);
+    if (id === 'diplomacy' && existing) sections[lang].push(existing.sections[lang][1]);
+  }
+  mergedWiki.set(id, {
+    id, category: details.category, title: entry.title, summary: details.summary,
+    status: entry.status === 'planned' ? 'planned' : entry.status === 'development' ? 'development' : 'documented',
+    keywords: [...new Set([...details.keywords, entry.id, entry.title.de, entry.title.en])],
+    sections,
+    related: [...new Set([...details.related, ...(additionalRelated[id] ?? [])])],
+  });
+}
+
+export const wikiArticles: WikiArticle[] = [...mergedWiki.values()];
+const wikiIds = new Set(wikiArticles.map(article => article.id));
+for (const article of wikiArticles) {
+  if (article.related.some(id => !wikiIds.has(id) || id === article.id)) throw new Error('Invalid reviewed wiki relationship');
+}

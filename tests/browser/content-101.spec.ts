@@ -1,7 +1,7 @@
 import {test,expect} from '@playwright/test';
-test('current gameplay and unfinished launcher integration remain distinct in both languages',async({page,baseURL})=>{
+test('completed local launcher and pending services remain distinct in both languages',async({page,baseURL})=>{
   for(const lang of ['de','en']){
-    await page.goto(`${baseURL}/${lang}/launcher/application/`);const article=page.locator('.information-article');await expect(article).toContainText('0.9.2');await expect(article).toContainText('migration.1');await expect(article).toContainText('0.5.0');await expect(article).toContainText('0.5.1');await expect(article).toContainText(lang==='de'?'noch nicht abgeschlossen':'is not complete');
+    await page.goto(`${baseURL}/${lang}/launcher/application/`);const article=page.locator('.information-article');await expect(article).toContainText('0.9.2');await expect(article).toContainText('migration.1');await expect(article).toContainText('0.5.1');await expect(article).toContainText(lang==='de'?'lokal fertiggestellt':'locally complete');
     await page.goto(`${baseURL}/${lang}/wiki/versions/`);await expect(page.locator('.wiki-article')).toContainText('0.9.2');await expect(page.locator('.wiki-article')).toContainText('migration.1');
     await page.goto(`${baseURL}/${lang}/`);await expect(page.locator('.site-footer')).toContainText('1.0.1');await expect(page.locator('.footer-disclaimer')).toContainText('Not an official Minecraft product');
   }

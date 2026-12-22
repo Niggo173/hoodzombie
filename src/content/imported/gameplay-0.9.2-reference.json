@@ -1,0 +1,4504 @@
+{
+  "schemaVersion": 1,
+  "kind": "hoodzombie-gameplay-reference",
+  "gameplayVersion": "0.9.2",
+  "installerRevision": "migration.1",
+  "balanceStatus": "provisional configuration values, not gameplay acceptance",
+  "levels": [
+    {
+      "level": 1,
+      "name": {
+        "de_de": "Flüchtlingslager",
+        "en_us": "Refugee Camp"
+      },
+      "claims": 4,
+      "cost": []
+    },
+    {
+      "level": 2,
+      "name": {
+        "de_de": "Außenposten",
+        "en_us": "Outpost"
+      },
+      "claims": 9,
+      "cost": [
+        {
+          "item": "minecraft:cobblestone",
+          "count": 64
+        },
+        {
+          "item": "minecraft:oak_planks",
+          "count": 32
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 16
+        },
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 30
+        }
+      ]
+    },
+    {
+      "level": 3,
+      "name": {
+        "de_de": "Befestigtes Lager",
+        "en_us": "Fortified Camp"
+      },
+      "claims": 16,
+      "cost": [
+        {
+          "item": "minecraft:stone_bricks",
+          "count": 128
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 48
+        },
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 80
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 3
+        }
+      ]
+    },
+    {
+      "level": 4,
+      "name": {
+        "de_de": "Siedlung",
+        "en_us": "Settlement"
+      },
+      "claims": 25,
+      "cost": [
+        {
+          "item": "minecraft:stone_bricks",
+          "count": 256
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 96
+        },
+        {
+          "item": "minecraft:redstone",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 200
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 8
+        }
+      ]
+    },
+    {
+      "level": 5,
+      "name": {
+        "de_de": "Ortschaft",
+        "en_us": "Township"
+      },
+      "claims": 36,
+      "cost": [
+        {
+          "item": "minecraft:stone_bricks",
+          "count": 512
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 192
+        },
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "level": 6,
+      "name": {
+        "de_de": "Kleinstadt",
+        "en_us": "Small Town"
+      },
+      "claims": 49,
+      "cost": [
+        {
+          "item": "minecraft:stone_bricks",
+          "count": 768
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 256
+        },
+        {
+          "item": "minecraft:diamond",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 900
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 16
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "level": 7,
+      "name": {
+        "de_de": "Stadt",
+        "en_us": "City"
+      },
+      "claims": 64,
+      "cost": [
+        {
+          "item": "minecraft:stone_bricks",
+          "count": 1536
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 384
+        },
+        {
+          "item": "minecraft:diamond",
+          "count": 16
+        },
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1800
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 32
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ]
+    },
+    {
+      "level": 8,
+      "name": {
+        "de_de": "Festung",
+        "en_us": "Fortress"
+      },
+      "claims": 81,
+      "cost": [
+        {
+          "item": "minecraft:stone_bricks",
+          "count": 3072
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 512
+        },
+        {
+          "item": "minecraft:diamond",
+          "count": 32
+        },
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 3600
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 32
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 8
+        }
+      ]
+    }
+  ],
+  "technologies": [
+    {
+      "id": "field_kitchen",
+      "branch": "food",
+      "name": {
+        "de_de": "Feldküche",
+        "en_us": "Field Kitchen"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:wheat"
+    },
+    {
+      "id": "cold_storage",
+      "branch": "food",
+      "name": {
+        "de_de": "Kühlkette",
+        "en_us": "Cold Storage"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "field_kitchen"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:wheat"
+    },
+    {
+      "id": "food_processing",
+      "branch": "food",
+      "name": {
+        "de_de": "Lebensmittelverarbeitung",
+        "en_us": "Food Processing"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "cold_storage"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:wheat"
+    },
+    {
+      "id": "industrial_kitchen",
+      "branch": "food",
+      "name": {
+        "de_de": "Industrieküche",
+        "en_us": "Industrial Kitchen"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "food_processing"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:wheat"
+    },
+    {
+      "id": "field_medicine",
+      "branch": "medicine",
+      "name": {
+        "de_de": "Sanitätsstation",
+        "en_us": "Aid Station"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "icon": "firstaid:bandage",
+      "description": {
+        "de_de": "Sterile Verbände, Schienen, Schmerzmittel und Erste-Hilfe-Sets separat nachkaufen. Einfache Bandagen bleiben ohne Clan herstellbar.",
+        "en_us": "Restock sterile dressings, splints, painkillers and first-aid kits through separate purchases. Basic bandages remain craftable without a clan."
+      }
+    },
+    {
+      "id": "infection_lab",
+      "branch": "medicine",
+      "name": {
+        "de_de": "Krankenstation",
+        "en_us": "Infirmary"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "field_medicine"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "hoodzombie:blood_bag",
+      "description": {
+        "de_de": "Arztbelege, Blutkonserven und Infusionen separat kaufen. Belege werden erst beim Arzt für die jeweilige Leistung verbraucht.",
+        "en_us": "Buy doctor receipts, blood bags and IV bags separately. Receipts are consumed at the doctor for their specific service."
+      }
+    },
+    {
+      "id": "trauma_center",
+      "branch": "medicine",
+      "name": {
+        "de_de": "Medizinlabor",
+        "en_us": "Medical Laboratory"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "infection_lab"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "hoodzombie:infection_test",
+      "description": {
+        "de_de": "Infektionstests, Antibiotika und Stimulanzien zuverlässig nachkaufen. Seltene gefundene Tests lassen sich schon vorher verwenden.",
+        "en_us": "Reliably restock infection tests, antibiotics and stimulants. Rare scavenged tests can be used before this research."
+      }
+    },
+    {
+      "id": "advanced_medicine",
+      "branch": "medicine",
+      "name": {
+        "de_de": "Forschungszentrum",
+        "en_us": "Research Center"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "trauma_center"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "hoodzombie:zombie_antidote",
+      "description": {
+        "de_de": "Seltene Gegenmittel, chirurgische Sets und Defibrillatoren separat mit medizinischer Ausrüstung bezahlen.",
+        "en_us": "Purchase rare antidotes, surgical kits and defibrillators separately using medical supplies."
+      }
+    },
+    {
+      "id": "field_weapons",
+      "branch": "arms",
+      "name": {
+        "de_de": "Waffenversorgung",
+        "en_us": "Arms Supply"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:crossbow"
+    },
+    {
+      "id": "optics",
+      "branch": "arms",
+      "name": {
+        "de_de": "Optikwerkstatt",
+        "en_us": "Optics Workshop"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "field_weapons"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:crossbow"
+    },
+    {
+      "id": "suppression",
+      "branch": "arms",
+      "name": {
+        "de_de": "Präzision & Schalldämpfer",
+        "en_us": "Precision & Suppression"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "optics"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:crossbow"
+    },
+    {
+      "id": "military_supply",
+      "branch": "arms",
+      "name": {
+        "de_de": "Militärversorgung",
+        "en_us": "Military Supply"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "suppression"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:crossbow"
+    },
+    {
+      "id": "perimeter_alarm",
+      "branch": "defense",
+      "name": {
+        "de_de": "Gebietsalarm",
+        "en_us": "Perimeter Alarm"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:shield"
+    },
+    {
+      "id": "security_systems",
+      "branch": "defense",
+      "name": {
+        "de_de": "Sicherheitstechnik",
+        "en_us": "Security Systems"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "perimeter_alarm"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:shield"
+    },
+    {
+      "id": "automated_defense",
+      "branch": "defense",
+      "name": {
+        "de_de": "Automatische Verteidigung",
+        "en_us": "Automated Defense"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "security_systems"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:shield"
+    },
+    {
+      "id": "fortress_defense",
+      "branch": "defense",
+      "name": {
+        "de_de": "Festungsverteidigung",
+        "en_us": "Fortress Defense"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "automated_defense"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:shield"
+    },
+    {
+      "id": "logistics_routes",
+      "branch": "logistics",
+      "name": {
+        "de_de": "Logistikwege",
+        "en_us": "Logistics Routes"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:compass"
+    },
+    {
+      "id": "garage",
+      "branch": "logistics",
+      "name": {
+        "de_de": "Fahrzeuggarage",
+        "en_us": "Vehicle Garage"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "logistics_routes",
+        "workshop"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:compass",
+      "description": {
+        "de_de": "Pickup-Verträge separat kaufen; physisch im eigenen Gebiet abstellen.",
+        "en_us": "Purchase pickup contracts separately; park physical vehicles in your territory."
+      }
+    },
+    {
+      "id": "heavy_transport",
+      "branch": "logistics",
+      "name": {
+        "de_de": "Mechanikerwerkstatt",
+        "en_us": "Mechanic Workshop"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "garage"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:compass",
+      "description": {
+        "de_de": "Lkw-Verträge und volle Werkstattreparatur. Native Bauteilschäden sind nicht erfunden.",
+        "en_us": "Truck contracts and full workshop repairs. Native component damage is not fabricated."
+      }
+    },
+    {
+      "id": "air_transport",
+      "branch": "logistics",
+      "name": {
+        "de_de": "Hangar und Transportflug",
+        "en_us": "Hangar and Air Transport"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "heavy_transport"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:compass",
+      "description": {
+        "de_de": "Unbewaffnete Transporthelikopter separat kaufen. Benötigt keinen geplanten Militärzweig.",
+        "en_us": "Purchase unarmed transport helicopters separately. Does not require the planned military branch."
+      }
+    },
+    {
+      "id": "workshop",
+      "branch": "industry",
+      "name": {
+        "de_de": "Provisorische Werkstatt",
+        "en_us": "Provisional Workshop"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:comparator",
+      "description": {
+        "de_de": "Werkstattkontakt, Treibstoff und einfache echte Fahrzeugreparatur. Keine automatische Produktion.",
+        "en_us": "Workshop contact, fuel and basic real vehicle repairs. No automatic production."
+      }
+    },
+    {
+      "id": "power_grid",
+      "branch": "industry",
+      "name": {
+        "de_de": "Stromversorgung",
+        "en_us": "Power Grid"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "workshop"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:comparator"
+    },
+    {
+      "id": "mechanical_industry",
+      "branch": "industry",
+      "name": {
+        "de_de": "Mechanische Produktion",
+        "en_us": "Mechanical Production"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "power_grid"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:comparator"
+    },
+    {
+      "id": "heavy_industry",
+      "branch": "industry",
+      "name": {
+        "de_de": "Schwerindustrie",
+        "en_us": "Heavy Industry"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "mechanical_industry"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:comparator"
+    },
+    {
+      "id": "market",
+      "branch": "trade",
+      "name": {
+        "de_de": "Versorgungsmarkt",
+        "en_us": "Supply Market"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:emerald"
+    },
+    {
+      "id": "trading_post",
+      "branch": "trade",
+      "name": {
+        "de_de": "Handelsposten",
+        "en_us": "Trading Post"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "market"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:emerald"
+    },
+    {
+      "id": "regional_trade",
+      "branch": "trade",
+      "name": {
+        "de_de": "Regionalhandel",
+        "en_us": "Regional Trade"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "trading_post"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:emerald"
+    },
+    {
+      "id": "exchange",
+      "branch": "trade",
+      "name": {
+        "de_de": "Handelszentrum",
+        "en_us": "Trading Exchange"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "regional_trade"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:emerald"
+    },
+    {
+      "id": "recreation",
+      "branch": "entertainment",
+      "name": {
+        "de_de": "Aufenthaltsraum",
+        "en_us": "Common Room"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:jukebox"
+    },
+    {
+      "id": "games_hall",
+      "branch": "entertainment",
+      "name": {
+        "de_de": "Spielhalle",
+        "en_us": "Games Hall"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "recreation"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:jukebox"
+    },
+    {
+      "id": "casino",
+      "branch": "entertainment",
+      "name": {
+        "de_de": "Casino",
+        "en_us": "Casino"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "games_hall"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:jukebox"
+    },
+    {
+      "id": "high_rollers",
+      "branch": "entertainment",
+      "name": {
+        "de_de": "Casino-Ausbau",
+        "en_us": "Casino Expansion"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "casino"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:jukebox"
+    },
+    {
+      "id": "radio_contacts",
+      "branch": "diplomacy",
+      "name": {
+        "de_de": "Personalverwaltung",
+        "en_us": "Personnel Office"
+      },
+      "tier": 1,
+      "level": 2,
+      "requires": [],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 45
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:research_notes",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:player_head",
+      "description": {
+        "de_de": "Öffnet Fraktionskontakte und die Klasse Wachposten. Jeder NPC benötigt danach einen eigenen bezahlten Vertrag.",
+        "en_us": "Opens faction contacts and the Lookout class. Each NPC then requires a separately paid contract."
+      }
+    },
+    {
+      "id": "recruitment",
+      "branch": "diplomacy",
+      "name": {
+        "de_de": "Wachmannschaft",
+        "en_us": "Guard Detail"
+      },
+      "tier": 2,
+      "level": 3,
+      "requires": [
+        "radio_contacts"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 130
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:research_notes",
+          "count": 3
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 1
+        }
+      ],
+      "icon": "minecraft:player_head",
+      "description": {
+        "de_de": "Schaltet die Klassen Wache und Patrouille frei. Persönliche Anwerbung, Ausrüstung und Munitionsbedarf bleiben getrennt.",
+        "en_us": "Unlocks Guard and Patrol classes. Personal hiring, equipment and ammunition remain separate."
+      }
+    },
+    {
+      "id": "alliances",
+      "branch": "diplomacy",
+      "name": {
+        "de_de": "Kaserne & Ausbildung",
+        "en_us": "Barracks & Training"
+      },
+      "tier": 3,
+      "level": 5,
+      "requires": [
+        "recruitment"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 450
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:research_notes",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:player_head",
+      "description": {
+        "de_de": "Schaltet Schützen und Begleitschutz mit erworbenem Fraktionsvertrauen frei.",
+        "en_us": "Unlocks Rifleman and Bodyguard classes with earned faction trust."
+      }
+    },
+    {
+      "id": "faction_command",
+      "branch": "diplomacy",
+      "name": {
+        "de_de": "Fraktionskommando",
+        "en_us": "Faction Command"
+      },
+      "tier": 4,
+      "level": 7,
+      "requires": [
+        "alliances"
+      ],
+      "available": true,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1500
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 128
+        },
+        {
+          "item": "hoodzombie:research_notes",
+          "count": 20
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:player_head",
+      "description": {
+        "de_de": "Schaltet fortgeschrittene Tier-3-Wachen frei. Neue NPCs übernehmen niemals die Erfahrung verstorbener Soldaten.",
+        "en_us": "Unlocks advanced tier-3 guards. New NPCs never inherit a dead soldier’s experience."
+      }
+    },
+    {
+      "id": "elite_training",
+      "branch": "diplomacy",
+      "name": {
+        "de_de": "Eliteausbildung",
+        "en_us": "Elite Training"
+      },
+      "tier": 5,
+      "level": 8,
+      "requires": [
+        "faction_command"
+      ],
+      "available": false,
+      "cost": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2400
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:netherite_helmet",
+      "description": {
+        "de_de": "Geplant: Noch keine zusätzliche geprüfte Eliteklasse. Die Forschung kann bis dahin nichts abbuchen.",
+        "en_us": "Planned: no additional verified elite class yet. Research cannot charge anything until it exists."
+      }
+    },
+    {
+      "id": "military_garage",
+      "branch": "logistics",
+      "name": {
+        "de_de": "Militärgarage",
+        "en_us": "Military Garage"
+      },
+      "tier": 5,
+      "level": 7,
+      "requires": [
+        "heavy_transport",
+        "military_supply"
+      ],
+      "available": false,
+      "cost": [],
+      "icon": "minecraft:gray_dye",
+      "description": {
+        "de_de": "Geplant: Panzerung und Militärfahrzeuge sind noch nicht freigegeben. Keine Zahlung möglich.",
+        "en_us": "Planned: armored and military vehicles are not available yet. Cannot charge resources."
+      }
+    }
+  ],
+  "catalog": [
+    {
+      "id": "cooking_pot",
+      "name": {
+        "de_de": "Kochtopf",
+        "en_us": "Cooking Pot"
+      },
+      "item": "farmersdelight:cooking_pot",
+      "count": 1,
+      "nbt": null,
+      "tech": "field_kitchen",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 8
+        }
+      ],
+      "category": "food",
+      "facility": true,
+      "available": true,
+      "description": {
+        "de_de": "Kocht mehrportionige Mahlzeiten aus mehreren Zutaten. Benötigt eine passende Wärmequelle.",
+        "en_us": "Cooks multi-serving meals from several ingredients. Requires a suitable heat source."
+      }
+    },
+    {
+      "id": "stove",
+      "name": {
+        "de_de": "Herd",
+        "en_us": "Stove"
+      },
+      "item": "farmersdelight:stove",
+      "count": 1,
+      "nbt": null,
+      "tech": "field_kitchen",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 6
+        }
+      ],
+      "category": "food",
+      "facility": true,
+      "available": true,
+      "description": {
+        "de_de": "Wärmequelle zum Kochen und Braten; versorgt den Kochtopf darüber.",
+        "en_us": "Heat source for cooking and frying; heats a cooking pot placed above it."
+      }
+    },
+    {
+      "id": "fridge",
+      "name": {
+        "de_de": "Kühlschrank",
+        "en_us": "Fridge"
+      },
+      "item": "cookingforblockheads:fridge",
+      "count": 1,
+      "nbt": null,
+      "tech": "cold_storage",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 20
+        }
+      ],
+      "category": "food",
+      "facility": true,
+      "available": true,
+      "description": {
+        "de_de": "Zutatenlager für das Küchennetzwerk. Dieses Paket hat derzeit kein Verderbnis-System.",
+        "en_us": "Ingredient storage for the kitchen network. This pack currently has no food spoilage mechanic."
+      }
+    },
+    {
+      "id": "counter",
+      "name": {
+        "de_de": "Küchentheke",
+        "en_us": "Kitchen Counter"
+      },
+      "item": "cookingforblockheads:counter",
+      "count": 1,
+      "nbt": null,
+      "tech": "cold_storage",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 3
+        }
+      ],
+      "category": "food",
+      "facility": true,
+      "available": true,
+      "description": {
+        "de_de": "Stauraum für Zutaten im verbundenen Küchennetzwerk.",
+        "en_us": "Ingredient storage for a connected kitchen network."
+      }
+    },
+    {
+      "id": "cooking_table",
+      "name": {
+        "de_de": "Kochtisch",
+        "en_us": "Cooking Table"
+      },
+      "item": "cookingforblockheads:cooking_table",
+      "count": 1,
+      "nbt": null,
+      "tech": "cold_storage",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 12
+        }
+      ],
+      "category": "food",
+      "facility": true,
+      "available": true,
+      "description": {
+        "de_de": "Zeigt mit den Zutaten eurer verbundenen Küche herstellbare Mahlzeiten.",
+        "en_us": "Shows meals craftable from ingredients in your connected kitchen."
+      }
+    },
+    {
+      "id": "oven",
+      "name": {
+        "de_de": "Ofen",
+        "en_us": "Oven"
+      },
+      "item": "cookingforblockheads:oven",
+      "count": 1,
+      "nbt": null,
+      "tech": "cold_storage",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 10
+        }
+      ],
+      "category": "food",
+      "facility": true,
+      "available": true,
+      "description": {
+        "de_de": "Ofen für das verbundene Küchennetzwerk; Brennstoff und Zutaten separat bereitstellen.",
+        "en_us": "Oven for the connected kitchen network; supply fuel and ingredients separately."
+      }
+    },
+    {
+      "id": "sink",
+      "name": {
+        "de_de": "Spüle",
+        "en_us": "Sink"
+      },
+      "item": "cookingforblockheads:sink",
+      "count": 1,
+      "nbt": null,
+      "tech": "cold_storage",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 8
+        }
+      ],
+      "category": "food",
+      "facility": true,
+      "available": true,
+      "description": {
+        "de_de": "Wasserversorgung für verbundene Küchenrezepte.",
+        "en_us": "Water supply for connected kitchen recipes."
+      }
+    },
+    {
+      "id": "healing",
+      "name": {
+        "de_de": "Einfache Bandagen ×4",
+        "en_us": "Basic Bandages ×4"
+      },
+      "item": "firstaid:plaster",
+      "count": 4,
+      "nbt": null,
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Vier einfache Bandagen zur langsamen, gezielten Wundversorgung. Auch ohne Clan herstellbar und im öffentlichen Lager erhältlich.",
+        "en_us": "Four basic bandages for slow, targeted wound care. Also craftable without a clan and sold at the public camp."
+      }
+    },
+    {
+      "id": "antidote",
+      "name": {
+        "de_de": "Sterile Verbände ×2",
+        "en_us": "Sterile Dressings ×2"
+      },
+      "item": "firstaid:bandage",
+      "count": 2,
+      "nbt": null,
+      "tech": "field_medicine",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Zwei sterile Verbände zur gezielten Versorgung von Körperteilen. Diese Grundversorgung ist kein Gegenmittel gegen Zombie-Infektionen.",
+        "en_us": "Two sterile dressings for targeted body-part treatment. These supplies do not cure zombie infection."
+      }
+    },
+    {
+      "id": "glock_17",
+      "name": {
+        "de_de": "Glock 17",
+        "en_us": "Glock 17"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:glock_17",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 9
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "m1911",
+      "name": {
+        "de_de": "M1911",
+        "en_us": "M1911"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:m1911",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 14
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "db_long",
+      "name": {
+        "de_de": "Doppelflinte",
+        "en_us": "Doppelflinte"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:db_long",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 20
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "m870",
+      "name": {
+        "de_de": "M870",
+        "en_us": "M870"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:m870",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": "field_weapons",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 28
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "hk_mp5a5",
+      "name": {
+        "de_de": "MP5",
+        "en_us": "MP5"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:hk_mp5a5",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": "field_weapons",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 40
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "sks_tactical",
+      "name": {
+        "de_de": "SKS",
+        "en_us": "SKS"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:sks_tactical",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": "suppression",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 46
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "kar98",
+      "name": {
+        "de_de": "Kar98",
+        "en_us": "Kar98"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:kar98",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": "suppression",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 54
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "ak47",
+      "name": {
+        "de_de": "AK-47",
+        "en_us": "AK-47"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:ak47",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": "suppression",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 64
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "deagle",
+      "name": {
+        "de_de": "Desert Eagle",
+        "en_us": "Desert Eagle"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:deagle",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": "military_supply",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:weapon_voucher",
+          "count": 1
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "m4a1",
+      "name": {
+        "de_de": "M4A1",
+        "en_us": "M4A1"
+      },
+      "item": "tacz:modern_kinetic_gun",
+      "count": 1,
+      "nbt": {
+        "GunId": "tacz:m4a1",
+        "GunFireMode": "SEMI",
+        "GunCurrentAmmoCount": 0,
+        "HasBulletInBarrel": false
+      },
+      "tech": "military_supply",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 64
+        },
+        {
+          "item": "hoodzombie:weapon_voucher",
+          "count": 1
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "supplies_stone",
+      "name": {
+        "de_de": "Baumaterial: 64 Bruchstein",
+        "en_us": "Building Supplies: 64 Cobblestone"
+      },
+      "item": "minecraft:cobblestone",
+      "count": 64,
+      "nbt": null,
+      "tech": "market",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        }
+      ],
+      "category": "trade",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "music_disc",
+      "name": {
+        "de_de": "Schallplatte Cat",
+        "en_us": "Music Disc Cat"
+      },
+      "item": "minecraft:music_disc_cat",
+      "count": 1,
+      "nbt": null,
+      "tech": "recreation",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 8
+        }
+      ],
+      "category": "entertainment",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "sight_sro_dot",
+      "name": {
+        "de_de": "SRO Rotpunktvisier",
+        "en_us": "SRO red dot"
+      },
+      "item": "tacz:attachment",
+      "count": 1,
+      "nbt": {
+        "AttachmentId": "tacz:sight_sro_dot"
+      },
+      "tech": "optics",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 8
+        }
+      ],
+      "category": "attachments",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "scope_acog_ta31",
+      "name": {
+        "de_de": "ACOG 4x",
+        "en_us": "ACOG 4x"
+      },
+      "item": "tacz:attachment",
+      "count": 1,
+      "nbt": {
+        "AttachmentId": "tacz:scope_acog_ta31"
+      },
+      "tech": "optics",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 16
+        }
+      ],
+      "category": "attachments",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "scope_standard_8x",
+      "name": {
+        "de_de": "Zielfernrohr 8x",
+        "en_us": "8x scope"
+      },
+      "item": "tacz:attachment",
+      "count": 1,
+      "nbt": {
+        "AttachmentId": "tacz:scope_standard_8x"
+      },
+      "tech": "suppression",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 28
+        }
+      ],
+      "category": "attachments",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "grip_vertical_military",
+      "name": {
+        "de_de": "Vertikaler Griff",
+        "en_us": "Vertical grip"
+      },
+      "item": "tacz:attachment",
+      "count": 1,
+      "nbt": {
+        "AttachmentId": "tacz:grip_vertical_military"
+      },
+      "tech": "optics",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 10
+        }
+      ],
+      "category": "attachments",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "muzzle_silencer_knight_qd",
+      "name": {
+        "de_de": "Knight Schalldämpfer",
+        "en_us": "Knight suppressor"
+      },
+      "item": "tacz:attachment",
+      "count": 1,
+      "nbt": {
+        "AttachmentId": "tacz:muzzle_silencer_knight_qd"
+      },
+      "tech": "suppression",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 22
+        }
+      ],
+      "category": "attachments",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "muzzle_silencer_sg",
+      "name": {
+        "de_de": "Schrotflinten-Schalldämpfer",
+        "en_us": "Shotgun suppressor"
+      },
+      "item": "tacz:attachment",
+      "count": 1,
+      "nbt": {
+        "AttachmentId": "tacz:muzzle_silencer_sg"
+      },
+      "tech": "suppression",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 20
+        }
+      ],
+      "category": "attachments",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "manual_exchange",
+      "name": {
+        "de_de": "Unterlagen auswerten",
+        "en_us": "Compile Research Notes"
+      },
+      "item": "hoodzombie:technical_manual",
+      "count": 1,
+      "nbt": null,
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:research_notes",
+          "count": 12
+        }
+      ],
+      "category": "settlement",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Wertet echte Forschungsunterlagen zu einem universellen technischen Handbuch aus.",
+        "en_us": "Compiles real research notes into a universal technical manual."
+      }
+    },
+    {
+      "id": "medical_cabinet",
+      "name": {
+        "de_de": "Medizinischer Schrank",
+        "en_us": "Medical Cabinet"
+      },
+      "item": "minecraft:chest",
+      "count": 1,
+      "nbt": null,
+      "tech": "infection_lab",
+      "price": [],
+      "category": "medicine",
+      "facility": false,
+      "available": false,
+      "description": {
+        "de_de": "Geplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.",
+        "en_us": "Planned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately."
+      }
+    },
+    {
+      "id": "generator",
+      "name": {
+        "de_de": "Generator",
+        "en_us": "Generator"
+      },
+      "item": "minecraft:blast_furnace",
+      "count": 1,
+      "nbt": null,
+      "tech": "power_grid",
+      "price": [],
+      "category": "industry",
+      "facility": false,
+      "available": false,
+      "description": {
+        "de_de": "Geplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.",
+        "en_us": "Planned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately."
+      }
+    },
+    {
+      "id": "turret",
+      "name": {
+        "de_de": "Geschützturm",
+        "en_us": "Automated Turret"
+      },
+      "item": "minecraft:dispenser",
+      "count": 1,
+      "nbt": null,
+      "tech": "automated_defense",
+      "price": [],
+      "category": "defense",
+      "facility": false,
+      "available": false,
+      "description": {
+        "de_de": "Geplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.",
+        "en_us": "Planned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately."
+      }
+    },
+    {
+      "id": "car",
+      "name": {
+        "de_de": "Pickup",
+        "en_us": "Pickup"
+      },
+      "item": "hoodzombie:vehicle_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieVehicle": {
+          "schema": 1,
+          "vehicleClass": "pickup"
+        }
+      },
+      "vehicleClass": "pickup",
+      "tech": "garage",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 220
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 4
+        }
+      ],
+      "category": "vehicles",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Einmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.",
+        "en_us": "One-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately."
+      },
+      "vehicleScope": "clan"
+    },
+    {
+      "id": "transport_heli",
+      "name": {
+        "de_de": "AH-6 Transporthelikopter (unbewaffnet)",
+        "en_us": "AH-6 Transport Helicopter (unarmed)"
+      },
+      "item": "hoodzombie:vehicle_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieVehicle": {
+          "schema": 1,
+          "vehicleClass": "transport_heli"
+        }
+      },
+      "vehicleClass": "transport_heli",
+      "tech": "air_transport",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1600
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 4
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "category": "vehicles",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Einmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.",
+        "en_us": "One-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately."
+      },
+      "vehicleScope": "clan"
+    },
+    {
+      "id": "guard",
+      "name": {
+        "de_de": "Wache",
+        "en_us": "Guard"
+      },
+      "description": {
+        "de_de": "Tier-1-Wache für eure Siedlung. Vertrag enthält den NPC, keine neu erzeugte TaCZ-Waffe oder Munition.",
+        "en_us": "A tier-1 settlement guard. The contract supplies the NPC, not a newly generated TaCZ weapon or ammunition."
+      },
+      "item": "hoodzombie:recruitment_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieNpc": {
+          "schema": 1,
+          "npcClass": "guard"
+        }
+      },
+      "tech": "recruitment",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 36
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 1
+        }
+      ],
+      "category": "personnel",
+      "facility": false,
+      "available": true,
+      "npcClass": "guard"
+    },
+    {
+      "id": "casino_table",
+      "name": {
+        "de_de": "Casino-Tisch",
+        "en_us": "Casino Table"
+      },
+      "item": "minecraft:green_wool",
+      "count": 1,
+      "nbt": null,
+      "tech": "casino",
+      "price": [],
+      "category": "entertainment",
+      "facility": false,
+      "available": false,
+      "description": {
+        "de_de": "Geplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.",
+        "en_us": "Planned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately."
+      }
+    },
+    {
+      "id": "tactical_vest",
+      "name": {
+        "de_de": "Taktische Weste",
+        "en_us": "Tactical Vest"
+      },
+      "item": "minecraft:leather_chestplate",
+      "count": 1,
+      "nbt": null,
+      "tech": "military_supply",
+      "price": [],
+      "category": "clothing",
+      "facility": false,
+      "available": false,
+      "description": {
+        "de_de": "Geplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.",
+        "en_us": "Planned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately."
+      }
+    },
+    {
+      "id": "ammo_9mm",
+      "name": {
+        "de_de": "9mm · 32 Patronen",
+        "en_us": "9mm · 32 rounds"
+      },
+      "item": "tacz:ammo",
+      "count": 32,
+      "nbt": {
+        "AmmoId": "tacz:9mm"
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Munition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.",
+        "en_us": "Ammunition for compatible TaCZ firearms. Match the caliber to your weapon."
+      }
+    },
+    {
+      "id": "ammo_45acp",
+      "name": {
+        "de_de": "45acp · 24 Patronen",
+        "en_us": "45acp · 24 rounds"
+      },
+      "item": "tacz:ammo",
+      "count": 24,
+      "nbt": {
+        "AmmoId": "tacz:45acp"
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Munition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.",
+        "en_us": "Ammunition for compatible TaCZ firearms. Match the caliber to your weapon."
+      }
+    },
+    {
+      "id": "ammo_12g",
+      "name": {
+        "de_de": "12g · 16 Patronen",
+        "en_us": "12g · 16 rounds"
+      },
+      "item": "tacz:ammo",
+      "count": 16,
+      "nbt": {
+        "AmmoId": "tacz:12g"
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 3
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Munition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.",
+        "en_us": "Ammunition for compatible TaCZ firearms. Match the caliber to your weapon."
+      }
+    },
+    {
+      "id": "ammo_762x39",
+      "name": {
+        "de_de": "762x39 · 24 Patronen",
+        "en_us": "762x39 · 24 rounds"
+      },
+      "item": "tacz:ammo",
+      "count": 24,
+      "nbt": {
+        "AmmoId": "tacz:762x39"
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 4
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Munition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.",
+        "en_us": "Ammunition for compatible TaCZ firearms. Match the caliber to your weapon."
+      }
+    },
+    {
+      "id": "ammo_556x45",
+      "name": {
+        "de_de": "556x45 · 24 Patronen",
+        "en_us": "556x45 · 24 rounds"
+      },
+      "item": "tacz:ammo",
+      "count": 24,
+      "nbt": {
+        "AmmoId": "tacz:556x45"
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 4
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Munition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.",
+        "en_us": "Ammunition for compatible TaCZ firearms. Match the caliber to your weapon."
+      }
+    },
+    {
+      "id": "ammo_792x57",
+      "name": {
+        "de_de": "792x57 · 12 Patronen",
+        "en_us": "792x57 · 12 rounds"
+      },
+      "item": "tacz:ammo",
+      "count": 12,
+      "nbt": {
+        "AmmoId": "tacz:792x57"
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 3
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Munition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.",
+        "en_us": "Ammunition for compatible TaCZ firearms. Match the caliber to your weapon."
+      }
+    },
+    {
+      "id": "ammo_50ae",
+      "name": {
+        "de_de": "50ae · 12 Patronen",
+        "en_us": "50ae · 12 rounds"
+      },
+      "item": "tacz:ammo",
+      "count": 12,
+      "nbt": {
+        "AmmoId": "tacz:50ae"
+      },
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 4
+        }
+      ],
+      "category": "arms",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Munition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.",
+        "en_us": "Ammunition for compatible TaCZ firearms. Match the caliber to your weapon."
+      }
+    },
+    {
+      "id": "medical_disinfectant",
+      "name": {
+        "de_de": "Desinfektionsmittel",
+        "en_us": "Disinfectant"
+      },
+      "item": "hoodzombie:disinfectant",
+      "count": 1,
+      "nbt": null,
+      "tech": "field_medicine",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Für die gezielte Wundversorgung; kein vollständiges Gegenmittel gegen Zombie-Infektionen.",
+        "en_us": "For targeted wound care; does not fully cure zombie infection."
+      }
+    },
+    {
+      "id": "medical_splint",
+      "name": {
+        "de_de": "Schiene",
+        "en_us": "Splint"
+      },
+      "item": "hoodzombie:splint",
+      "count": 1,
+      "nbt": null,
+      "tech": "field_medicine",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 3
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Zur Stabilisierung verletzter Gliedmaßen. Der genaue Effekt steht auf dem Gegenstand; keine Infektionsheilung.",
+        "en_us": "Stabilizes injured limbs. The item describes its exact effect; does not cure infection."
+      }
+    },
+    {
+      "id": "medical_painkillers",
+      "name": {
+        "de_de": "Schmerzmittel",
+        "en_us": "Painkillers"
+      },
+      "item": "firstaid:painkillers",
+      "count": 1,
+      "nbt": null,
+      "tech": "field_medicine",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 3
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Zeitweilige Schmerzlinderung nach den Regeln von First Aid. Stellt keine Körperteile vollständig wieder her.",
+        "en_us": "Temporary pain relief under First Aid rules. Does not fully restore body parts."
+      }
+    },
+    {
+      "id": "medical_first_aid_kit",
+      "name": {
+        "de_de": "Erste-Hilfe-Set",
+        "en_us": "First-Aid Kit"
+      },
+      "item": "hoodzombie:first_aid_kit",
+      "count": 1,
+      "nbt": null,
+      "tech": "field_medicine",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 4
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Kompakte Versorgung für unterwegs. Jedes Set wird separat bezahlt und verbraucht; keine Zombie-Infektionsheilung.",
+        "en_us": "Compact field treatment. Each kit is purchased and consumed separately; does not cure zombie infection."
+      }
+    },
+    {
+      "id": "medical_blood_bag",
+      "name": {
+        "de_de": "Blutkonserve",
+        "en_us": "Blood Bag"
+      },
+      "item": "hoodzombie:blood_bag",
+      "count": 1,
+      "nbt": null,
+      "tech": "infection_lab",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 5
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Blutversorgung für die Behandlung schwerer Verletzungen. Separater Einzelkauf mit medizinischer Ausrüstung.",
+        "en_us": "Blood supply for severe-injury treatment. Purchased separately using medical supplies."
+      }
+    },
+    {
+      "id": "medical_iv_bag",
+      "name": {
+        "de_de": "Infusion",
+        "en_us": "IV Bag"
+      },
+      "item": "hoodzombie:iv_bag",
+      "count": 1,
+      "nbt": null,
+      "tech": "infection_lab",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 4
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Unterstützende medizinische Versorgung. Kein vollständiges Gegenmittel gegen Zombie-Infektionen.",
+        "en_us": "Supportive medical treatment. Does not fully cure zombie infection."
+      }
+    },
+    {
+      "id": "medical_morphine",
+      "name": {
+        "de_de": "Morphin-Injektor",
+        "en_us": "Morphine Injector"
+      },
+      "item": "firstaid:morphine_injector",
+      "count": 1,
+      "nbt": null,
+      "tech": "infection_lab",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 6
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Starkes Schmerzmittel von First Aid. Wirkung und Nebenwirkungen folgen der Mod; heilt keine Zombie-Infektion.",
+        "en_us": "Strong First Aid pain relief. Effects and side effects follow the mod; does not cure zombie infection."
+      }
+    },
+    {
+      "id": "medical_consultation",
+      "name": {
+        "de_de": "Arztkonsultation",
+        "en_us": "Doctor Consultation"
+      },
+      "item": "hoodzombie:medical_consultation",
+      "count": 1,
+      "nbt": null,
+      "tech": "infection_lab",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Einmalbeleg für eine Untersuchung beim Arzt. Der Kauf allein führt noch keine Behandlung aus. Beleg vor Ort einlösen.",
+        "en_us": "One-use receipt for an examination at the doctor. Buying it does not perform treatment. Redeem it in person."
+      }
+    },
+    {
+      "id": "clinical_treatment",
+      "name": {
+        "de_de": "Klinische Behandlung",
+        "en_us": "Clinical Treatment"
+      },
+      "item": "hoodzombie:clinical_treatment",
+      "count": 1,
+      "nbt": null,
+      "tech": "infection_lab",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 6
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Einmalbeleg für eine Behandlung beim Arzt. Kein Sofortheilen beim Einkauf; Beleg vor Ort für die angezeigte Leistung einlösen.",
+        "en_us": "One-use receipt for treatment at the doctor. Purchase does not heal immediately; redeem in person for the displayed service."
+      }
+    },
+    {
+      "id": "medical_infection_test",
+      "name": {
+        "de_de": "Infektionstest",
+        "en_us": "Infection Test"
+      },
+      "item": "hoodzombie:infection_test",
+      "count": 1,
+      "nbt": null,
+      "tech": "trauma_center",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 3
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Prüft deinen Infektionszustand. Ein Test ist keine Heilung. Seltene Stadtfunde lassen sich schon vor der Forschung verwenden.",
+        "en_us": "Checks your infection status. A test is not a cure. Rare city finds can be used before this research."
+      }
+    },
+    {
+      "id": "medical_antibiotics",
+      "name": {
+        "de_de": "Antibiotika",
+        "en_us": "Antibiotics"
+      },
+      "item": "hoodzombie:antibiotics",
+      "count": 1,
+      "nbt": null,
+      "tech": "trauma_center",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Gezielte Behandlung nach den auf dem Gegenstand beschriebenen Infektionsregeln. Kein Ersatz für das vollständige Gegenmittel.",
+        "en_us": "Targeted treatment following the infection rules described on the item. Does not replace the full antidote."
+      }
+    },
+    {
+      "id": "medical_stim",
+      "name": {
+        "de_de": "Medizinischer Stim",
+        "en_us": "Medical Stim"
+      },
+      "item": "hoodzombie:medical_stim",
+      "count": 1,
+      "nbt": null,
+      "tech": "trauma_center",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 9
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Zeitweilige medizinische Unterstützung. Begrenzte Dosis; keine dauerhafte Immunität und keine Wiederbelebung.",
+        "en_us": "Temporary medical support. A finite dose; grants neither permanent immunity nor resurrection."
+      }
+    },
+    {
+      "id": "medical_adrenaline",
+      "name": {
+        "de_de": "Adrenalin-Injektor",
+        "en_us": "Adrenaline Injector"
+      },
+      "item": "firstaid:adrenaline_injector",
+      "count": 1,
+      "nbt": null,
+      "tech": "trauma_center",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 9
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Notfallstimulans von First Aid. Die Wirkung folgt der Mod; heilt keine Zombie-Infektion.",
+        "en_us": "First Aid emergency stimulant. Effects follow the mod; does not cure zombie infection."
+      }
+    },
+    {
+      "id": "medical_zombie_antidote",
+      "name": {
+        "de_de": "Zombie-Gegenmittel",
+        "en_us": "Zombie Antidote"
+      },
+      "item": "hoodzombie:zombie_antidote",
+      "count": 1,
+      "nbt": null,
+      "tech": "advanced_medicine",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 16
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 3
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Seltenes echtes Gegenmittel gegen Zombie-Infektionen. Jede Dosis kostet zusätzlich medizinische Ausrüstung.",
+        "en_us": "Rare actual cure for zombie infection. Each dose also requires medical supplies."
+      }
+    },
+    {
+      "id": "medical_surgical_kit",
+      "name": {
+        "de_de": "Chirurgisches Set",
+        "en_us": "Surgical Kit"
+      },
+      "item": "hoodzombie:surgical_kit",
+      "count": 1,
+      "nbt": null,
+      "tech": "advanced_medicine",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 16
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 2
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Seltenes Set für fortgeschrittene Verletzungsversorgung. Einzeldosis; keine kostenlose Wiederbelebung.",
+        "en_us": "Rare kit for advanced injury treatment. A finite dose; does not grant free resurrection."
+      }
+    },
+    {
+      "id": "medical_defibrillator",
+      "name": {
+        "de_de": "Defibrillator",
+        "en_us": "Defibrillator"
+      },
+      "item": "firstaid:defibrillator",
+      "count": 1,
+      "nbt": null,
+      "tech": "advanced_medicine",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 3
+        }
+      ],
+      "category": "medicine",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Seltenes First-Aid-Gerät. Bedienung und Grenzen folgen der Mod und den Servereinstellungen.",
+        "en_us": "Rare First Aid device. Operation and limits follow the mod and server settings."
+      }
+    },
+    {
+      "id": "medical_lab_dressings",
+      "item": "firstaid:bandage",
+      "count": 4,
+      "tech": "trauma_center",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1
+        },
+        {
+          "item": "firstaid:plaster",
+          "count": 4
+        },
+        {
+          "item": "hoodzombie:disinfectant",
+          "count": 1
+        }
+      ],
+      "name": {
+        "de_de": "Laborfertigung: Sterile Verbände ×4",
+        "en_us": "Lab production: Sterile Dressings ×4"
+      },
+      "description": {
+        "de_de": "Verarbeitet einfache Pflaster und Desinfektionsmittel zu vier sterilen Verbänden. Fertigung und Forschung werden getrennt bezahlt.",
+        "en_us": "Processes basic dressings and disinfectant into four sterile dressings. Production and research are paid separately."
+      },
+      "nbt": null,
+      "category": "medicine",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "medical_lab_antibiotics",
+      "item": "hoodzombie:antibiotics",
+      "count": 2,
+      "tech": "trauma_center",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        },
+        {
+          "item": "hoodzombie:medical_supplies",
+          "count": 1
+        },
+        {
+          "item": "minecraft:glass_bottle",
+          "count": 2
+        }
+      ],
+      "name": {
+        "de_de": "Laborfertigung: Antibiotika ×2",
+        "en_us": "Lab production: Antibiotics ×2"
+      },
+      "description": {
+        "de_de": "Verarbeitet seltene medizinische Vorräte zu zwei Medikamenten. Antibiotika verzögern eine Zombie-Infektion einmalig, heilen sie aber nicht.",
+        "en_us": "Processes scarce medical supplies into two medicines. Antibiotics delay a zombie infection once; they do not cure it."
+      },
+      "nbt": null,
+      "category": "medicine",
+      "facility": false,
+      "available": true
+    },
+    {
+      "id": "npc_lookout",
+      "name": {
+        "de_de": "Wachposten",
+        "en_us": "Lookout"
+      },
+      "description": {
+        "de_de": "Echter Tier-1-NPC für feste Position und Bewachung. Startet ohne erzeugte Beuteausrüstung; eigene Waffen und Rüstung separat übergeben.",
+        "en_us": "A real tier-1 NPC for holding a position and guarding. Starts without generated loot equipment; supply owned weapons and armor separately."
+      },
+      "item": "hoodzombie:recruitment_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieNpc": {
+          "schema": 1,
+          "npcClass": "lookout"
+        }
+      },
+      "tech": "radio_contacts",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 18
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        }
+      ],
+      "category": "personnel",
+      "facility": false,
+      "available": true,
+      "npcClass": "lookout"
+    },
+    {
+      "id": "npc_patrol",
+      "name": {
+        "de_de": "Patrouillensoldat",
+        "en_us": "Patrol Soldier"
+      },
+      "description": {
+        "de_de": "Tier-1-NPC mit nativer Patrouillensteuerung. Keine Chunk-Dauerladung und keine garantierte Arbeit in ungeladenen Gebieten.",
+        "en_us": "A tier-1 NPC with native patrol controls. Does not force-load chunks or promise work in unloaded areas."
+      },
+      "item": "hoodzombie:recruitment_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieNpc": {
+          "schema": 1,
+          "npcClass": "patrol"
+        }
+      },
+      "tech": "recruitment",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 42
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 1
+        }
+      ],
+      "category": "personnel",
+      "facility": false,
+      "available": true,
+      "npcClass": "patrol"
+    },
+    {
+      "id": "npc_rifleman",
+      "name": {
+        "de_de": "Schütze",
+        "en_us": "Rifleman"
+      },
+      "description": {
+        "de_de": "Tier-2-Kämpfer mit echten nativen Tierwerten. Passende TaCZ-Waffe, Munition und Rüstung müssen aus euren Beständen stammen.",
+        "en_us": "A tier-2 fighter with actual native tier stats. Compatible TaCZ weapons, ammunition and armor must come from your stocks."
+      },
+      "item": "hoodzombie:recruitment_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieNpc": {
+          "schema": 1,
+          "npcClass": "rifleman"
+        }
+      },
+      "tech": "alliances",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 70
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 2
+        }
+      ],
+      "category": "personnel",
+      "facility": false,
+      "available": true,
+      "npcClass": "rifleman"
+    },
+    {
+      "id": "npc_bodyguard",
+      "name": {
+        "de_de": "Persönlicher Begleitschutz",
+        "en_us": "Personal Bodyguard"
+      },
+      "description": {
+        "de_de": "Tier-2-NPC mit nativer Begleitschutzfunktion. Eskorte bleibt durch das persönliche Begleiterlimit begrenzt.",
+        "en_us": "A tier-2 NPC with the native bodyguard function. Escorts remain subject to the personal companion limit."
+      },
+      "item": "hoodzombie:recruitment_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieNpc": {
+          "schema": 1,
+          "npcClass": "bodyguard"
+        }
+      },
+      "tech": "alliances",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 80
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 2
+        }
+      ],
+      "category": "personnel",
+      "facility": false,
+      "available": true,
+      "npcClass": "bodyguard"
+    },
+    {
+      "id": "npc_veteran_guard",
+      "name": {
+        "de_de": "Veteranenwache",
+        "en_us": "Veteran Guard"
+      },
+      "description": {
+        "de_de": "Fortgeschrittenes Tier-3-Profil. Der einzelne neue Soldat beginnt mit neuer persönlicher Erfahrung; kein Ersatz erbt Werte eines Verstorbenen.",
+        "en_us": "An advanced tier-3 profile. Each new soldier starts with fresh personal experience; replacements inherit no dead soldier’s progress."
+      },
+      "item": "hoodzombie:recruitment_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieNpc": {
+          "schema": 1,
+          "npcClass": "veteran_guard"
+        }
+      },
+      "tech": "faction_command",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 120
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 3
+        }
+      ],
+      "category": "personnel",
+      "facility": false,
+      "available": true,
+      "npcClass": "veteran_guard"
+    },
+    {
+      "id": "truck",
+      "name": {
+        "de_de": "Lastwagen",
+        "en_us": "Truck"
+      },
+      "item": "hoodzombie:vehicle_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieVehicle": {
+          "schema": 1,
+          "vehicleClass": "truck"
+        }
+      },
+      "vehicleClass": "truck",
+      "tech": "heavy_transport",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 480
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 14
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 8
+        }
+      ],
+      "category": "vehicles",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Einmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.",
+        "en_us": "One-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately."
+      },
+      "vehicleScope": "clan"
+    },
+    {
+      "id": "vehicle_fuel_canister",
+      "name": {
+        "de_de": "Versiegelter Fahrzeugkanister",
+        "en_us": "Sealed Vehicle Fuel Canister"
+      },
+      "item": "hoodzombie:vehicle_fuel_canister",
+      "count": 1,
+      "nbt": null,
+      "tech": "workshop",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 3
+        }
+      ],
+      "category": "vehicles",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Verbrauchsgegenstand für den nativen FE-Tank. Exakte Energie je Kanister erst nach Tank-/Verbrauchsprüfung festlegen.",
+        "en_us": "Consumable for the native FE tank. Exact energy per canister remains pending capacity/consumption verification."
+      }
+    },
+    {
+      "id": "vehicle_field_repair_kit",
+      "name": {
+        "de_de": "Fahrzeug-Reparaturset",
+        "en_us": "Vehicle Repair Kit"
+      },
+      "item": "hoodzombie:vehicle_repair_kit",
+      "count": 1,
+      "nbt": null,
+      "tech": "workshop",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 1
+        }
+      ],
+      "category": "vehicles",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Begrenzte echte Karosserie-Reparatur an einem stillstehenden Fahrzeug. Keine Wiederbelebung zerstörter Fahrzeuge.",
+        "en_us": "Limited real hull repair on a stationary vehicle. Does not restore destroyed vehicles."
+      }
+    },
+    {
+      "id": "car_personal",
+      "name": {
+        "de_de": "Pickup (persönlich)",
+        "en_us": "Pickup (personal)"
+      },
+      "item": "hoodzombie:vehicle_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieVehicle": {
+          "schema": 1,
+          "vehicleClass": "pickup"
+        }
+      },
+      "vehicleClass": "pickup",
+      "tech": "garage",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 220
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 4
+        }
+      ],
+      "category": "vehicles",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Einmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.",
+        "en_us": "One-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately."
+      },
+      "vehicleScope": "personal"
+    },
+    {
+      "id": "transport_heli_personal",
+      "name": {
+        "de_de": "AH-6 Transporthelikopter (unbewaffnet) (persönlich)",
+        "en_us": "AH-6 Transport Helicopter (unarmed) (personal)"
+      },
+      "item": "hoodzombie:vehicle_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieVehicle": {
+          "schema": 1,
+          "vehicleClass": "transport_heli"
+        }
+      },
+      "vehicleClass": "transport_heli",
+      "tech": "air_transport",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1600
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 4
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "category": "vehicles",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Einmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.",
+        "en_us": "One-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately."
+      },
+      "vehicleScope": "personal"
+    },
+    {
+      "id": "truck_personal",
+      "name": {
+        "de_de": "Lastwagen (persönlich)",
+        "en_us": "Truck (personal)"
+      },
+      "item": "hoodzombie:vehicle_contract",
+      "count": 1,
+      "nbt": {
+        "hoodzombieVehicle": {
+          "schema": 1,
+          "vehicleClass": "truck"
+        }
+      },
+      "vehicleClass": "truck",
+      "tech": "heavy_transport",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 480
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 14
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 8
+        }
+      ],
+      "category": "vehicles",
+      "facility": false,
+      "available": true,
+      "description": {
+        "de_de": "Einmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.",
+        "en_us": "One-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately."
+      },
+      "vehicleScope": "personal"
+    },
+    {
+      "id": "backpack_small",
+      "name": {
+        "de_de": "Kleiner Rucksack",
+        "en_us": "Small backpack"
+      },
+      "item": "sophisticatedbackpacks:backpack",
+      "count": 1,
+      "tech": null,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 15
+        }
+      ],
+      "category": "clothing",
+      "facility": false,
+      "available": true,
+      "nbt": {
+        "display": {
+          "Name": "{\"translate\":\"hoodzombie.backpack.tier.small\"}"
+        }
+      },
+      "description": {
+        "de_de": "9 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.",
+        "en_us": "9 extra slots. Portable backpack; lootable with its contents from the corpse after final death."
+      }
+    },
+    {
+      "id": "backpack_hiking",
+      "name": {
+        "de_de": "Wanderrucksack",
+        "en_us": "Hiking backpack"
+      },
+      "item": "sophisticatedbackpacks:iron_backpack",
+      "count": 1,
+      "tech": "logistics_routes",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 35
+        }
+      ],
+      "category": "clothing",
+      "facility": false,
+      "available": true,
+      "nbt": {
+        "display": {
+          "Name": "{\"translate\":\"hoodzombie.backpack.tier.hiking\"}"
+        }
+      },
+      "description": {
+        "de_de": "18 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.",
+        "en_us": "18 extra slots. Portable backpack; lootable with its contents from the corpse after final death."
+      }
+    },
+    {
+      "id": "backpack_expedition",
+      "name": {
+        "de_de": "Expeditionsrucksack",
+        "en_us": "Expedition backpack"
+      },
+      "item": "sophisticatedbackpacks:gold_backpack",
+      "count": 1,
+      "tech": "garage",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 80
+        }
+      ],
+      "category": "clothing",
+      "facility": false,
+      "available": true,
+      "nbt": {
+        "display": {
+          "Name": "{\"translate\":\"hoodzombie.backpack.tier.expedition\"}"
+        }
+      },
+      "description": {
+        "de_de": "27 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.",
+        "en_us": "27 extra slots. Portable backpack; lootable with its contents from the corpse after final death."
+      }
+    },
+    {
+      "id": "backpack_tactical",
+      "name": {
+        "de_de": "Taktischer Rucksack",
+        "en_us": "Tactical backpack"
+      },
+      "item": "sophisticatedbackpacks:diamond_backpack",
+      "count": 1,
+      "tech": "heavy_transport",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 160
+        }
+      ],
+      "category": "clothing",
+      "facility": false,
+      "available": true,
+      "nbt": {
+        "display": {
+          "Name": "{\"translate\":\"hoodzombie.backpack.tier.tactical\"}"
+        }
+      },
+      "description": {
+        "de_de": "36 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.",
+        "en_us": "36 extra slots. Portable backpack; lootable with its contents from the corpse after final death."
+      }
+    },
+    {
+      "id": "backpack_military",
+      "name": {
+        "de_de": "Militärrucksack",
+        "en_us": "Military backpack"
+      },
+      "item": "sophisticatedbackpacks:netherite_backpack",
+      "count": 1,
+      "tech": "air_transport",
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 300
+        }
+      ],
+      "category": "clothing",
+      "facility": false,
+      "available": true,
+      "nbt": {
+        "display": {
+          "Name": "{\"translate\":\"hoodzombie.backpack.tier.military\"}"
+        }
+      },
+      "description": {
+        "de_de": "45 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.",
+        "en_us": "45 extra slots. Portable backpack; lootable with its contents from the corpse after final death."
+      }
+    }
+  ],
+  "components": [
+    {
+      "id": "hoodzombie:electronic_scrap",
+      "name": {
+        "de_de": "Elektronikschrott",
+        "en_us": "Electronic Salvage"
+      },
+      "texture": "minecraft:item/comparator"
+    },
+    {
+      "id": "hoodzombie:mechanical_parts",
+      "name": {
+        "de_de": "Motor- und Maschinenteile",
+        "en_us": "Mechanical Parts"
+      },
+      "texture": "minecraft:item/iron_nugget"
+    },
+    {
+      "id": "hoodzombie:medical_supplies",
+      "name": {
+        "de_de": "Medizinische Ausrüstung",
+        "en_us": "Medical Supplies"
+      },
+      "texture": "minecraft:item/paper"
+    },
+    {
+      "id": "hoodzombie:military_components",
+      "name": {
+        "de_de": "Militärische Komponenten",
+        "en_us": "Military Components"
+      },
+      "texture": "minecraft:item/echo_shard"
+    },
+    {
+      "id": "hoodzombie:research_notes",
+      "name": {
+        "de_de": "Forschungsunterlagen",
+        "en_us": "Research Notes"
+      },
+      "texture": "minecraft:item/book"
+    },
+    {
+      "id": "hoodzombie:technical_manual",
+      "name": {
+        "de_de": "Technisches Handbuch",
+        "en_us": "Technical Manual"
+      },
+      "texture": "minecraft:item/enchanted_book"
+    }
+  ],
+  "permissions": {
+    "owner": {
+      "unlock": true,
+      "withdraw": true,
+      "settings": true,
+      "claim": true,
+      "npcHire": true,
+      "npcControl": true,
+      "npcDismiss": true,
+      "vehicleBuy": true,
+      "vehicleDrive": true,
+      "vehicleCargo": true,
+      "vehicleService": true,
+      "vehicleManage": true,
+      "vehicleTransfer": true
+    },
+    "officer": {
+      "unlock": true,
+      "withdraw": false,
+      "settings": false,
+      "claim": true,
+      "npcHire": true,
+      "npcControl": true,
+      "npcDismiss": true,
+      "vehicleBuy": true,
+      "vehicleDrive": true,
+      "vehicleCargo": true,
+      "vehicleService": true,
+      "vehicleManage": true,
+      "vehicleTransfer": false
+    },
+    "member": {
+      "unlock": false,
+      "withdraw": false,
+      "settings": false,
+      "claim": false,
+      "npcHire": false,
+      "npcControl": false,
+      "npcDismiss": false,
+      "vehicleBuy": false,
+      "vehicleDrive": true,
+      "vehicleCargo": true,
+      "vehicleService": true,
+      "vehicleManage": false,
+      "vehicleTransfer": false
+    }
+  },
+  "npcClasses": [
+    {
+      "id": "lookout",
+      "name": {
+        "de_de": "Wachposten",
+        "en_us": "Lookout"
+      },
+      "description": {
+        "de_de": "Echter Tier-1-NPC für feste Position und Bewachung. Startet ohne erzeugte Beuteausrüstung; eigene Waffen und Rüstung separat übergeben.",
+        "en_us": "A real tier-1 NPC for holding a position and guarding. Starts without generated loot equipment; supply owned weapons and armor separately."
+      },
+      "entityId": "hostile_humans_unified:human_tier1",
+      "nativeTier": 1,
+      "requiredTech": "radio_contacts",
+      "minimumLevel": 2,
+      "originFaction": "survivors",
+      "minimumReputation": -10,
+      "populationKind": "combat",
+      "defaultOrder": "HOLD_POSITION",
+      "orders": [
+        "HOLD_POSITION",
+        "GUARD",
+        "FOLLOW"
+      ],
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 18
+        },
+        {
+          "item": "minecraft:iron_ingot",
+          "count": 4
+        }
+      ],
+      "enabledAfterAdapterVerification": true,
+      "initialEquipmentPolicy": "empty_authoritative_inventory",
+      "allegiance": "hiring_clan",
+      "initialNativeGrowthLevel": 0,
+      "inheritsDeadNpcExperience": false,
+      "requiresFiniteAmmo": true,
+      "mortal": true,
+      "allowAutoRespawn": false
+    },
+    {
+      "id": "guard",
+      "name": {
+        "de_de": "Wache",
+        "en_us": "Guard"
+      },
+      "description": {
+        "de_de": "Tier-1-Wache für eure Siedlung. Vertrag enthält den NPC, keine neu erzeugte TaCZ-Waffe oder Munition.",
+        "en_us": "A tier-1 settlement guard. The contract supplies the NPC, not a newly generated TaCZ weapon or ammunition."
+      },
+      "entityId": "hostile_humans_unified:human_tier1",
+      "nativeTier": 1,
+      "requiredTech": "recruitment",
+      "minimumLevel": 3,
+      "originFaction": "survivors",
+      "minimumReputation": 0,
+      "populationKind": "combat",
+      "defaultOrder": "GUARD",
+      "orders": [
+        "HOLD_POSITION",
+        "GUARD",
+        "FOLLOW",
+        "PATROL"
+      ],
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 36
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 1
+        }
+      ],
+      "enabledAfterAdapterVerification": true,
+      "initialEquipmentPolicy": "empty_authoritative_inventory",
+      "allegiance": "hiring_clan",
+      "initialNativeGrowthLevel": 0,
+      "inheritsDeadNpcExperience": false,
+      "requiresFiniteAmmo": true,
+      "mortal": true,
+      "allowAutoRespawn": false
+    },
+    {
+      "id": "patrol",
+      "name": {
+        "de_de": "Patrouillensoldat",
+        "en_us": "Patrol Soldier"
+      },
+      "description": {
+        "de_de": "Tier-1-NPC mit nativer Patrouillensteuerung. Keine Chunk-Dauerladung und keine garantierte Arbeit in ungeladenen Gebieten.",
+        "en_us": "A tier-1 NPC with native patrol controls. Does not force-load chunks or promise work in unloaded areas."
+      },
+      "entityId": "hostile_humans_unified:human_tier1",
+      "nativeTier": 1,
+      "requiredTech": "recruitment",
+      "minimumLevel": 3,
+      "originFaction": "survivors",
+      "minimumReputation": 11,
+      "populationKind": "combat",
+      "defaultOrder": "PATROL",
+      "orders": [
+        "HOLD_POSITION",
+        "GUARD",
+        "FOLLOW",
+        "PATROL"
+      ],
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 42
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 1
+        }
+      ],
+      "enabledAfterAdapterVerification": true,
+      "initialEquipmentPolicy": "empty_authoritative_inventory",
+      "allegiance": "hiring_clan",
+      "initialNativeGrowthLevel": 0,
+      "inheritsDeadNpcExperience": false,
+      "requiresFiniteAmmo": true,
+      "mortal": true,
+      "allowAutoRespawn": false
+    },
+    {
+      "id": "rifleman",
+      "name": {
+        "de_de": "Schütze",
+        "en_us": "Rifleman"
+      },
+      "description": {
+        "de_de": "Tier-2-Kämpfer mit echten nativen Tierwerten. Passende TaCZ-Waffe, Munition und Rüstung müssen aus euren Beständen stammen.",
+        "en_us": "A tier-2 fighter with actual native tier stats. Compatible TaCZ weapons, ammunition and armor must come from your stocks."
+      },
+      "entityId": "hostile_humans_unified:human_tier2",
+      "nativeTier": 2,
+      "requiredTech": "alliances",
+      "minimumLevel": 5,
+      "originFaction": "military",
+      "minimumReputation": 11,
+      "populationKind": "combat",
+      "defaultOrder": "GUARD",
+      "orders": [
+        "HOLD_POSITION",
+        "GUARD",
+        "FOLLOW",
+        "PATROL",
+        "BODYGUARD"
+      ],
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 70
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 2
+        }
+      ],
+      "enabledAfterAdapterVerification": true,
+      "initialEquipmentPolicy": "empty_authoritative_inventory",
+      "allegiance": "hiring_clan",
+      "initialNativeGrowthLevel": 0,
+      "inheritsDeadNpcExperience": false,
+      "requiresFiniteAmmo": true,
+      "mortal": true,
+      "allowAutoRespawn": false
+    },
+    {
+      "id": "bodyguard",
+      "name": {
+        "de_de": "Persönlicher Begleitschutz",
+        "en_us": "Personal Bodyguard"
+      },
+      "description": {
+        "de_de": "Tier-2-NPC mit nativer Begleitschutzfunktion. Eskorte bleibt durch das persönliche Begleiterlimit begrenzt.",
+        "en_us": "A tier-2 NPC with the native bodyguard function. Escorts remain subject to the personal companion limit."
+      },
+      "entityId": "hostile_humans_unified:human_tier2",
+      "nativeTier": 2,
+      "requiredTech": "alliances",
+      "minimumLevel": 5,
+      "originFaction": "mercenaries",
+      "minimumReputation": 11,
+      "populationKind": "combat",
+      "defaultOrder": "BODYGUARD",
+      "orders": [
+        "HOLD_POSITION",
+        "GUARD",
+        "FOLLOW",
+        "PATROL",
+        "BODYGUARD"
+      ],
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 80
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 2
+        }
+      ],
+      "enabledAfterAdapterVerification": true,
+      "initialEquipmentPolicy": "empty_authoritative_inventory",
+      "allegiance": "hiring_clan",
+      "initialNativeGrowthLevel": 0,
+      "inheritsDeadNpcExperience": false,
+      "requiresFiniteAmmo": true,
+      "mortal": true,
+      "allowAutoRespawn": false
+    },
+    {
+      "id": "veteran_guard",
+      "name": {
+        "de_de": "Veteranenwache",
+        "en_us": "Veteran Guard"
+      },
+      "description": {
+        "de_de": "Fortgeschrittenes Tier-3-Profil. Der einzelne neue Soldat beginnt mit neuer persönlicher Erfahrung; kein Ersatz erbt Werte eines Verstorbenen.",
+        "en_us": "An advanced tier-3 profile. Each new soldier starts with fresh personal experience; replacements inherit no dead soldier’s progress."
+      },
+      "entityId": "hostile_humans_unified:human_tier3",
+      "nativeTier": 3,
+      "requiredTech": "faction_command",
+      "minimumLevel": 7,
+      "originFaction": "military",
+      "minimumReputation": 41,
+      "populationKind": "combat",
+      "defaultOrder": "GUARD",
+      "orders": [
+        "HOLD_POSITION",
+        "GUARD",
+        "FOLLOW",
+        "PATROL",
+        "BODYGUARD"
+      ],
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 120
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 3
+        }
+      ],
+      "enabledAfterAdapterVerification": true,
+      "initialEquipmentPolicy": "empty_authoritative_inventory",
+      "allegiance": "hiring_clan",
+      "initialNativeGrowthLevel": 0,
+      "inheritsDeadNpcExperience": false,
+      "requiresFiniteAmmo": true,
+      "mortal": true,
+      "allowAutoRespawn": false
+    }
+  ],
+  "plannedNpcClasses": [
+    {
+      "id": "cook",
+      "name": {
+        "de_de": "Koch",
+        "en_us": "Cook"
+      },
+      "status": "planned",
+      "reason": {
+        "de_de": "Kein Koch-Arbeits-AI im geprüften Mod. Später nur begrenzte Kochaufträge mit tatsächlichen Zutaten, Brennstoff und gültiger eigener Küche.",
+        "en_us": "No cooking work AI in the audited mod. Future finite jobs require real ingredients, fuel and an eligible owned kitchen."
+      }
+    },
+    {
+      "id": "farmer",
+      "name": {
+        "de_de": "Landwirt",
+        "en_us": "Farmer"
+      },
+      "status": "planned",
+      "reason": {
+        "de_de": "Keine verifizierte Feldarbeit. Später nur echte Pflanzen im eigenen Gebiet ernten und mit tatsächlichem Saatgut nachpflanzen.",
+        "en_us": "No verified farming work. Future work must harvest real crops inside the owner’s claim and consume real seeds when replanting."
+      }
+    },
+    {
+      "id": "mechanic",
+      "name": {
+        "de_de": "Mechaniker",
+        "en_us": "Mechanic"
+      },
+      "status": "planned",
+      "reason": {
+        "de_de": "Kein geprüfter Reparaturdienst. Ein späterer Dienst muss Verschleiß, Original-NBT und bezahltes Material erhalten.",
+        "en_us": "No verified repair service. Future repair must preserve wear accounting, original NBT and paid materials."
+      }
+    },
+    {
+      "id": "scientist",
+      "name": {
+        "de_de": "Wissenschaftler",
+        "en_us": "Scientist"
+      },
+      "status": "planned",
+      "reason": {
+        "de_de": "Kein Forschungs-Arbeits-AI. Bestehender Notizen-Handbuch-Tausch bleibt maßgeblich; keine kostenlose Forschungsproduktion.",
+        "en_us": "No research work AI. Existing notes-to-manual exchange remains authoritative; no free research production."
+      }
+    },
+    {
+      "id": "combat_medic",
+      "name": {
+        "de_de": "Sanitäter",
+        "en_us": "Combat Medic"
+      },
+      "status": "planned",
+      "reason": {
+        "de_de": "NPC-Selbstheilung ist kein Spieler-Heilerberuf. Die bestehende Medizin-API erwartet einen echten ServerPlayer als Behandler.",
+        "en_us": "NPC self-healing is not a player-healer profession. The existing medical API expects a genuine ServerPlayer as the treating actor."
+      }
+    },
+    {
+      "id": "sniper",
+      "name": {
+        "de_de": "Scharfschütze",
+        "en_us": "Sniper"
+      },
+      "status": "planned",
+      "reason": {
+        "de_de": "Passende Waffenprofile sind möglich, aber eigenständige Scharfschützenpositionierung und Ausbildung sind nicht belegt.",
+        "en_us": "Suitable weapon profiles exist, but distinct sniper positioning and training are unverified."
+      }
+    },
+    {
+      "id": "heavy",
+      "name": {
+        "de_de": "Schwer gepanzerter Soldat",
+        "en_us": "Heavy Soldier"
+      },
+      "status": "planned",
+      "reason": {
+        "de_de": "Derzeit Ausrüstungsvariante, keine zusätzliche geprüfte Klasse. Eigene Rüstung vorhandenen Wachen übergeben statt bezahlte Attrappe anbieten.",
+        "en_us": "Currently an equipment variant, not another verified class. Give owned armor to existing guards instead of selling a placeholder."
+      }
+    }
+  ],
+  "factions": [
+    {
+      "id": "survivors",
+      "name": {
+        "de_de": "Freie Überlebende",
+        "en_us": "Free Survivors"
+      },
+      "icon": "minecraft:bread",
+      "color": "green",
+      "initialPersonalScore": 0,
+      "alignment": "neutral",
+      "description": {
+        "de_de": "Lose Gemeinschaften mit einfachen Vorräten. Wachen und zivile Kontakte; kein kostenloses Materiallager.",
+        "en_us": "Loose communities with basic supplies. Guards and civilian contacts; no free stockpile."
+      },
+      "visualIdentity": {
+        "palette": [
+          "brown",
+          "green"
+        ],
+        "clothing": "civilian"
+      },
+      "benefitClassIds": [
+        "lookout",
+        "guard",
+        "patrol"
+      ]
+    },
+    {
+      "id": "raiders",
+      "name": {
+        "de_de": "Ascheplünderer",
+        "en_us": "Ash Raiders"
+      },
+      "icon": "minecraft:iron_axe",
+      "color": "dark_red",
+      "initialPersonalScore": -60,
+      "alignment": "hostile",
+      "description": {
+        "de_de": "Bewaffnete Plünderer mit improvisierter Ausrüstung. Ihre Feindschaft erzeugt keine unbegrenzten Abschussprämien.",
+        "en_us": "Armed raiders with improvised equipment. Their hostility grants no unlimited kill bounties."
+      },
+      "visualIdentity": {
+        "palette": [
+          "black",
+          "red"
+        ],
+        "clothing": "improvised"
+      },
+      "benefitClassIds": []
+    },
+    {
+      "id": "military",
+      "name": {
+        "de_de": "Restkommando Nord",
+        "en_us": "Northern Remnant"
+      },
+      "icon": "minecraft:iron_chestplate",
+      "color": "dark_green",
+      "initialPersonalScore": -15,
+      "alignment": "suspicious",
+      "description": {
+        "de_de": "Eine ehemalige Militäreinheit. Disziplinierte Wachen und Zugang zu ausgebildeten Rekruten bei erworbenem Vertrauen.",
+        "en_us": "A former military unit. Disciplined guards and access to trained recruits after earning trust."
+      },
+      "visualIdentity": {
+        "palette": [
+          "olive",
+          "gray"
+        ],
+        "clothing": "military"
+      },
+      "benefitClassIds": [
+        "rifleman",
+        "veteran_guard"
+      ]
+    },
+    {
+      "id": "merchants",
+      "name": {
+        "de_de": "Grauweg-Karawane",
+        "en_us": "Grey Road Caravan"
+      },
+      "icon": "minecraft:emerald",
+      "color": "gold",
+      "initialPersonalScore": 0,
+      "alignment": "neutral",
+      "description": {
+        "de_de": "Eine Händlergemeinschaft mit bewachten Kontakten. Feste Angebote statt Ankauf-Verkauf-Rufschleifen.",
+        "en_us": "A trading community with guarded contacts. Fixed offers without buy-sell reputation loops."
+      },
+      "visualIdentity": {
+        "palette": [
+          "blue",
+          "brown"
+        ],
+        "clothing": "caravan"
+      },
+      "benefitClassIds": []
+    },
+    {
+      "id": "mercenaries",
+      "name": {
+        "de_de": "Eiserner Pakt",
+        "en_us": "Iron Pact"
+      },
+      "icon": "minecraft:iron_sword",
+      "color": "gray",
+      "initialPersonalScore": 0,
+      "alignment": "neutral",
+      "description": {
+        "de_de": "Anheuerbare Berufskämpfer. Jeder Vertrag bezahlt einen einzelnen NPC; Waffen und Munition kommen aus tatsächlichen Beständen.",
+        "en_us": "Professional fighters for hire. Each contract pays for one NPC; weapons and ammo come from actual stocks."
+      },
+      "visualIdentity": {
+        "palette": [
+          "gray",
+          "black"
+        ],
+        "clothing": "professional"
+      },
+      "benefitClassIds": [
+        "bodyguard"
+      ]
+    },
+    {
+      "id": "aid",
+      "name": {
+        "de_de": "Hoffnungswacht",
+        "en_us": "Hope Watch"
+      },
+      "icon": "minecraft:potion",
+      "color": "aqua",
+      "initialPersonalScore": 0,
+      "alignment": "neutral",
+      "description": {
+        "de_de": "Medizinische Helfer und Versorgungskontakte. Bestehende Ärzte bleiben an die geprüfte Medizinversorgung gebunden.",
+        "en_us": "Medical aid and supply contacts. Existing doctors remain tied to the verified medical system."
+      },
+      "visualIdentity": {
+        "palette": [
+          "white",
+          "red"
+        ],
+        "clothing": "medical"
+      },
+      "benefitClassIds": []
+    }
+  ],
+  "reputation": {
+    "minimum": -100,
+    "maximum": 100,
+    "initialClanDelta": 0,
+    "combine": "clamp(personalScore + min(clanDelta, positiveClanBonusMaximum), minimum, maximum); active personal-crime and clan-war holds are upper bounds on the result",
+    "personalHostileCrimeFloor": -41,
+    "crimeFloorClearWhenPersonalAtLeast": -10,
+    "crimeFloorNeedsCompletedReparation": true,
+    "clanWarFloor": -45,
+    "tiers": [
+      {
+        "id": "nemesis",
+        "min": -100,
+        "max": -76
+      },
+      {
+        "id": "hostile",
+        "min": -75,
+        "max": -41
+      },
+      {
+        "id": "suspicious",
+        "min": -40,
+        "max": -11
+      },
+      {
+        "id": "neutral",
+        "min": -10,
+        "max": 10
+      },
+      {
+        "id": "friendly",
+        "min": 11,
+        "max": 40
+      },
+      {
+        "id": "allied",
+        "min": 41,
+        "max": 75
+      },
+      {
+        "id": "trusted",
+        "min": 76,
+        "max": 100
+      }
+    ],
+    "accidents": {
+      "windowSeconds": 600,
+      "firstNonlethalHitPersonal": -1,
+      "firstNonlethalHitClan": 0,
+      "secondNonlethalHitPersonal": -4,
+      "secondNonlethalHitClan": 0,
+      "thirdAndLaterPersonal": -10,
+      "thirdAndLaterClan": -5,
+      "countsAcceptedDamageEpisodesNotApComponents": true,
+      "doNotInferIntentFromDamageAmount": true,
+      "neverCancelPlayerVsPlayerDamage": true,
+      "ownNpcMayTakeDamageButNoPermanentClanRetaliationForFirstAccident": true
+    },
+    "penalties": {
+      "unprovokedKill": {
+        "personal": -45,
+        "clan": -10,
+        "forcePersonalHostile": true
+      },
+      "unprovokedLeaderKill": {
+        "personal": -70,
+        "clan": -25,
+        "forcePersonalHostile": true
+      },
+      "protectedTheft": {
+        "personal": -8,
+        "clan": -2,
+        "enabledUntilProofOfRemoval": false
+      },
+      "outpostAttack": {
+        "personal": -8,
+        "clan": -2,
+        "enabledUntilOwnedOutpostExists": false
+      }
+    },
+    "clanWar": {
+      "unprovokedKillThreshold": 3,
+      "windowSeconds": 86400,
+      "minimumClanDelta": -45,
+      "attributionSnapshotAtFirstAggression": true
+    },
+    "ordinaryTradeGain": 0,
+    "ordinaryKillGain": 0,
+    "automaticRescueGain": 0,
+    "noPassiveResetOnDeathLogoutClanChangeOrRestart": true,
+    "boundedHistoryEntriesPerSubject": 64,
+    "selfDefense": "No penalty for a genuinely pre-existing hostile target or a verified encounter in which this actor/clan did not initiate aggression; retaliation after provoking a neutral is not clean self-defense.",
+    "proxyActions": "Attribute trusted owned-NPC aggression to its clan and last verified command issuer; never trust a player-supplied owner/faction NBT string.",
+    "positiveClanBonusMaximum": 40,
+    "clanWarClearWhenClanDeltaAtLeast": -10
+  },
+  "vehicles": [
+    {
+      "id": "pickup",
+      "name": {
+        "de_de": "Pickup",
+        "en_us": "Pickup"
+      },
+      "requiredTech": "garage",
+      "minimumLevel": 3,
+      "reportedNativeSeats": 8,
+      "reportedNativeCargo": "LargeCargo",
+      "reportedNativeMaxHealth": 175,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 220
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 8
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 4
+        }
+      ],
+      "icon": "minecraft:chest_minecart",
+      "aircraft": false,
+      "adapter": "sbw",
+      "entityId": "superbwarfare:sodayo_pick_up",
+      "nativeSpawnItem": null,
+      "available": true,
+      "enabledAfterAdapterVerification": true,
+      "weaponsAllowed": false,
+      "initialFuel": 0,
+      "initialCargo": "empty",
+      "initialAmmunition": 0,
+      "nativeFuelCapacityFE": 1000000,
+      "minimumClearance": {
+        "radius": 4,
+        "height": 4
+      },
+      "fuelConsumptionModifier": null,
+      "spawnNativeTickVerified": true,
+      "scopes": [
+        "clan",
+        "personal"
+      ],
+      "cargoSlots": 78
+    },
+    {
+      "id": "truck",
+      "name": {
+        "de_de": "Lastwagen",
+        "en_us": "Truck"
+      },
+      "requiredTech": "heavy_transport",
+      "minimumLevel": 5,
+      "reportedNativeSeats": 2,
+      "reportedNativeCargo": "HugeCargo",
+      "reportedNativeMaxHealth": 300,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 480
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 14
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 8
+        }
+      ],
+      "icon": "minecraft:chest_minecart",
+      "aircraft": false,
+      "adapter": "sbw",
+      "entityId": "superbwarfare:truck",
+      "nativeSpawnItem": null,
+      "available": true,
+      "enabledAfterAdapterVerification": true,
+      "weaponsAllowed": false,
+      "initialFuel": 0,
+      "initialCargo": "empty",
+      "initialAmmunition": 0,
+      "nativeFuelCapacityFE": 1500000,
+      "minimumClearance": {
+        "radius": 5,
+        "height": 5
+      },
+      "fuelConsumptionModifier": null,
+      "spawnNativeTickVerified": true,
+      "scopes": [
+        "clan",
+        "personal"
+      ],
+      "cargoSlots": 102
+    },
+    {
+      "id": "transport_heli",
+      "name": {
+        "de_de": "AH-6 Transporthelikopter (unbewaffnet)",
+        "en_us": "AH-6 Transport Helicopter (unarmed)"
+      },
+      "requiredTech": "air_transport",
+      "minimumLevel": 7,
+      "reportedNativeSeats": 4,
+      "reportedNativeCargo": "SmallCargo",
+      "reportedNativeMaxHealth": 250,
+      "price": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 1600
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 24
+        },
+        {
+          "item": "hoodzombie:electronic_scrap",
+          "count": 12
+        },
+        {
+          "item": "hoodzombie:military_components",
+          "count": 4
+        },
+        {
+          "item": "hoodzombie:technical_manual",
+          "count": 2
+        }
+      ],
+      "icon": "minecraft:elytra",
+      "aircraft": true,
+      "adapter": "sbw",
+      "entityId": "superbwarfare:ah_6",
+      "nativeSpawnItem": null,
+      "available": true,
+      "enabledAfterAdapterVerification": true,
+      "weaponsAllowed": false,
+      "initialFuel": 0,
+      "initialCargo": "empty",
+      "initialAmmunition": 0,
+      "nativeFuelCapacityFE": 2000000,
+      "minimumClearance": {
+        "radius": 7,
+        "height": 7
+      },
+      "fuelConsumptionModifier": null,
+      "spawnNativeTickVerified": true,
+      "scopes": [
+        "clan",
+        "personal"
+      ],
+      "cargoSlots": 27
+    }
+  ],
+  "vehicleFuel": {
+    "registryItem": "hoodzombie:vehicle_fuel_canister",
+    "nativeAuthority": "FE only; no shadow refill balance",
+    "canonicalFEPerCanister": 250000,
+    "verified": true,
+    "consumeOnlyIfWholeCanisterFits": true,
+    "requireEngineOff": true,
+    "requireStationary": true,
+    "allowNativeAlternateFuel": false,
+    "returnEmptyContainer": false,
+    "productionEnabled": false,
+    "lootEnabled": false,
+    "missionRewardsEnabled": false
+  },
+  "vehicleRepair": {
+    "field": {
+      "registryItem": "hoodzombie:vehicle_repair_kit",
+      "verified": true,
+      "healingPerKit": 25,
+      "ceilingHealthFraction": 0.6,
+      "requireEngineOff": true,
+      "requireStationary": true,
+      "destroyedVehiclesRepairable": false,
+      "consumeOnlyForPositiveNativeHealthIncrease": true
+    },
+    "workshop": {
+      "verified": true,
+      "requireOwnLoadedClaimAnchor": true,
+      "requireNoPassengers": true,
+      "requireEngineOff": true,
+      "requireStationary": true,
+      "pricePerServiceUnit": [
+        {
+          "item": "hoodzombie:supply_token",
+          "count": 2
+        },
+        {
+          "item": "hoodzombie:mechanical_parts",
+          "count": 1
+        }
+      ],
+      "healPerServiceUnit": 50
+    },
+    "nativeAutomaticRegenerationEnabled": false,
+    "componentDamageImplemented": true
+  },
+  "backpacks": [
+    {
+      "id": "small",
+      "item": "sophisticatedbackpacks:backpack",
+      "slots": 9,
+      "price": 15,
+      "level": 0,
+      "tech": null,
+      "de": "Kleiner Rucksack",
+      "en": "Small backpack"
+    },
+    {
+      "id": "hiking",
+      "item": "sophisticatedbackpacks:iron_backpack",
+      "slots": 18,
+      "price": 35,
+      "level": 2,
+      "tech": "logistics_routes",
+      "de": "Wanderrucksack",
+      "en": "Hiking backpack"
+    },
+    {
+      "id": "expedition",
+      "item": "sophisticatedbackpacks:gold_backpack",
+      "slots": 27,
+      "price": 80,
+      "level": 3,
+      "tech": "garage",
+      "de": "Expeditionsrucksack",
+      "en": "Expedition backpack"
+    },
+    {
+      "id": "tactical",
+      "item": "sophisticatedbackpacks:diamond_backpack",
+      "slots": 36,
+      "price": 160,
+      "level": 5,
+      "tech": "heavy_transport",
+      "de": "Taktischer Rucksack",
+      "en": "Tactical backpack"
+    },
+    {
+      "id": "military",
+      "item": "sophisticatedbackpacks:netherite_backpack",
+      "slots": 45,
+      "price": 300,
+      "level": 7,
+      "tech": "air_transport",
+      "de": "Militärrucksack",
+      "en": "Military backpack"
+    }
+  ]
+}

@@ -1,0 +1,937 @@
+{
+  "schemaVersion": 2,
+  "revision": "gameplay-0.9.2-migration.1-launcher-0.5.1",
+  "publishedAt": "2026-12-22T21:25:18Z",
+  "releaseInfo": {
+    "launcherVersion": "0.5.1",
+    "clientVersion": "0.9.2",
+    "serverVersion": "0.9.2",
+    "minecraftVersion": "1.20.1",
+    "forgeVersion": "47.4.32",
+    "javaMajor": 17,
+    "clientJarCount": 37,
+    "serverJarCount": 32
+  },
+  "items": [
+    {
+      "id": "release-092-migration1",
+      "kind": "versionNotice",
+      "version": "0.9.2",
+      "category": "release",
+      "title": {
+        "de": "Gameplay 0.9.2 mit sicherer Bestandsmigration",
+        "en": "Gameplay 0.9.2 with safe existing-profile migration"
+      },
+      "summary": {
+        "de": "37 Client-JARs, dieselbe Client-Brücke und gezielte Erhaltung persönlicher Hordes-Werte.",
+        "en": "37 client JARs, the same client bridge and targeted preservation of personal Hordes values."
+      },
+      "body": {
+        "de": "Freigegeben sind Client 0.9.2 und Server 0.9.2 mit Installationsrevision migration.1: Minecraft Java 1.20.1, Forge 47.4.32, Java 17, 37 Client- und 32 Server-JARs. Core-Modmetadata 0.9.0 und Client-Brücke 0.9.1 sind beabsichtigt; maßgeblich sind Paketversion, Revision und exakte Dateihashes. Der alte versiegelte 0.9.2-Export und die korrigierte Installation sind nicht austauschbar.\n\nIm Launcher 0.5.1 das Modpack installieren beziehungsweise aktualisieren, anschließend Spielkomponenten vorbereiten. Die eigene Microsoft-App ist registriert; Minecraft Services ist weiterhin nicht freigegeben. Ein Skinprofil meldet dich nicht an. Der bisherige offizielle Startweg bleibt eine getrennte Option mit persönlicher Anmeldung. Diese Inhaltsanzeige ist weder Live-Serverstatus noch Spielbeitrittsnachweis.",
+        "en": "Approved: client 0.9.2 and server 0.9.2 with installer revision migration.1: Minecraft Java 1.20.1, Forge 47.4.32, Java 17, 37 client and 32 server JARs. Core mod metadata 0.9.0 and client bridge 0.9.1 are intentional; package version, revision and exact file hashes are authoritative. The old sealed 0.9.2 export and the corrected installation are not interchangeable.\n\nIn launcher 0.5.1, install or update the modpack, then prepare game components. The own Microsoft app is registered; Minecraft Services approval is still pending. A skin profile does not sign you in. The previous official launch route remains a separate option with personal sign-in. This content is neither live server status nor evidence of joining a game."
+      },
+      "publishedAt": "2026-12-22T21:25:18Z",
+      "status": "approved",
+      "visibility": "public",
+      "image": null
+    },
+    {
+      "id": "field-manual-092",
+      "kind": "news",
+      "version": "0.9.2",
+      "category": "guide",
+      "title": {
+        "de": "Forschung, Kauf und Ausgabe verstehen",
+        "en": "Understand research, purchasing and delivery"
+      },
+      "summary": {
+        "de": "Der aktualisierte Leitfaden trennt Clanfreischaltungen, persönliche Käufe und echte Verträge.",
+        "en": "The updated guide separates clan unlocks, personal purchases and actual contracts."
+      },
+      "body": {
+        "de": "Versorgungsmarken sind echte hoodzombie:supply_token im Inventar. Einzahlung verschiebt sie in die Clan-Kasse; Clanforschung und Stufen verwenden dieses gemeinsame Guthaben plus echte Materialabgaben. Persönlicher Einkauf verwendet eigene Vorräte. Officer dürfen standardmäßig forschen, aber kein Geld entnehmen; der Anführer kann Rechte einstellen. Kaufpreis ist keine Forschungsgebühr, ein Vertrag noch keine tatsächliche Ausgabe. Verlust gibt keinen kostenlosen Ersatz.\n\nAlle Katalogpreise sind unveränderte vorläufige Testwerte. Die Seiten „Kaufkatalog“ nennen Menge, Preis, Freischaltung und Sperrstatus. Öffentliche Händler sind getrennte Verkaufswege; ihre Angebote nicht mit Clanpreisen gleichsetzen. Niemand garantiert einen festen Markenverdienst pro menschlicher Spielstunde. Reise, Medizin, Komponenten, geteilte Missionspools und Verluste beeinflussen den Fortschritt. Vorgeschlagene Balancingänderungen und Zukunftspläne sind nicht aktiv.",
+        "en": "Supply Tokens are real hoodzombie:supply_token items in your inventory. Depositing them moves them into the clan treasury; clan research and levels use those shared funds plus real material contributions. Personal shopping uses your own supplies. Officers may research by default but cannot withdraw money; the leader can configure permissions. A purchase price is not a research fee, and a contract is not yet actual delivery. Loss does not grant free replacement.\n\nEvery catalog price is an unchanged provisional test value. The “Purchase catalog” pages list quantity, price, required unlock and lock status. Public traders are separate sales routes; do not equate their offers with clan prices. No fixed token earnings per human play hour are promised. Travel, medicine, components, shared mission pools and losses affect progression. Proposed balancing changes and future plans are inactive."
+      },
+      "publishedAt": "2026-12-22T21:25:18Z",
+      "status": "approved",
+      "visibility": "public",
+      "image": null
+    },
+    {
+      "id": "infection-092",
+      "kind": "news",
+      "version": "0.9.2",
+      "category": "guide",
+      "title": {
+        "de": "Infektion: Gegenmittel statt Goldapfel",
+        "en": "Infection: antidote rather than golden apples"
+      },
+      "summary": {
+        "de": "Die aktuelle Hordes-Regel und das normale Medizinmenü gehören zusammen.",
+        "en": "The current Hordes rule and regular medical menu belong together."
+      },
+      "body": {
+        "de": "First Aid verwaltet Körperteilgesundheit; das eigene Medizinsystem ergänzt Blut, Blutungen, Brüche und Behandlungen. The Hordes verwaltet die Zombieinfektion. Körperteil-HP, Blut und Infektion sind unterschiedliche Werte.\n\nUnter /medizin oder /medical Patient, Körperteil und Behandlung auswählen. Nähe, Sichtkontakt, echte geeignete Medizin und ein ungestörter Ablauf sind erforderlich. Ein wacher Patient stimmt durch Schleichen zu; ein bewusstloser kann ohne Eingabe gerettet werden. Bewegung, Schaden oder ein geänderter Gegenstand brechen die Behandlung ab. Verbände behandeln Wunden/Blutungen, Schienen stabilisieren Brüche.\n\nDer Bewusstlosigkeitsbildschirm zeigt die tatsächliche Rettungsfrist und Blutwerte. F9 halten bedeutet nur im erlaubten Zustand aufgeben; nach Zustandswechseln zuerst loslassen. Ein endgültiger Tod bleibt möglich. Normale Milch und Goldäpfel heilen keine Zombieinfektion. Rüstung senkt das Risiko ohne vollständige Immunität. Antibiotika verzögern den Verlauf und sind kein Gegenmittel. Der Clan-Arzt braucht Forschung und einen wirklich aufgestellten Arzt-NPC. Amputationen sind nicht implementiert.\n\n0.9.2: Normale und verzauberte goldene Äpfel heilen keine Infektion und gewähren dafür keine Immunität. Das vorgesehene Gegenmittel im Medizinmenü behandeln: Eine erfolgreiche Behandlung verbraucht eine Dosis. Der legitime alte CMD1101-Pfad bleibt kompatibel. Eisenrüstung erhöht den im Gameplaytest gemessenen Widerstand von 0,970 auf 0,982; das ist keine vollständige Immunität oder empirische Trefferquote. Andere Sets sind rechnerisch auf maximal 0,990 begrenzt. Antibiotika verzögern den Verlauf und ersetzen kein Gegenmittel.\n\nDie Rettungsphase umfasst maximal 150 Sekunden einschließlich Offlinezeit. Rettung benötigt zulässigen Zustand, Nähe und echte Behandlung; ein Defibrillator ist kein Ersatz für jeden Blut-/Verletzungszustand. Ein Clan-Arzt verlangt Krankenstation und passende eigene Versorgung; Arztbelege werden erst bei der jeweiligen Leistung verbraucht. Neue Amputationen oder Magie sind nicht implementiert.",
+        "en": "First Aid manages body-part health; the custom medical system adds blood, bleeding, fractures and treatments. The Hordes manages zombie infection. Body-part HP, blood and infection are different values.\n\nUse /medizin or /medical to select patient, body part and treatment. Proximity, line of sight, real suitable medicine and an uninterrupted procedure are required. An awake patient consents by sneaking; an unconscious patient can be rescued without input. Movement, damage or a changed item interrupts treatment. Bandages treat wounds/bleeding; splints stabilize fractures.\n\nThe unconsciousness screen shows the actual rescue deadline and blood values. Holding F9 means giving up only when permitted; release it after state changes. Final death remains possible. Ordinary milk and golden apples do not cure zombie infection. Armor lowers risk without complete immunity. Antibiotics delay the course and are not an antidote. The clan doctor requires research and a real deployed doctor NPC. Amputations are not implemented.\n\n0.9.2: Ordinary and enchanted golden apples neither cure infection nor grant immunity against it. Treat with the intended antidote in the medical menu: a successful treatment consumes one dose. The legitimate old CMD1101 route stays compatible. Iron armor raised the resistance measured by the gameplay team from 0.970 to 0.982; this is neither full immunity nor an empirical hit rate. Other sets are capped at 0.990 by calculation. Antibiotics delay progression and do not replace an antidote.\n\nThe rescue period lasts at most 150 seconds including offline time. Rescue needs an eligible state, proximity and real treatment; a defibrillator does not replace every blood or injury requirement. A clan doctor requires Infirmary and appropriate owned supplies; doctor receipts are consumed for their particular service. New amputations or magic are not implemented."
+      },
+      "publishedAt": "2026-12-22T21:25:18Z",
+      "status": "approved",
+      "visibility": "public",
+      "image": null
+    },
+    {
+      "id": "gameplay-092",
+      "kind": "gameplayPatchnotes",
+      "version": "0.9.2",
+      "category": "gameplay",
+      "title": {
+        "de": "Gameplay 0.9.2 – Korrekturen und Migration",
+        "en": "Gameplay 0.9.2 – fixes and migration"
+      },
+      "summary": {
+        "de": "Bestehende Mechaniken korrigiert, keine neuen Mods oder Preise.",
+        "en": "Existing mechanics fixed, no new mods or prices."
+      },
+      "body": {
+        "de": "Bezahlte NPC-Ausrüstungsrückgabe über eigenen Roster; Escort-Warte-/Nullzustände; montierter Cargo-Zugriff; UI-C gegen konkrete TaCZ-/Minimap-Überlagerung; kürzere FirstAid-DE/EN-Texte. FirstAid.3 mit Protokoll 7.1-hz2 und Bridge 0.9.1 bleiben erhalten. Hordes: vollständiger Seed, Metadata 12, Gegenmittelregel, keine Goldapfelimmunität, kanonische additive Rüstung. migration.1 ergänzt genau bekannte Keep-Fingerprints, unbekannte Bestände stoppen. Preise und Forschungsregeln bleiben vorläufige unveränderte Testwerte. Kein Spieler-Missionsabbruch implementiert.",
+        "en": "Paid NPC equipment return uses the own roster; escort wait/null states; mounted cargo access; UI-C fixes a specific TaCZ/minimap overlap; shorter FirstAid DE/EN labels. FirstAid.3 protocol 7.1-hz2 and bridge 0.9.1 are preserved. Hordes: complete seed, metadata 12, intended antidote, no golden apple immunity and canonical additive armor. migration.1 adds exact known keep fingerprints; unknown inputs stop. Prices and research rules remain unchanged provisional test values. No player mission cancellation is implemented."
+      },
+      "publishedAt": "2026-12-22T21:25:18Z",
+      "status": "approved",
+      "visibility": "public",
+      "image": null
+    },
+    {
+      "id": "launcher-051",
+      "kind": "launcherPatchnotes",
+      "version": "0.5.1",
+      "category": "launcher",
+      "title": {
+        "de": "Launcher 0.5.1 – aktueller Client und Schutz eigener Daten",
+        "en": "Launcher 0.5.1 – current client and personal data protection"
+      },
+      "summary": {
+        "de": "Korrigierten Import und Inhalte für 0.9.2 migration.1 vorbereitet.",
+        "en": "Corrected import and content prepared for 0.9.2 migration.1."
+      },
+      "body": {
+        "de": "Der lokale Launcher integriert den aktuellen Client mit revidiertem Migrationsvertrag. Persönliche Tasten, aktuelle Brückenablage, Skincache und manuelle Profilauswahl bleiben geschützt. Die erweiterte deutsche/englische Anleitung enthält den tatsächlichen Forschungsbaum, Stufen, Katalogpreise und Fehlerhilfe. Nightfall, Outbreak und persönlicher Pilot behalten das bestehende Design. Minecraft Services bleibt bis zur echten Freigabe deaktiviert.",
+        "en": "The local launcher integrates the current client with a revised migration contract. Personal bindings, current bridge files, skin cache and manual profile choice remain protected. The expanded German/English guide contains the actual research tree, levels, catalog prices and troubleshooting. Nightfall, Outbreak and the personal pilot retain the existing design. Minecraft Services stays disabled until actual approval."
+      },
+      "publishedAt": "2026-12-22T21:25:18Z",
+      "status": "approved",
+      "visibility": "public",
+      "image": null
+    },
+    {
+      "id": "patch-client-091",
+      "kind": "gameplayPatchnotes",
+      "category": "CLIENT",
+      "status": "approved",
+      "visibility": "public",
+      "publishedAt": "2026-12-20T22:14:28Z",
+      "version": "0.9.1",
+      "title": {
+        "de": "Client 0.9.1 · lokale Launcher-Brücke",
+        "en": "Client 0.9.1 · local launcher bridge"
+      },
+      "summary": {
+        "de": "Rein clientseitiges Folgeupdate zum Gameplay-Server 0.9.0.",
+        "en": "Client-only follow-up for gameplay server 0.9.0."
+      },
+      "body": {
+        "de": "Neu: hoodzombie-client-bridge-0.9.1.jar; 37 Client-JARs. Die bisherigen 36 JARs, UI/Core Gameplay 0.9.0 und Fahrzeugbegleiter 0.8.1 bleiben unverändert.\n\nNach erfolgreichem Beitritt: lokaler kosmetischer Hinweis mit schemaVersion, name, uuid und playedAt. Automatische Verwendung bleibt ein freiwilliges Launcher-Opt-in; keine Anmeldung oder Lizenzprüfung aus der Datei.\n\nServer 0.9.0 bleibt unverändert bei 32 JARs. FirstAid bleibt exakt 1.20.1-1.3.7-hoodzombie.3, Protokoll 7.1-hz2. Persönliche Optionen, Tasten und neueste Identitätsdaten müssen bei Update, Reparatur und vollständigem Profilrestore erhalten bleiben.",
+        "en": "New: hoodzombie-client-bridge-0.9.1.jar; 37 client JARs. The previous 36 JARs, UI/Core Gameplay 0.9.0 and vehicle companion 0.8.1 remain unchanged.\n\nAfter a successful join: a local cosmetic hint containing schemaVersion, name, uuid and playedAt. Automatic use remains a voluntary launcher opt-in; the file provides no sign-in or license verification.\n\nServer 0.9.0 remains unchanged with 32 JARs. FirstAid stays exactly 1.20.1-1.3.7-hoodzombie.3, protocol 7.1-hz2. Updates, repairs and full profile restores must preserve personal options, keybindings and the latest identity data."
+      }
+    },
+    {
+      "id": "patch-gameplay-090",
+      "kind": "gameplayPatchnotes",
+      "category": "GAMEPLAY",
+      "status": "approved",
+      "visibility": "public",
+      "publishedAt": "2026-12-20T21:43:07Z",
+      "version": "0.9.0",
+      "title": {
+        "de": "Gameplay 0.9.0 · Feldterminal und Expeditionen",
+        "en": "Gameplay 0.9.0 · field terminal and expeditions"
+      },
+      "summary": {
+        "de": "Freigegebene Gameplay-Grundlage des Clients 0.9.1.",
+        "en": "Approved gameplay foundation for client 0.9.1."
+      },
+      "body": {
+        "de": "Grafisches Feldterminal mit deutschen und englischen Fachmenüs. F6 Terminal, G Feuermodus, H Körperansicht, B Rucksack, F7 Leichengeschichte, F9 halten zum erlaubten Aufgeben und F10 halten für Freikamera.\n\nFünf Rucksackgrößen, fünf physische Expeditionstypen, drei kleine eigene Beuteorte und persönliche Vorräte nur in markierten Lootr-Truhen. Begrenzte zusätzliche Stadtpopulation und lokale Wirtschaftsstatistiken.\n\nVerbesserte Bewusstlosigkeitsanzeige und Halteeingaben, NPC-Ausrüstungsprüfung innerhalb acht Blöcken sowie Fahrzeug-Motorabschaltung im Stillstand am Boden. Vorhandene Clanwirtschaft, Forschung, Medizin, Fahrzeuge und persönlicher Spielstand bleiben die Grundlage.\n\nMenschliche Mehrspieler-, Sound-, Hotkey- und längere Leistungstests bleiben separat offen. Technische Gameplay-Berichte sind kein Nachweis eines persönlichen Spieltests im Launcher.",
+        "en": "Graphical field terminal with German and English specialist menus. F6 terminal, G fire mode, H body view, B backpack, F7 corpse history, hold F9 for permitted surrender and hold F10 for free camera.\n\nFive backpack sizes, five physical expedition types, three small custom loot sites and personal supplies only in marked Lootr chests. Limited additional city population and local economy statistics.\n\nImproved unconsciousness panel and held inputs, NPC equipment checks within eight blocks and vehicle engine shutdown while stationary on the ground. Existing clan economy, research, medicine, vehicles and personal progress remain the foundation.\n\nHuman multiplayer, sound, hotkey and extended performance tests remain separate open checks. Technical gameplay reports do not prove a personal launcher gameplay session."
+      }
+    }
+  ],
+  "wiki": [
+    {
+      "id": "start",
+      "title": {
+        "de": "Start und Versionsstand",
+        "en": "Getting started and versions"
+      },
+      "body": {
+        "de": "Freigegeben sind Client 0.9.2 und Server 0.9.2 mit Installationsrevision migration.1: Minecraft Java 1.20.1, Forge 47.4.32, Java 17, 37 Client- und 32 Server-JARs. Core-Modmetadata 0.9.0 und Client-Brücke 0.9.1 sind beabsichtigt; maßgeblich sind Paketversion, Revision und exakte Dateihashes. Der alte versiegelte 0.9.2-Export und die korrigierte Installation sind nicht austauschbar.\n\nIm Launcher 0.5.1 das Modpack installieren beziehungsweise aktualisieren, anschließend Spielkomponenten vorbereiten. Die eigene Microsoft-App ist registriert; Minecraft Services ist weiterhin nicht freigegeben. Ein Skinprofil meldet dich nicht an. Der bisherige offizielle Startweg bleibt eine getrennte Option mit persönlicher Anmeldung. Diese Inhaltsanzeige ist weder Live-Serverstatus noch Spielbeitrittsnachweis.",
+        "en": "Approved: client 0.9.2 and server 0.9.2 with installer revision migration.1: Minecraft Java 1.20.1, Forge 47.4.32, Java 17, 37 client and 32 server JARs. Core mod metadata 0.9.0 and client bridge 0.9.1 are intentional; package version, revision and exact file hashes are authoritative. The old sealed 0.9.2 export and the corrected installation are not interchangeable.\n\nIn launcher 0.5.1, install or update the modpack, then prepare game components. The own Microsoft app is registered; Minecraft Services approval is still pending. A skin profile does not sign you in. The previous official launch route remains a separate option with personal sign-in. This content is neither live server status nor evidence of joining a game."
+      },
+      "status": "available"
+    },
+    {
+      "id": "terminal",
+      "status": "available",
+      "title": {
+        "de": "Feldterminal und Steuerung",
+        "en": "Field terminal and controls"
+      },
+      "body": {
+        "de": "F6 oder /menu, /menü bzw. /hz öffnet das Feldterminal. Es bündelt Clan, Siedlung, Gebiete, Forschung, Kasse, Schwarzmarkt, Medizin, Personal, Diplomatie, Missionen, Garage, Rucksack und Statistik. Einige Fachaktionen führen in native Inventarmenüs.\n\nG wechselt einen unterstützten TaCZ-Feuermodus, H öffnet die native Körperansicht, B den Rucksack, F7 die Leichengeschichte. F9 bei erlaubter Bewusstlosigkeit halten; nach Tod, Respawn oder Fokuswechsel zuerst loslassen. F10 halten ist die native SBW-Freikamera.\n\nDie Tastenübersicht zeigt Vorgaben. Persönliche Neubelegungen in Minecraft bleiben maßgeblich. Bekannte alte C-Konflikte werden einmalig migriert; die alte Rucksack-C-Automation ist gesperrt.",
+        "en": "F6 or /menu, /menü or /hz opens the field terminal. It brings together clans, settlements, territory, research, treasury, black market, medicine, personnel, diplomacy, missions, garage, backpack and statistics. Some specialist actions open native inventory menus.\n\nG changes a supported TaCZ fire mode, H opens the native body view, B the backpack and F7 corpse history. Hold F9 during permitted unconsciousness; release it after death, respawn or focus changes. Holding F10 activates native SBW free camera.\n\nThe controls page lists defaults. Your personal Minecraft bindings remain authoritative. Known old C conflicts are migrated once; old backpack C automation is blocked."
+      }
+    },
+    {
+      "id": "backpacks",
+      "status": "available",
+      "title": {
+        "de": "Rucksäcke und Todesrisiko",
+        "en": "Backpacks and death risk"
+      },
+      "body": {
+        "de": "B, /rucksack oder /backpack öffnet den echten Rucksack. Er liegt im zusätzlichen Curios-Rückenslot; normale Rüstung bleibt angelegt. Die fünf Größen haben 9/18/27/36/45 Plätze und kosten als aktuelle Testwerte 15/35/80/160/300 Versorgungsmarken. Die Grundtasche ist beim öffentlichen Versorgungshändler ohne Clan erhältlich; größere Varianten brauchen die angezeigte gemeinsame Forschung und einen separaten Kauf.\n\nAlle Varianten haben null Upgradeplätze. Automationsrezepte, Fernverknüpfungen und unbegrenztes Verschachteln sind gesperrt. Umfärben desselben Rucksacks erhält die Inhaltsidentität.\n\nBewusstlosigkeit allein entfernt die Tasche nicht. Nach endgültigem Tod kann ein anderer Spieler den ganzen Rucksack samt Inhalt aus der echten Leiche nehmen. Lava, Void und tatsächliche Zerstörung behalten Verlustrisiken; der Rucksack ist keine Versicherung. Eure Lager und Leichen werden nicht zu persönlichem Lootr-Loot.\n\nExakte Stufen und Voraussetzungen:\n\nKleiner Rucksack · 9 Plätze · 15 Marken · Stufe 0 · öffentlich ohne Clanforschung\n\nWanderrucksack · 18 Plätze · 35 Marken · Stufe 2 · Logistikwege\n\nExpeditionsrucksack · 27 Plätze · 80 Marken · Stufe 3 · Fahrzeuggarage\n\nTaktischer Rucksack · 36 Plätze · 160 Marken · Stufe 5 · Mechanikerwerkstatt\n\nMilitärrucksack · 45 Plätze · 300 Marken · Stufe 7 · Hangar und Transportflug\n\nB öffnet den eigenen physischen Rucksack. Ein voller Rucksack erzeugt keine zusätzlichen Slots. Normale Taschen-/Automationsrezepte sind entfernt; nur Umfärben derselben Tasche bleibt als Rezept erhalten.",
+        "en": "B, /rucksack or /backpack opens the real backpack. It occupies the additional Curios back slot; normal armor stays equipped. The five sizes have 9/18/27/36/45 slots and currently cost the provisional values of 15/35/80/160/300 supply tokens. The basic bag is available from the public supplier without a clan; larger versions require the displayed shared research and a separate purchase.\n\nAll versions have zero upgrade slots. Automation recipes, remote links and unlimited nesting are blocked. Recoloring the same backpack preserves its content identity.\n\nUnconsciousness alone does not remove the bag. After final death, another player can take the entire backpack and its contents from the real corpse. Lava, the void and actual destruction retain loss risks; the backpack is not insurance. Player storage and corpses are not converted into personal Lootr loot.\n\nExact tiers and prerequisites:\n\nSmall backpack · 9 slots · 15 tokens · Level 0 · public, no clan research\n\nHiking backpack · 18 slots · 35 tokens · Level 2 · Logistics Routes\n\nExpedition backpack · 27 slots · 80 tokens · Level 3 · Vehicle Garage\n\nTactical backpack · 36 slots · 160 tokens · Level 5 · Mechanic Workshop\n\nMilitary backpack · 45 slots · 300 tokens · Level 7 · Hangar and Air Transport\n\nB opens your own physical backpack. A full bag does not create extra slots. Ordinary bag and automation recipes are removed; only dyeing the same bag remains as a recipe."
+      }
+    },
+    {
+      "id": "expeditions",
+      "status": "available",
+      "title": {
+        "de": "Expeditionen und gemeinsame Beute",
+        "en": "Expeditions and shared rewards"
+      },
+      "body": {
+        "de": "F6 → Missionen oder /missionen zeigt fünf physische Auftragstypen: Bergung eines bestimmten Caches, Kopfgeld auf den ausgegebenen Boss, drei Verteidigungswellen, Reparatur dreier markierter Punkte mit Spitzhacke und Eskorte eines verletzlichen Überlebenden. Ziel, Koordinaten und Fortschritt stehen am Auftrag.\n\nFür einen Anteil musst du beitreten, nahe am tatsächlichen Ziel beitragen, mehr als 30 bestätigte aktive Sekunden erreichen und beim Abschluss anwesend sein. AFK danebenstehen genügt nicht. Der feste Gesamtpool wird geteilt, nicht je Spieler vervielfacht. Bei vollem Inventar Plätze freimachen und denselben gespeicherten Anspruch später abholen.\n\nAktuell gelten vier Teilnahmen pro Spieler/UTC-Tag, 16 neue Aufträge weltweit/UTC-Tag, höchstens acht Teilnehmer und acht aktive Aufträge weltweit sowie zwei aktive je Spieler. Neue Orte: höchstens zwei täglich und 16 insgesamt. Geeignete Orte können nach 30 Minuten wiederverwendet werden; verbrauchte Bergungscaches erneuern sich nicht. Auch Historien-/Speicher- und Sicherheitsgrenzen können Starts verhindern.",
+        "en": "F6 → Missions or /missions offers five physical mission types: salvaging a specific cache, hunting the assigned bounty boss, three defense waves, repairing three marked points with a pickaxe and escorting a vulnerable survivor. The mission shows objectives, coordinates and progress.\n\nTo receive a share, join the mission, contribute near the real target, earn more than 30 verified active seconds and be present at completion. Standing idle nearby is insufficient. The fixed total pool is shared, not multiplied for every player. If your inventory is full, make room and collect the same saved claim later.\n\nCurrent limits are four participations per player/UTC day, 16 new missions worldwide/UTC day, at most eight participants and eight active missions worldwide, and two active missions per player. New sites are limited to two daily and 16 in total. Suitable sites can be reused after 30 minutes; consumed salvage caches do not renew. History, storage and safety limits can also prevent starts."
+      }
+    },
+    {
+      "id": "personnel",
+      "status": "available",
+      "title": {
+        "de": "NPC-Verwaltung und Diplomatie",
+        "en": "NPC management and diplomacy"
+      },
+      "body": {
+        "de": "F6 → Personal oder /personal zeigt Clan-NPCs und Verträge. Forschung, passende Stufe/Beziehung und ein separat bezahlter clan-gebundener Vertrag sind nötig. Einen Vertrag nur auf freier sicherer Fläche im eigenen Gebiet einlösen. Bereits ausgegebene ungeladene oder fehlende NPCs werden nicht kostenlos ersetzt.\n\nFür NPC → Ausrüstung innerhalb von acht Blöcken mit Sichtkontakt bleiben. Aktuelle Clanrechte und exklusiver Zugriff werden während des offenen echten Inventars weiter geprüft. Waffen, passende endliche Munition und Rüstung selbst einlegen; Rekruten haben keine kostenlose automatische Nachversorgung.\n\nFeste Fraktionen und persönlicher Ruf sind über Diplomatie erreichbar. Ruf bleibt bei Clanwechsel, Tod und Neustart erhalten. Halten, Bewachen, Folgen, Patrouille und Begleitschutz hängen von der Klasse ab. Freie Sprachmodellgespräche, Fernteleport und große NPC-Städte sind nicht vorhanden.\n\nIn 0.9.2 verlangt die Inventaröffnung einen lebenden geladenen NPC, aktuelles Clanrecht, höchstens 8 m dreidimensionalen Abstand und Sichtkontakt; Befehle höchstens 32 m und Sichtkontakt. Der eigene bezahlte Roster schützt die Rückgabe beigesteuerter Ausrüstung bei Tod auch nach Verlust des nativen HHU-Ownerstatus. Historisch verlorene Gegenstände oder tote Einheiten werden nicht nachträglich erzeugt. Waffen und endliche Munition kommen aus echten eigenen Beständen. Keine kostenlose Wiederbeschaffung.",
+        "en": "F6 → Personnel or /personnel shows clan NPCs and contracts. Research, the required level/relationship and a separately paid clan-bound contract are needed. Redeem it only on clear, safe ground in your own territory. Already issued NPCs that are unloaded or missing are not replaced for free.\n\nFor NPC → Equipment, remain within eight blocks and in line of sight. Current clan permissions and exclusive access continue to be checked while the real inventory is open. Supply weapons, matching finite ammunition and armor yourself; recruits have no free automatic resupply.\n\nFixed factions and personal reputation are available under Diplomacy. Reputation survives clan changes, death and restarts. Hold, guard, follow, patrol and escort behavior depend on class. Free-form language-model conversations, remote teleportation and large NPC cities are not present.\n\nIn 0.9.2 inventory access requires a live loaded NPC, current clan permission, at most 8 m of three-dimensional distance and line of sight; commands require at most 32 m and line of sight. The own paid roster protects the return of contributed equipment on death even after loss of native HHU owner status. Historically lost items or dead units are not recreated. Weapons and finite ammunition come from real owned supplies. No free replacement."
+      }
+    },
+    {
+      "id": "medicine",
+      "status": "available",
+      "title": {
+        "de": "Medizin, Infektion und Bewusstlosigkeit",
+        "en": "Medicine, infection and unconsciousness"
+      },
+      "body": {
+        "de": "First Aid verwaltet Körperteilgesundheit; das eigene Medizinsystem ergänzt Blut, Blutungen, Brüche und Behandlungen. The Hordes verwaltet die Zombieinfektion. Körperteil-HP, Blut und Infektion sind unterschiedliche Werte.\n\nUnter /medizin oder /medical Patient, Körperteil und Behandlung auswählen. Nähe, Sichtkontakt, echte geeignete Medizin und ein ungestörter Ablauf sind erforderlich. Ein wacher Patient stimmt durch Schleichen zu; ein bewusstloser kann ohne Eingabe gerettet werden. Bewegung, Schaden oder ein geänderter Gegenstand brechen die Behandlung ab. Verbände behandeln Wunden/Blutungen, Schienen stabilisieren Brüche.\n\nDer Bewusstlosigkeitsbildschirm zeigt die tatsächliche Rettungsfrist und Blutwerte. F9 halten bedeutet nur im erlaubten Zustand aufgeben; nach Zustandswechseln zuerst loslassen. Ein endgültiger Tod bleibt möglich. Normale Milch und Goldäpfel heilen keine Zombieinfektion. Rüstung senkt das Risiko ohne vollständige Immunität. Antibiotika verzögern den Verlauf und sind kein Gegenmittel. Der Clan-Arzt braucht Forschung und einen wirklich aufgestellten Arzt-NPC. Amputationen sind nicht implementiert.\n\n0.9.2: Normale und verzauberte goldene Äpfel heilen keine Infektion und gewähren dafür keine Immunität. Das vorgesehene Gegenmittel im Medizinmenü behandeln: Eine erfolgreiche Behandlung verbraucht eine Dosis. Der legitime alte CMD1101-Pfad bleibt kompatibel. Eisenrüstung erhöht den im Gameplaytest gemessenen Widerstand von 0,970 auf 0,982; das ist keine vollständige Immunität oder empirische Trefferquote. Andere Sets sind rechnerisch auf maximal 0,990 begrenzt. Antibiotika verzögern den Verlauf und ersetzen kein Gegenmittel.\n\nDie Rettungsphase umfasst maximal 150 Sekunden einschließlich Offlinezeit. Rettung benötigt zulässigen Zustand, Nähe und echte Behandlung; ein Defibrillator ist kein Ersatz für jeden Blut-/Verletzungszustand. Ein Clan-Arzt verlangt Krankenstation und passende eigene Versorgung; Arztbelege werden erst bei der jeweiligen Leistung verbraucht. Neue Amputationen oder Magie sind nicht implementiert.",
+        "en": "First Aid manages body-part health; the custom medical system adds blood, bleeding, fractures and treatments. The Hordes manages zombie infection. Body-part HP, blood and infection are different values.\n\nUse /medizin or /medical to select patient, body part and treatment. Proximity, line of sight, real suitable medicine and an uninterrupted procedure are required. An awake patient consents by sneaking; an unconscious patient can be rescued without input. Movement, damage or a changed item interrupts treatment. Bandages treat wounds/bleeding; splints stabilize fractures.\n\nThe unconsciousness screen shows the actual rescue deadline and blood values. Holding F9 means giving up only when permitted; release it after state changes. Final death remains possible. Ordinary milk and golden apples do not cure zombie infection. Armor lowers risk without complete immunity. Antibiotics delay the course and are not an antidote. The clan doctor requires research and a real deployed doctor NPC. Amputations are not implemented.\n\n0.9.2: Ordinary and enchanted golden apples neither cure infection nor grant immunity against it. Treat with the intended antidote in the medical menu: a successful treatment consumes one dose. The legitimate old CMD1101 route stays compatible. Iron armor raised the resistance measured by the gameplay team from 0.970 to 0.982; this is neither full immunity nor an empirical hit rate. Other sets are capped at 0.990 by calculation. Antibiotics delay progression and do not replace an antidote.\n\nThe rescue period lasts at most 150 seconds including offline time. Rescue needs an eligible state, proximity and real treatment; a defibrillator does not replace every blood or injury requirement. A clan doctor requires Infirmary and appropriate owned supplies; doctor receipts are consumed for their particular service. New amputations or magic are not implemented."
+      }
+    },
+    {
+      "id": "vehicles",
+      "status": "available",
+      "title": {
+        "de": "Fahrzeuge, Laderaum und Werkstatt",
+        "en": "Vehicles, cargo and workshop"
+      },
+      "body": {
+        "de": "/garage, /vehicles oder /werkstatt öffnet die Verwaltung. Forschung erschließt Pickup, Lkw und den unbewaffneten AH-6; ein Liefervertrag wird danach separat bezahlt. Neue Fahrzeuge sind leer und unbetankt. Forschung bleibt beim Verlust bestehen, das Fahrzeug wird nicht kostenlos ersetzt.\n\nLeere Hand + Rechtsklick steigt ein; Schleichen + Rechtsklick oder Garage → Fahrzeug → Laderaum öffnet das tatsächliche Lager. Zum Abschalten am Boden vollständig anhalten. Der tatsächliche Pilot oder ein leeres Cockpit und aktuelle Rechte sind erforderlich; im Flug wird nicht abgeschaltet.\n\nVersiegelte Kanister werden nur verbraucht, wenn die ganze Füllung in den Tank passt. Ein Feld-Reparaturset ist nach Werkstattforschung erhältlich; umfassender Service braucht einen registrierten geladenen Werkstattanker. Parken lässt das echte Fahrzeug in der Welt. Kein Einpacken als zusätzliche Itemkopie, kein Fernabruf aus ungeladenen Chunks. Der zivile Stufe-7-AH-6 bleibt unbewaffnet; die bewaffnete Stufe-8-Variante ist ein Plan.\n\nAktuelle drei Transportmodelle, sämtlich unbewaffnet und bei Ausgabe ohne Treibstoff, Fracht oder Munition:\n\nPickup · Stufe 3 · Fahrzeuggarage · 220 × Versorgungsmarken, 8 × Motor- und Maschinenteile, 4 × Elektronikschrott · 78 Frachtplätze · 1,000,000 FE\n\nLastwagen · Stufe 5 · Mechanikerwerkstatt · 480 × Versorgungsmarken, 14 × Motor- und Maschinenteile, 8 × Elektronikschrott · 102 Frachtplätze · 1,500,000 FE\n\nAH-6 Transporthelikopter (unbewaffnet) · Stufe 7 · Hangar und Transportflug · 1600 × Versorgungsmarken, 24 × Motor- und Maschinenteile, 12 × Elektronikschrott, 4 × Militärische Komponenten, 2 × Technisches Handbuch · 27 Frachtplätze · 2,000,000 FE\n\nEin Kauf erzeugt zunächst einen gebundenen Vertrag. Erst zulässige Ausgabe mit aktuellem Recht, Forschung, Stufe, Platz und freier Fläche im eigenen Claim erzeugt das reale Fahrzeug. Kein virtuelles Lager, kein Fernruf und kein Packen zum Item. Ein fehlendes/zerstörtes ausgegebenes Fahrzeug wird nicht automatisch ersetzt.\n\nEin bezahlter Kanister liefert exakt 250.000 FE, nur wenn die ganze Menge passt; Motor aus und Stillstand sind erforderlich. Keine parallele Schatten-Tankfüllung. Kanisterproduktion, Fuel-Loot und entsprechende Missionsbelohnungen sind nicht aktiv. Feldreparatur: 25 HP je Kit bis 60%; Werkstattservice: 50 HP je Einheit für 2 Marken + 1 Mechanikteil unter den eigenen Anker-/Rechtebedingungen. Zerstörte Fahrzeuge sind nicht reparierbar.",
+        "en": "/garage, /vehicles or /werkstatt opens vehicle management. Research unlocks the pickup, truck and unarmed AH-6; a delivery contract is then purchased separately. New vehicles are empty and unfueled. Research survives a loss, but the vehicle is not replaced for free.\n\nEmpty-hand right-click enters; sneak-right-click or Garage → Vehicle → Cargo opens actual storage. Stop completely on the ground before shutting down the engine. The actual pilot or an empty cockpit and current permissions are required; engines are not shut down in flight.\n\nSealed fuel cans are consumed only when their entire contents fit the tank. A field repair kit is available after workshop research; comprehensive service requires a registered loaded workshop anchor. Parking leaves the real vehicle in the world. There is no packing into an additional item copy or remote recall from unloaded chunks. The civilian level-7 AH-6 remains unarmed; the armed level-8 variant is a plan.\n\nCurrent three transport models, all unarmed and delivered without fuel, cargo or ammunition:\n\nPickup · Level 3 · Vehicle Garage · 220 × Supply Tokens, 8 × Mechanical Parts, 4 × Electronic Salvage · 78 cargo slots · 1,000,000 FE\n\nTruck · Level 5 · Mechanic Workshop · 480 × Supply Tokens, 14 × Mechanical Parts, 8 × Electronic Salvage · 102 cargo slots · 1,500,000 FE\n\nAH-6 Transport Helicopter (unarmed) · Level 7 · Hangar and Air Transport · 1600 × Supply Tokens, 24 × Mechanical Parts, 12 × Electronic Salvage, 4 × Military Components, 2 × Technical Manual · 27 cargo slots · 2,000,000 FE\n\nA purchase first produces a bound contract. Only eligible redemption with current permission, research, level, capacity and clearance inside an owned claim produces the real vehicle. No virtual storage, remote recall or pack-to-item. A missing or destroyed issued vehicle is not automatically replaced.\n\nA purchased canister supplies exactly 250,000 FE only if the entire amount fits; engine off and a stationary vehicle are required. No parallel shadow fuel balance. Canister production, fuel loot and corresponding mission rewards are inactive. Field repair: 25 HP per kit up to 60%; workshop service: 50 HP per unit for 2 tokens + 1 mechanical part subject to owned anchor and permission conditions. Destroyed vehicles cannot be repaired."
+      }
+    },
+    {
+      "id": "loot",
+      "status": "available",
+      "title": {
+        "de": "Loot-Orte und Stadtgefahren",
+        "en": "Loot sites and city hazards"
+      },
+      "body": {
+        "de": "Medizinstation, Werkstattdepot und Forschungsrelais sind drei kleine eigene Expeditionsorte mit thematischer Beute. Neue Orte entstehen nur auf geprüftem freiem geeignetem Boden in geladenen unbeanspruchten Bereichen. Bestehende Häuser und Spielerbauten werden nicht überschrieben.\n\nNur markierte eigene Lootr-Truhen geben jedem Spieler einmaligen persönlichen Inhalt. Erneutes Öffnen erhält den Restbestand; Wiedereinlegen, Missionen und Neustart füllen ihn nicht auf. Normale Lost-Cities-Truhen bleiben gemeinsame reale Behälter. Rucksäcke, Leichen und Fahrzeugladeräume werden nicht umgewandelt.\n\nStädte können zusätzliche begrenzte Zombiepopulation erhalten. Claims verhindern eigene Zusatzgeburten, nicht das Hineinlaufen vorhandener Zombies. Der Controller pausiert unter Last und bei passenden Ereignissen. Es gibt keine gemessene Garantie exakt verdoppelter Spawnraten. Große neue Krankenhaus-, Polizei-, Militär- oder Industriegebiete sind weiterhin geplant.",
+        "en": "The medical station, workshop depot and research relay are three small custom expedition sites with themed loot. New sites require checked clear suitable ground in loaded unclaimed areas. Existing houses and player buildings are not overwritten.\n\nOnly marked custom Lootr chests give each player one-time personal contents. Reopening preserves the remainder; reinserting items, missions and restarts do not refill it. Ordinary Lost Cities chests remain real shared containers. Backpacks, corpses and vehicle cargo are not converted.\n\nCities can receive limited additional zombie population. Claims prevent custom additional spawns, not existing zombies walking in. The controller pauses under load and during relevant events. There is no measured guarantee of exactly doubled spawn rates. Large new hospital, police, military or industrial districts remain planned."
+      }
+    },
+    {
+      "id": "research",
+      "title": {
+        "de": "Vollständiger Forschungsbaum",
+        "en": "Complete research tree"
+      },
+      "body": {
+        "de": "Forschung wird einmal pro Clan aus der gemeinsamen Kasse und echten Materialien bezahlt. Sie schaltet nur frei; sie liefert weder Kaufitem noch NPC noch Fahrzeug. Die anschließenden persönlichen Käufe und Verträge sind separat. Alle hier gelisteten Preise und Voraussetzungen stammen unverändert aus 0.9.2. „Geplant / gesperrt“ bedeutet: keine Aktivierung und keine Abbuchung.\n\nFeldküche [field_kitchen] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Medizinische Ausrüstung\n\nKühlkette [cold_storage] · Stufe 3 · aktiv · Vorher: Feldküche · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Medizinische Ausrüstung, 1 × Technisches Handbuch\n\nLebensmittelverarbeitung [food_processing] · Stufe 5 · geplant / gesperrt · Vorher: Kühlkette · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Medizinische Ausrüstung, 2 × Technisches Handbuch\n\nIndustrieküche [industrial_kitchen] · Stufe 7 · geplant / gesperrt · Vorher: Lebensmittelverarbeitung · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Medizinische Ausrüstung, 4 × Technisches Handbuch\n\nSanitätsstation [field_medicine] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Medizinische Ausrüstung\n\nKrankenstation [infection_lab] · Stufe 3 · aktiv · Vorher: Sanitätsstation · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Medizinische Ausrüstung, 1 × Technisches Handbuch\n\nMedizinlabor [trauma_center] · Stufe 5 · aktiv · Vorher: Krankenstation · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Medizinische Ausrüstung, 2 × Technisches Handbuch\n\nForschungszentrum [advanced_medicine] · Stufe 7 · aktiv · Vorher: Medizinlabor · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Medizinische Ausrüstung, 4 × Technisches Handbuch\n\nWaffenversorgung [field_weapons] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Militärische Komponenten\n\nOptikwerkstatt [optics] · Stufe 3 · aktiv · Vorher: Waffenversorgung · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Militärische Komponenten, 1 × Technisches Handbuch\n\nPräzision & Schalldämpfer [suppression] · Stufe 5 · aktiv · Vorher: Optikwerkstatt · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Militärische Komponenten, 2 × Technisches Handbuch\n\nMilitärversorgung [military_supply] · Stufe 7 · aktiv · Vorher: Präzision & Schalldämpfer · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Militärische Komponenten, 4 × Technisches Handbuch\n\nGebietsalarm [perimeter_alarm] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Militärische Komponenten\n\nSicherheitstechnik [security_systems] · Stufe 3 · geplant / gesperrt · Vorher: Gebietsalarm · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Militärische Komponenten, 1 × Technisches Handbuch\n\nAutomatische Verteidigung [automated_defense] · Stufe 5 · geplant / gesperrt · Vorher: Sicherheitstechnik · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Militärische Komponenten, 2 × Technisches Handbuch\n\nFestungsverteidigung [fortress_defense] · Stufe 7 · geplant / gesperrt · Vorher: Automatische Verteidigung · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Militärische Komponenten, 4 × Technisches Handbuch\n\nLogistikwege [logistics_routes] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Motor- und Maschinenteile\n\nFahrzeuggarage [garage] · Stufe 3 · aktiv · Vorher: Logistikwege, Provisorische Werkstatt · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Motor- und Maschinenteile, 1 × Technisches Handbuch\n\nMechanikerwerkstatt [heavy_transport] · Stufe 5 · aktiv · Vorher: Fahrzeuggarage · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Motor- und Maschinenteile, 2 × Technisches Handbuch\n\nHangar und Transportflug [air_transport] · Stufe 7 · aktiv · Vorher: Mechanikerwerkstatt · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Motor- und Maschinenteile, 4 × Technisches Handbuch\n\nProvisorische Werkstatt [workshop] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Elektronikschrott\n\nStromversorgung [power_grid] · Stufe 3 · geplant / gesperrt · Vorher: Provisorische Werkstatt · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Elektronikschrott, 1 × Technisches Handbuch\n\nMechanische Produktion [mechanical_industry] · Stufe 5 · geplant / gesperrt · Vorher: Stromversorgung · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Elektronikschrott, 2 × Technisches Handbuch\n\nSchwerindustrie [heavy_industry] · Stufe 7 · geplant / gesperrt · Vorher: Mechanische Produktion · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Elektronikschrott, 4 × Technisches Handbuch\n\nVersorgungsmarkt [market] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Elektronikschrott\n\nHandelsposten [trading_post] · Stufe 3 · geplant / gesperrt · Vorher: Versorgungsmarkt · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Elektronikschrott, 1 × Technisches Handbuch\n\nRegionalhandel [regional_trade] · Stufe 5 · geplant / gesperrt · Vorher: Handelsposten · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Elektronikschrott, 2 × Technisches Handbuch\n\nHandelszentrum [exchange] · Stufe 7 · geplant / gesperrt · Vorher: Regionalhandel · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Elektronikschrott, 4 × Technisches Handbuch\n\nAufenthaltsraum [recreation] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Motor- und Maschinenteile\n\nSpielhalle [games_hall] · Stufe 3 · geplant / gesperrt · Vorher: Aufenthaltsraum · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Motor- und Maschinenteile, 1 × Technisches Handbuch\n\nCasino [casino] · Stufe 5 · geplant / gesperrt · Vorher: Spielhalle · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Motor- und Maschinenteile, 2 × Technisches Handbuch\n\nCasino-Ausbau [high_rollers] · Stufe 7 · geplant / gesperrt · Vorher: Casino · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Motor- und Maschinenteile, 4 × Technisches Handbuch\n\nPersonalverwaltung [radio_contacts] · Stufe 2 · aktiv · Vorher: keine · 45 × Versorgungsmarken, 12 × Eisenbarren, 1 × Forschungsunterlagen\n\nWachmannschaft [recruitment] · Stufe 3 · aktiv · Vorher: Personalverwaltung · 130 × Versorgungsmarken, 24 × Eisenbarren, 3 × Forschungsunterlagen, 1 × Technisches Handbuch\n\nKaserne & Ausbildung [alliances] · Stufe 5 · aktiv · Vorher: Wachmannschaft · 450 × Versorgungsmarken, 64 × Eisenbarren, 8 × Forschungsunterlagen, 2 × Technisches Handbuch\n\nFraktionskommando [faction_command] · Stufe 7 · aktiv · Vorher: Kaserne & Ausbildung · 1500 × Versorgungsmarken, 128 × Eisenbarren, 20 × Forschungsunterlagen, 4 × Technisches Handbuch\n\nEliteausbildung [elite_training] · Stufe 8 · geplant / gesperrt · Vorher: Fraktionskommando · 2400 × Versorgungsmarken, 24 × Militärische Komponenten, 4 × Technisches Handbuch\n\nMilitärgarage [military_garage] · Stufe 7 · geplant / gesperrt · Vorher: Mechanikerwerkstatt, Militärversorgung · keine",
+        "en": "Research is paid once per clan from shared treasury funds and real materials. It only unlocks access; it does not deliver a shop item, NPC or vehicle. Subsequent personal purchases and contracts are separate. All listed prices and prerequisites are taken unchanged from 0.9.2. “Planned / locked” means no activation and no charge.\n\nField Kitchen [field_kitchen] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Medical Supplies\n\nCold Storage [cold_storage] · Level 3 · available · Requires: Field Kitchen · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Medical Supplies, 1 × Technical Manual\n\nFood Processing [food_processing] · Level 5 · planned / locked · Requires: Cold Storage · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Medical Supplies, 2 × Technical Manual\n\nIndustrial Kitchen [industrial_kitchen] · Level 7 · planned / locked · Requires: Food Processing · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Medical Supplies, 4 × Technical Manual\n\nAid Station [field_medicine] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Medical Supplies\n\nInfirmary [infection_lab] · Level 3 · available · Requires: Aid Station · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Medical Supplies, 1 × Technical Manual\n\nMedical Laboratory [trauma_center] · Level 5 · available · Requires: Infirmary · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Medical Supplies, 2 × Technical Manual\n\nResearch Center [advanced_medicine] · Level 7 · available · Requires: Medical Laboratory · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Medical Supplies, 4 × Technical Manual\n\nArms Supply [field_weapons] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Military Components\n\nOptics Workshop [optics] · Level 3 · available · Requires: Arms Supply · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Military Components, 1 × Technical Manual\n\nPrecision & Suppression [suppression] · Level 5 · available · Requires: Optics Workshop · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Military Components, 2 × Technical Manual\n\nMilitary Supply [military_supply] · Level 7 · available · Requires: Precision & Suppression · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Military Components, 4 × Technical Manual\n\nPerimeter Alarm [perimeter_alarm] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Military Components\n\nSecurity Systems [security_systems] · Level 3 · planned / locked · Requires: Perimeter Alarm · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Military Components, 1 × Technical Manual\n\nAutomated Defense [automated_defense] · Level 5 · planned / locked · Requires: Security Systems · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Military Components, 2 × Technical Manual\n\nFortress Defense [fortress_defense] · Level 7 · planned / locked · Requires: Automated Defense · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Military Components, 4 × Technical Manual\n\nLogistics Routes [logistics_routes] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Mechanical Parts\n\nVehicle Garage [garage] · Level 3 · available · Requires: Logistics Routes, Provisional Workshop · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Mechanical Parts, 1 × Technical Manual\n\nMechanic Workshop [heavy_transport] · Level 5 · available · Requires: Vehicle Garage · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Mechanical Parts, 2 × Technical Manual\n\nHangar and Air Transport [air_transport] · Level 7 · available · Requires: Mechanic Workshop · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Mechanical Parts, 4 × Technical Manual\n\nProvisional Workshop [workshop] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Electronic Salvage\n\nPower Grid [power_grid] · Level 3 · planned / locked · Requires: Provisional Workshop · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Electronic Salvage, 1 × Technical Manual\n\nMechanical Production [mechanical_industry] · Level 5 · planned / locked · Requires: Power Grid · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Electronic Salvage, 2 × Technical Manual\n\nHeavy Industry [heavy_industry] · Level 7 · planned / locked · Requires: Mechanical Production · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Electronic Salvage, 4 × Technical Manual\n\nSupply Market [market] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Electronic Salvage\n\nTrading Post [trading_post] · Level 3 · planned / locked · Requires: Supply Market · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Electronic Salvage, 1 × Technical Manual\n\nRegional Trade [regional_trade] · Level 5 · planned / locked · Requires: Trading Post · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Electronic Salvage, 2 × Technical Manual\n\nTrading Exchange [exchange] · Level 7 · planned / locked · Requires: Regional Trade · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Electronic Salvage, 4 × Technical Manual\n\nCommon Room [recreation] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Mechanical Parts\n\nGames Hall [games_hall] · Level 3 · planned / locked · Requires: Common Room · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Mechanical Parts, 1 × Technical Manual\n\nCasino [casino] · Level 5 · planned / locked · Requires: Games Hall · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Mechanical Parts, 2 × Technical Manual\n\nCasino Expansion [high_rollers] · Level 7 · planned / locked · Requires: Casino · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Mechanical Parts, 4 × Technical Manual\n\nPersonnel Office [radio_contacts] · Level 2 · available · Requires: none · 45 × Supply Tokens, 12 × Iron Ingots, 1 × Research Notes\n\nGuard Detail [recruitment] · Level 3 · available · Requires: Personnel Office · 130 × Supply Tokens, 24 × Iron Ingots, 3 × Research Notes, 1 × Technical Manual\n\nBarracks & Training [alliances] · Level 5 · available · Requires: Guard Detail · 450 × Supply Tokens, 64 × Iron Ingots, 8 × Research Notes, 2 × Technical Manual\n\nFaction Command [faction_command] · Level 7 · available · Requires: Barracks & Training · 1500 × Supply Tokens, 128 × Iron Ingots, 20 × Research Notes, 4 × Technical Manual\n\nElite Training [elite_training] · Level 8 · planned / locked · Requires: Faction Command · 2400 × Supply Tokens, 24 × Military Components, 4 × Technical Manual\n\nMilitary Garage [military_garage] · Level 7 · planned / locked · Requires: Mechanic Workshop, Military Supply · none"
+      },
+      "status": "available"
+    },
+    {
+      "id": "economy",
+      "title": {
+        "de": "Persönliche Marken, Clan-Kasse und Käufe",
+        "en": "Personal tokens, clan treasury and purchases"
+      },
+      "body": {
+        "de": "Versorgungsmarken sind echte hoodzombie:supply_token im Inventar. Einzahlung verschiebt sie in die Clan-Kasse; Clanforschung und Stufen verwenden dieses gemeinsame Guthaben plus echte Materialabgaben. Persönlicher Einkauf verwendet eigene Vorräte. Officer dürfen standardmäßig forschen, aber kein Geld entnehmen; der Anführer kann Rechte einstellen. Kaufpreis ist keine Forschungsgebühr, ein Vertrag noch keine tatsächliche Ausgabe. Verlust gibt keinen kostenlosen Ersatz.\n\nAlle Katalogpreise sind unveränderte vorläufige Testwerte. Die Seiten „Kaufkatalog“ nennen Menge, Preis, Freischaltung und Sperrstatus. Öffentliche Händler sind getrennte Verkaufswege; ihre Angebote nicht mit Clanpreisen gleichsetzen. Niemand garantiert einen festen Markenverdienst pro menschlicher Spielstunde. Reise, Medizin, Komponenten, geteilte Missionspools und Verluste beeinflussen den Fortschritt. Vorgeschlagene Balancingänderungen und Zukunftspläne sind nicht aktiv.",
+        "en": "Supply Tokens are real hoodzombie:supply_token items in your inventory. Depositing them moves them into the clan treasury; clan research and levels use those shared funds plus real material contributions. Personal shopping uses your own supplies. Officers may research by default but cannot withdraw money; the leader can configure permissions. A purchase price is not a research fee, and a contract is not yet actual delivery. Loss does not grant free replacement.\n\nEvery catalog price is an unchanged provisional test value. The “Purchase catalog” pages list quantity, price, required unlock and lock status. Public traders are separate sales routes; do not equate their offers with clan prices. No fixed token earnings per human play hour are promised. Travel, medicine, components, shared mission pools and losses affect progression. Proposed balancing changes and future plans are inactive."
+      },
+      "status": "available"
+    },
+    {
+      "id": "bridge",
+      "status": "available",
+      "title": {
+        "de": "Skin-Brücke und persönliche Daten",
+        "en": "Skin bridge and personal data"
+      },
+      "body": {
+        "de": "Die Client-Brücke schreibt erst nach erfolgreichem Beitritt hoodzombie-client/player-identity-v1.json im tatsächlichen Spielverzeichnis. Darin stehen ausschließlich schemaVersion 1, name, uuid und playedAt. Wiederbeitritte aktualisieren die Zeit; ein Accountwechsel ersetzt den ganzen Hinweis. Hauptmenü und fehlgeschlagene Verbindungen schreiben nichts.\n\nDie Mod schreibt den Hinweis auch bei ausgeschalteter automatischer Auswahl. Nur seine Verwendung durch den Launcher benötigt dein freiwilliges Opt-in, standardmäßig aus. Manuelle Auswahl hat dauerhaft Vorrang; ein wirklich angemeldetes Konto steht über kosmetischen Profilen. Öffentliche Skinabfrage und Cache bleiben Launcherfunktionen. Netzwerkfehler sind keine erfolgreiche Aktualisierung.\n\nDie Datei ist kein Login und kein Lizenznachweis. Updates, Reparatur und Rollback dürfen auch ungültige oder unbekannte persönliche Identitätsdateien nicht als Packinhalt ersetzen. Beim vollständigen Profilrestore muss die neueste Laufzeitablage erhalten bleiben. Persönlicher Accountwechsel, echter Beitritt und sichtbarer Skinrefresh benötigen weiterhin die gemeinsame Abnahme.",
+        "en": "The client bridge writes hoodzombie-client/player-identity-v1.json in the actual game directory only after a successful join. It contains only schemaVersion 1, name, uuid and playedAt. Rejoins update the time; an account change replaces the entire hint. The main menu and failed connections write nothing.\n\nThe mod writes the hint even when automatic selection is disabled. Only its use by the launcher requires your voluntary opt-in, which is off by default. Manual selection keeps permanent priority; a genuinely signed-in account takes priority over cosmetic profiles. Public skin lookup and caching remain launcher features. Network failures are not successful refreshes.\n\nThe file is neither a login nor proof of ownership. Updates, repairs and rollback must not replace even invalid or unknown personal identity files as pack content. A full profile restore must preserve the latest runtime directory. Personal account changes, real joins and visible skin refresh still require joint acceptance testing."
+      }
+    },
+    {
+      "id": "planned-world",
+      "status": "planned",
+      "title": {
+        "de": "Geplant: große Welt- und Ereignissysteme",
+        "en": "Planned: large world and event systems"
+      },
+      "body": {
+        "de": "Vollständige neue Krankenhaus-, Polizei-, Supermarkt-, Tankstellen-, Militär-, Industrie- und Banditengebiete sowie ein breites Konvoi-/Fraktionskriegs-/Evakuierungssystem sind noch nicht umgesetzt. Drei kleine eigene POI-Typen und fünf physische Missionen sind die vorhandene Grundlage. Eine mitwachsende große Kommandozentrale und feste große NPC-Außenposten bleiben Wünsche.",
+        "en": "Complete new hospital, police, supermarket, gas station, military, industrial and bandit districts, plus a broad convoy/faction-war/evacuation system, are not implemented. Three small custom POI types and five physical mission types form the existing foundation. A large expanding command center and large fixed NPC outposts remain requests."
+      }
+    },
+    {
+      "id": "planned-systems",
+      "status": "planned",
+      "title": {
+        "de": "Geplant: Industrie, Kasino und Militärtechnik",
+        "en": "Planned: industry, casino and military technology"
+      },
+      "body": {
+        "de": "Umfassende Create-/Industrie-/Produktionsketten, Strom-/Generatornetz, Kasino mit Einsätzen, Militärgarage, Panzer, Jets, Artillerie und bewaffneter Stufe-8-Helikopter sind keine freigeschalteten Systeme. Geplante Forschung und Angebote bleiben gesperrt. Amputation, freie Sprachmodell-NPC-Gespräche und neue taktische Rucksackmodelle sind ebenfalls nicht implementiert.",
+        "en": "Extensive Create/industrial/production chains, power/generator grids, a casino with stakes, military garage, tanks, jets, artillery and an armed level-8 helicopter are not unlocked systems. Planned research and offers remain blocked. Amputation, free-form language-model NPC conversations and new tactical backpack models are also not implemented."
+      }
+    },
+    {
+      "id": "settlement",
+      "title": {
+        "de": "Siedlungsstufen und Gebietsansprüche",
+        "en": "Settlement levels and territory claims"
+      },
+      "body": {
+        "de": "Stufen gelten für den Clan. Kosten sind je Übergang, nicht kumulativ; Werte sind vorläufige Testpreise. Gegründete Siedlungen sind kein automatisch wachsendes Gebäude. HQ-/Stufenmarker und deine frei gebauten Anlagen sind getrennt.\n\n1 · Flüchtlingslager · Gebietsmaximum 4 · Kosten für diese Stufe: keine\n\n2 · Außenposten · Gebietsmaximum 9 · Kosten für diese Stufe: 64 × Bruchstein, 32 × Eichenbretter, 16 × Eisenbarren, 30 × Versorgungsmarken\n\n3 · Befestigtes Lager · Gebietsmaximum 16 · Kosten für diese Stufe: 128 × Steinziegel, 48 × Eisenbarren, 80 × Versorgungsmarken, 3 × Motor- und Maschinenteile\n\n4 · Siedlung · Gebietsmaximum 25 · Kosten für diese Stufe: 256 × Steinziegel, 96 × Eisenbarren, 64 × Redstone, 200 × Versorgungsmarken, 8 × Elektronikschrott\n\n5 · Ortschaft · Gebietsmaximum 36 · Kosten für diese Stufe: 512 × Steinziegel, 192 × Eisenbarren, 450 × Versorgungsmarken, 12 × Motor- und Maschinenteile, 1 × Technisches Handbuch\n\n6 · Kleinstadt · Gebietsmaximum 49 · Kosten für diese Stufe: 768 × Steinziegel, 256 × Eisenbarren, 8 × Diamanten, 900 × Versorgungsmarken, 16 × Medizinische Ausrüstung, 2 × Technisches Handbuch\n\n7 · Stadt · Gebietsmaximum 64 · Kosten für diese Stufe: 1536 × Steinziegel, 384 × Eisenbarren, 16 × Diamanten, 1800 × Versorgungsmarken, 32 × Elektronikschrott, 4 × Technisches Handbuch\n\n8 · Festung · Gebietsmaximum 81 · Kosten für diese Stufe: 3072 × Steinziegel, 512 × Eisenbarren, 32 × Diamanten, 3600 × Versorgungsmarken, 32 × Militärische Komponenten, 8 × Technisches Handbuch\n\nClaims benötigen aktuelle Rechte und die konfigurierten Bedingungen. Bis Logistikwege müssen neue Gebiete angrenzen. PvP und Friendly Fire bleiben auch in Claims möglich. Fremde geschützte Blöcke und Kisten sind kein normaler Zugriff. Ein Clanwechsel nimmt keine gemeinsamen Forschungsfreischaltungen mit.",
+        "en": "Levels belong to the clan. Costs are per transition, not cumulative; values are provisional test prices. A founded settlement is not an automatically growing building. HQ/level markers are separate from your freely constructed facilities.\n\n1 · Refugee Camp · Claim limit 4 · Cost for this level: none\n\n2 · Outpost · Claim limit 9 · Cost for this level: 64 × Cobblestone, 32 × Oak Planks, 16 × Iron Ingots, 30 × Supply Tokens\n\n3 · Fortified Camp · Claim limit 16 · Cost for this level: 128 × Stone Bricks, 48 × Iron Ingots, 80 × Supply Tokens, 3 × Mechanical Parts\n\n4 · Settlement · Claim limit 25 · Cost for this level: 256 × Stone Bricks, 96 × Iron Ingots, 64 × Redstone, 200 × Supply Tokens, 8 × Electronic Salvage\n\n5 · Township · Claim limit 36 · Cost for this level: 512 × Stone Bricks, 192 × Iron Ingots, 450 × Supply Tokens, 12 × Mechanical Parts, 1 × Technical Manual\n\n6 · Small Town · Claim limit 49 · Cost for this level: 768 × Stone Bricks, 256 × Iron Ingots, 8 × Diamonds, 900 × Supply Tokens, 16 × Medical Supplies, 2 × Technical Manual\n\n7 · City · Claim limit 64 · Cost for this level: 1536 × Stone Bricks, 384 × Iron Ingots, 16 × Diamonds, 1800 × Supply Tokens, 32 × Electronic Salvage, 4 × Technical Manual\n\n8 · Fortress · Claim limit 81 · Cost for this level: 3072 × Stone Bricks, 512 × Iron Ingots, 32 × Diamonds, 3600 × Supply Tokens, 32 × Military Components, 8 × Technical Manual\n\nClaims require current permissions and configured conditions. New claims must be adjacent until Logistics Routes. PvP and friendly fire remain possible inside claims. Foreign protected blocks and chests are not ordinary access targets. Changing clans does not transfer shared research unlocks."
+      },
+      "status": "available"
+    },
+    {
+      "id": "npc-classes",
+      "title": {
+        "de": "NPC-Klassen und Vertragskosten",
+        "en": "NPC classes and contract costs"
+      },
+      "body": {
+        "de": "Sechs bezahlte aktive Klassen; Forschung, Stufe, Ruf, Platz und Rechte werden bei Kauf und Einlösung geprüft. Der bezahlte Vertrag ist noch kein ausgegebener NPC. Der Vertrag wird gegen den unveränderlichen Finanzbeleg geprüft, kann nur im ausstellenden Clan eingelöst werden und kostet beim Einlösen nicht nochmals Marken. Tod oder Verlust erzeugen keinen Ersatz.\n\nWachposten · Stufe 2 · Personalverwaltung · Fraktion Freie Überlebende · Mindestruf -10 · 18 × Versorgungsmarken, 4 × Eisenbarren\n\nWache · Stufe 3 · Wachmannschaft · Fraktion Freie Überlebende · Mindestruf 0 · 36 × Versorgungsmarken, 1 × Militärische Komponenten\n\nPatrouillensoldat · Stufe 3 · Wachmannschaft · Fraktion Freie Überlebende · Mindestruf 11 · 42 × Versorgungsmarken, 1 × Motor- und Maschinenteile\n\nSchütze · Stufe 5 · Kaserne & Ausbildung · Fraktion Restkommando Nord · Mindestruf 11 · 70 × Versorgungsmarken, 2 × Militärische Komponenten\n\nPersönlicher Begleitschutz · Stufe 5 · Kaserne & Ausbildung · Fraktion Eiserner Pakt · Mindestruf 11 · 80 × Versorgungsmarken, 2 × Militärische Komponenten\n\nVeteranenwache · Stufe 7 · Fraktionskommando · Fraktion Restkommando Nord · Mindestruf 41 · 120 × Versorgungsmarken, 3 × Militärische Komponenten\n\nNur geplant: Koch, Landwirt, Mechaniker, Wissenschaftler, Sanitäter, Scharfschütze, Schwer gepanzerter Soldat. Diese Berufsrollen sind keine kaufbaren Arbeitsdienste. Der bestehende stationäre Clanarzt ist davon getrennt.",
+        "en": "Six paid active classes; research, level, reputation, capacity and permissions are checked at purchase and redemption. A paid contract is not yet a delivered NPC. It is checked against its immutable financial receipt, can only be redeemed within the issuing clan and does not charge tokens again on redemption. Death or loss does not produce a replacement.\n\nLookout · Level 2 · Personnel Office · Faction Free Survivors · Minimum reputation -10 · 18 × Supply Tokens, 4 × Iron Ingots\n\nGuard · Level 3 · Guard Detail · Faction Free Survivors · Minimum reputation 0 · 36 × Supply Tokens, 1 × Military Components\n\nPatrol Soldier · Level 3 · Guard Detail · Faction Free Survivors · Minimum reputation 11 · 42 × Supply Tokens, 1 × Mechanical Parts\n\nRifleman · Level 5 · Barracks & Training · Faction Northern Remnant · Minimum reputation 11 · 70 × Supply Tokens, 2 × Military Components\n\nPersonal Bodyguard · Level 5 · Barracks & Training · Faction Iron Pact · Minimum reputation 11 · 80 × Supply Tokens, 2 × Military Components\n\nVeteran Guard · Level 7 · Faction Command · Faction Northern Remnant · Minimum reputation 41 · 120 × Supply Tokens, 3 × Military Components\n\nPlanned only: Cook, Farmer, Mechanic, Scientist, Combat Medic, Sniper, Heavy Soldier. These professions are not purchasable work services. The existing stationary clan doctor is separate."
+      },
+      "status": "available"
+    },
+    {
+      "id": "factions",
+      "title": {
+        "de": "Fraktionen und persönlicher Ruf",
+        "en": "Factions and personal reputation"
+      },
+      "body": {
+        "de": "Freie Überlebende · persönlicher Startruf 0. Lose Gemeinschaften mit einfachen Vorräten. Wachen und zivile Kontakte; kein kostenloses Materiallager.\n\nAscheplünderer · persönlicher Startruf -60. Bewaffnete Plünderer mit improvisierter Ausrüstung. Ihre Feindschaft erzeugt keine unbegrenzten Abschussprämien.\n\nRestkommando Nord · persönlicher Startruf -15. Eine ehemalige Militäreinheit. Disziplinierte Wachen und Zugang zu ausgebildeten Rekruten bei erworbenem Vertrauen.\n\nGrauweg-Karawane · persönlicher Startruf 0. Eine Händlergemeinschaft mit bewachten Kontakten. Feste Angebote statt Ankauf-Verkauf-Rufschleifen.\n\nEiserner Pakt · persönlicher Startruf 0. Anheuerbare Berufskämpfer. Jeder Vertrag bezahlt einen einzelnen NPC; Waffen und Munition kommen aus tatsächlichen Beständen.\n\nHoffnungswacht · persönlicher Startruf 0. Medizinische Helfer und Versorgungskontakte. Bestehende Ärzte bleiben an die geprüfte Medizinversorgung gebunden.\n\nRuf liegt zwischen −100 und 100. Persönlicher Ruf und begrenzter positiver Clanbonus sind getrennt; aktive Straftat-/Kriegssperren begrenzen das Ergebnis. Normales Handeln oder gewöhnliche Abschüsse erzeugen keinen Rufgewinn. Tod, Logout, Clanwechsel und Neustart setzen ihn nicht zurück. Neutral: −10 bis 10; freundlich: 11 bis 40; verbündet: 41 bis 75; vertraut: 76 bis 100. Unprovozierter Mord kann persönliche Feindschaft und Clanfolgen erzeugen. Eigene NPC-Befehle entziehen sich dieser Zuordnung nicht.",
+        "en": "Free Survivors · initial personal reputation 0. Loose communities with basic supplies. Guards and civilian contacts; no free stockpile.\n\nAsh Raiders · initial personal reputation -60. Armed raiders with improvised equipment. Their hostility grants no unlimited kill bounties.\n\nNorthern Remnant · initial personal reputation -15. A former military unit. Disciplined guards and access to trained recruits after earning trust.\n\nGrey Road Caravan · initial personal reputation 0. A trading community with guarded contacts. Fixed offers without buy-sell reputation loops.\n\nIron Pact · initial personal reputation 0. Professional fighters for hire. Each contract pays for one NPC; weapons and ammo come from actual stocks.\n\nHope Watch · initial personal reputation 0. Medical aid and supply contacts. Existing doctors remain tied to the verified medical system.\n\nReputation ranges from −100 to 100. Personal reputation and the bounded positive clan bonus are separate; active crime/war holds cap the result. Ordinary trading and ordinary kills do not grant reputation. Death, logout, clan changes and restarts do not reset it. Neutral: −10 to 10; friendly: 11 to 40; allied: 41 to 75; trusted: 76 to 100. Unprovoked murder can cause personal hostility and clan consequences. Commands to owned NPCs do not evade attribution."
+      },
+      "status": "available"
+    },
+    {
+      "id": "catalog-arms",
+      "title": {
+        "de": "Waffen, Munition und Aufsätze",
+        "en": "Weapons, ammunition and attachments"
+      },
+      "body": {
+        "de": "Konfigurierte persönliche Käufe nach separater Clanforschung. Mengen und Preise sind vorläufige Testwerte. Gesperrte Einträge sind kein Verfügbarkeitsversprechen.\n\nGlock 17 · 1 × tacz:modern_kinetic_gun · 9 × Versorgungsmarken · keine · aktiv\n\n\nM1911 · 1 × tacz:modern_kinetic_gun · 14 × Versorgungsmarken · keine · aktiv\n\n\nDoppelflinte · 1 × tacz:modern_kinetic_gun · 20 × Versorgungsmarken · keine · aktiv\n\n\nM870 · 1 × tacz:modern_kinetic_gun · 28 × Versorgungsmarken · Waffenversorgung · aktiv\n\n\nMP5 · 1 × tacz:modern_kinetic_gun · 40 × Versorgungsmarken · Waffenversorgung · aktiv\n\n\nSKS · 1 × tacz:modern_kinetic_gun · 46 × Versorgungsmarken · Präzision & Schalldämpfer · aktiv\n\n\nKar98 · 1 × tacz:modern_kinetic_gun · 54 × Versorgungsmarken · Präzision & Schalldämpfer · aktiv\n\n\nAK-47 · 1 × tacz:modern_kinetic_gun · 64 × Versorgungsmarken · Präzision & Schalldämpfer · aktiv\n\n\nDesert Eagle · 1 × tacz:modern_kinetic_gun · 64 × Versorgungsmarken, 1 × Waffengutscheine · Militärversorgung · aktiv\n\n\nM4A1 · 1 × tacz:modern_kinetic_gun · 64 × Versorgungsmarken, 1 × Waffengutscheine · Militärversorgung · aktiv\n\n\nSRO Rotpunktvisier · 1 × tacz:attachment · 8 × Versorgungsmarken · Optikwerkstatt · aktiv\n\n\nACOG 4x · 1 × tacz:attachment · 16 × Versorgungsmarken · Optikwerkstatt · aktiv\n\n\nZielfernrohr 8x · 1 × tacz:attachment · 28 × Versorgungsmarken · Präzision & Schalldämpfer · aktiv\n\n\nVertikaler Griff · 1 × tacz:attachment · 10 × Versorgungsmarken · Optikwerkstatt · aktiv\n\n\nKnight Schalldämpfer · 1 × tacz:attachment · 22 × Versorgungsmarken · Präzision & Schalldämpfer · aktiv\n\n\nSchrotflinten-Schalldämpfer · 1 × tacz:attachment · 20 × Versorgungsmarken · Präzision & Schalldämpfer · aktiv\n\n\n9mm · 32 Patronen · 32 × tacz:ammo · 2 × Versorgungsmarken · keine · aktiv\nMunition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.\n\n45acp · 24 Patronen · 24 × tacz:ammo · 2 × Versorgungsmarken · keine · aktiv\nMunition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.\n\n12g · 16 Patronen · 16 × tacz:ammo · 3 × Versorgungsmarken · keine · aktiv\nMunition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.\n\n762x39 · 24 Patronen · 24 × tacz:ammo · 4 × Versorgungsmarken · keine · aktiv\nMunition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.\n\n556x45 · 24 Patronen · 24 × tacz:ammo · 4 × Versorgungsmarken · keine · aktiv\nMunition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.\n\n792x57 · 12 Patronen · 12 × tacz:ammo · 3 × Versorgungsmarken · keine · aktiv\nMunition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.\n\n50ae · 12 Patronen · 12 × tacz:ammo · 4 × Versorgungsmarken · keine · aktiv\nMunition für kompatible TaCZ-Waffen. Das Kaliber muss zur Waffe passen.\n\nG wechselt den unterstützten TaCZ-Feuermodus, I inspiziert; persönliche Umbelegungen haben Vorrang. Waffen brauchen passende echte Munition. Im tatsächlichen Sprint wird Schießen verweigert, ohne eine Patrone zu verbrauchen. TaCZ-Aufsätze stammen aus dem freigeschalteten Katalog; ihre Herstellung ist gesperrt. Keine zusätzlichen Raketen-, Artillerie- oder Militärfahrzeugwaffen sind freigegeben.",
+        "en": "Configured personal purchases after separate clan research. Quantities and prices are provisional test values. Locked entries do not promise availability.\n\nGlock 17 · 1 × tacz:modern_kinetic_gun · 9 × Supply Tokens · none · available\n\n\nM1911 · 1 × tacz:modern_kinetic_gun · 14 × Supply Tokens · none · available\n\n\nDoppelflinte · 1 × tacz:modern_kinetic_gun · 20 × Supply Tokens · none · available\n\n\nM870 · 1 × tacz:modern_kinetic_gun · 28 × Supply Tokens · Arms Supply · available\n\n\nMP5 · 1 × tacz:modern_kinetic_gun · 40 × Supply Tokens · Arms Supply · available\n\n\nSKS · 1 × tacz:modern_kinetic_gun · 46 × Supply Tokens · Precision & Suppression · available\n\n\nKar98 · 1 × tacz:modern_kinetic_gun · 54 × Supply Tokens · Precision & Suppression · available\n\n\nAK-47 · 1 × tacz:modern_kinetic_gun · 64 × Supply Tokens · Precision & Suppression · available\n\n\nDesert Eagle · 1 × tacz:modern_kinetic_gun · 64 × Supply Tokens, 1 × Weapon Vouchers · Military Supply · available\n\n\nM4A1 · 1 × tacz:modern_kinetic_gun · 64 × Supply Tokens, 1 × Weapon Vouchers · Military Supply · available\n\n\nSRO red dot · 1 × tacz:attachment · 8 × Supply Tokens · Optics Workshop · available\n\n\nACOG 4x · 1 × tacz:attachment · 16 × Supply Tokens · Optics Workshop · available\n\n\n8x scope · 1 × tacz:attachment · 28 × Supply Tokens · Precision & Suppression · available\n\n\nVertical grip · 1 × tacz:attachment · 10 × Supply Tokens · Optics Workshop · available\n\n\nKnight suppressor · 1 × tacz:attachment · 22 × Supply Tokens · Precision & Suppression · available\n\n\nShotgun suppressor · 1 × tacz:attachment · 20 × Supply Tokens · Precision & Suppression · available\n\n\n9mm · 32 rounds · 32 × tacz:ammo · 2 × Supply Tokens · none · available\nAmmunition for compatible TaCZ firearms. Match the caliber to your weapon.\n\n45acp · 24 rounds · 24 × tacz:ammo · 2 × Supply Tokens · none · available\nAmmunition for compatible TaCZ firearms. Match the caliber to your weapon.\n\n12g · 16 rounds · 16 × tacz:ammo · 3 × Supply Tokens · none · available\nAmmunition for compatible TaCZ firearms. Match the caliber to your weapon.\n\n762x39 · 24 rounds · 24 × tacz:ammo · 4 × Supply Tokens · none · available\nAmmunition for compatible TaCZ firearms. Match the caliber to your weapon.\n\n556x45 · 24 rounds · 24 × tacz:ammo · 4 × Supply Tokens · none · available\nAmmunition for compatible TaCZ firearms. Match the caliber to your weapon.\n\n792x57 · 12 rounds · 12 × tacz:ammo · 3 × Supply Tokens · none · available\nAmmunition for compatible TaCZ firearms. Match the caliber to your weapon.\n\n50ae · 12 rounds · 12 × tacz:ammo · 4 × Supply Tokens · none · available\nAmmunition for compatible TaCZ firearms. Match the caliber to your weapon.\n\nG changes a supported TaCZ fire mode and I inspects; personal rebindings take priority. Weapons need matching real ammunition. Firing while actually sprinting is refused without consuming a round. TaCZ attachments come from the unlocked catalog; their crafting recipes are disabled. No additional rocket, artillery or military vehicle weapons are approved."
+      },
+      "status": "available"
+    },
+    {
+      "id": "catalog-medical",
+      "title": {
+        "de": "Medizinischer Kaufkatalog",
+        "en": "Medical purchase catalog"
+      },
+      "body": {
+        "de": "Konfigurierte persönliche Käufe nach separater Clanforschung. Mengen und Preise sind vorläufige Testwerte. Gesperrte Einträge sind kein Verfügbarkeitsversprechen.\n\nEinfache Bandagen ×4 · 4 × firstaid:plaster · 1 × Versorgungsmarken · keine · aktiv\nVier einfache Bandagen zur langsamen, gezielten Wundversorgung. Auch ohne Clan herstellbar und im öffentlichen Lager erhältlich.\n\nSterile Verbände ×2 · 2 × firstaid:bandage · 2 × Versorgungsmarken · Sanitätsstation · aktiv\nZwei sterile Verbände zur gezielten Versorgung von Körperteilen. Diese Grundversorgung ist kein Gegenmittel gegen Zombie-Infektionen.\n\nMedizinischer Schrank · 1 × minecraft:chest · keine · Krankenstation · geplant / gesperrt\nGeplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.\n\nDesinfektionsmittel · 1 × hoodzombie:disinfectant · 2 × Versorgungsmarken · Sanitätsstation · aktiv\nFür die gezielte Wundversorgung; kein vollständiges Gegenmittel gegen Zombie-Infektionen.\n\nSchiene · 1 × hoodzombie:splint · 3 × Versorgungsmarken · Sanitätsstation · aktiv\nZur Stabilisierung verletzter Gliedmaßen. Der genaue Effekt steht auf dem Gegenstand; keine Infektionsheilung.\n\nSchmerzmittel · 1 × firstaid:painkillers · 3 × Versorgungsmarken · Sanitätsstation · aktiv\nZeitweilige Schmerzlinderung nach den Regeln von First Aid. Stellt keine Körperteile vollständig wieder her.\n\nErste-Hilfe-Set · 1 × hoodzombie:first_aid_kit · 4 × Versorgungsmarken, 1 × Medizinische Ausrüstung · Sanitätsstation · aktiv\nKompakte Versorgung für unterwegs. Jedes Set wird separat bezahlt und verbraucht; keine Zombie-Infektionsheilung.\n\nBlutkonserve · 1 × hoodzombie:blood_bag · 5 × Versorgungsmarken, 1 × Medizinische Ausrüstung · Krankenstation · aktiv\nBlutversorgung für die Behandlung schwerer Verletzungen. Separater Einzelkauf mit medizinischer Ausrüstung.\n\nInfusion · 1 × hoodzombie:iv_bag · 4 × Versorgungsmarken, 1 × Medizinische Ausrüstung · Krankenstation · aktiv\nUnterstützende medizinische Versorgung. Kein vollständiges Gegenmittel gegen Zombie-Infektionen.\n\nMorphin-Injektor · 1 × firstaid:morphine_injector · 6 × Versorgungsmarken, 1 × Medizinische Ausrüstung · Krankenstation · aktiv\nStarkes Schmerzmittel von First Aid. Wirkung und Nebenwirkungen folgen der Mod; heilt keine Zombie-Infektion.\n\nArztkonsultation · 1 × hoodzombie:medical_consultation · 2 × Versorgungsmarken · Krankenstation · aktiv\nEinmalbeleg für eine Untersuchung beim Arzt. Der Kauf allein führt noch keine Behandlung aus. Beleg vor Ort einlösen.\n\nKlinische Behandlung · 1 × hoodzombie:clinical_treatment · 6 × Versorgungsmarken, 1 × Medizinische Ausrüstung · Krankenstation · aktiv\nEinmalbeleg für eine Behandlung beim Arzt. Kein Sofortheilen beim Einkauf; Beleg vor Ort für die angezeigte Leistung einlösen.\n\nInfektionstest · 1 × hoodzombie:infection_test · 3 × Versorgungsmarken · Medizinlabor · aktiv\nPrüft deinen Infektionszustand. Ein Test ist keine Heilung. Seltene Stadtfunde lassen sich schon vor der Forschung verwenden.\n\nAntibiotika · 1 × hoodzombie:antibiotics · 8 × Versorgungsmarken, 1 × Medizinische Ausrüstung · Medizinlabor · aktiv\nGezielte Behandlung nach den auf dem Gegenstand beschriebenen Infektionsregeln. Kein Ersatz für das vollständige Gegenmittel.\n\nMedizinischer Stim · 1 × hoodzombie:medical_stim · 9 × Versorgungsmarken, 1 × Medizinische Ausrüstung · Medizinlabor · aktiv\nZeitweilige medizinische Unterstützung. Begrenzte Dosis; keine dauerhafte Immunität und keine Wiederbelebung.\n\nAdrenalin-Injektor · 1 × firstaid:adrenaline_injector · 9 × Versorgungsmarken, 1 × Medizinische Ausrüstung · Medizinlabor · aktiv\nNotfallstimulans von First Aid. Die Wirkung folgt der Mod; heilt keine Zombie-Infektion.\n\nZombie-Gegenmittel · 1 × hoodzombie:zombie_antidote · 16 × Versorgungsmarken, 3 × Medizinische Ausrüstung · Forschungszentrum · aktiv\nSeltenes echtes Gegenmittel gegen Zombie-Infektionen. Jede Dosis kostet zusätzlich medizinische Ausrüstung.\n\nChirurgisches Set · 1 × hoodzombie:surgical_kit · 16 × Versorgungsmarken, 2 × Medizinische Ausrüstung · Forschungszentrum · aktiv\nSeltenes Set für fortgeschrittene Verletzungsversorgung. Einzeldosis; keine kostenlose Wiederbelebung.\n\nDefibrillator · 1 × firstaid:defibrillator · 24 × Versorgungsmarken, 3 × Medizinische Ausrüstung · Forschungszentrum · aktiv\nSeltenes First-Aid-Gerät. Bedienung und Grenzen folgen der Mod und den Servereinstellungen.\n\nLaborfertigung: Sterile Verbände ×4 · 4 × firstaid:bandage · 1 × Versorgungsmarken, 4 × Pflaster, 1 × Desinfektionsmittel · Medizinlabor · aktiv\nVerarbeitet einfache Pflaster und Desinfektionsmittel zu vier sterilen Verbänden. Fertigung und Forschung werden getrennt bezahlt.\n\nLaborfertigung: Antibiotika ×2 · 2 × hoodzombie:antibiotics · 2 × Versorgungsmarken, 1 × Medizinische Ausrüstung, 2 × Glasflaschen · Medizinlabor · aktiv\nVerarbeitet seltene medizinische Vorräte zu zwei Medikamenten. Antibiotika verzögern eine Zombie-Infektion einmalig, heilen sie aber nicht.",
+        "en": "Configured personal purchases after separate clan research. Quantities and prices are provisional test values. Locked entries do not promise availability.\n\nBasic Bandages ×4 · 4 × firstaid:plaster · 1 × Supply Tokens · none · available\nFour basic bandages for slow, targeted wound care. Also craftable without a clan and sold at the public camp.\n\nSterile Dressings ×2 · 2 × firstaid:bandage · 2 × Supply Tokens · Aid Station · available\nTwo sterile dressings for targeted body-part treatment. These supplies do not cure zombie infection.\n\nMedical Cabinet · 1 × minecraft:chest · none · Infirmary · planned / locked\nPlanned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately.\n\nDisinfectant · 1 × hoodzombie:disinfectant · 2 × Supply Tokens · Aid Station · available\nFor targeted wound care; does not fully cure zombie infection.\n\nSplint · 1 × hoodzombie:splint · 3 × Supply Tokens · Aid Station · available\nStabilizes injured limbs. The item describes its exact effect; does not cure infection.\n\nPainkillers · 1 × firstaid:painkillers · 3 × Supply Tokens · Aid Station · available\nTemporary pain relief under First Aid rules. Does not fully restore body parts.\n\nFirst-Aid Kit · 1 × hoodzombie:first_aid_kit · 4 × Supply Tokens, 1 × Medical Supplies · Aid Station · available\nCompact field treatment. Each kit is purchased and consumed separately; does not cure zombie infection.\n\nBlood Bag · 1 × hoodzombie:blood_bag · 5 × Supply Tokens, 1 × Medical Supplies · Infirmary · available\nBlood supply for severe-injury treatment. Purchased separately using medical supplies.\n\nIV Bag · 1 × hoodzombie:iv_bag · 4 × Supply Tokens, 1 × Medical Supplies · Infirmary · available\nSupportive medical treatment. Does not fully cure zombie infection.\n\nMorphine Injector · 1 × firstaid:morphine_injector · 6 × Supply Tokens, 1 × Medical Supplies · Infirmary · available\nStrong First Aid pain relief. Effects and side effects follow the mod; does not cure zombie infection.\n\nDoctor Consultation · 1 × hoodzombie:medical_consultation · 2 × Supply Tokens · Infirmary · available\nOne-use receipt for an examination at the doctor. Buying it does not perform treatment. Redeem it in person.\n\nClinical Treatment · 1 × hoodzombie:clinical_treatment · 6 × Supply Tokens, 1 × Medical Supplies · Infirmary · available\nOne-use receipt for treatment at the doctor. Purchase does not heal immediately; redeem in person for the displayed service.\n\nInfection Test · 1 × hoodzombie:infection_test · 3 × Supply Tokens · Medical Laboratory · available\nChecks your infection status. A test is not a cure. Rare city finds can be used before this research.\n\nAntibiotics · 1 × hoodzombie:antibiotics · 8 × Supply Tokens, 1 × Medical Supplies · Medical Laboratory · available\nTargeted treatment following the infection rules described on the item. Does not replace the full antidote.\n\nMedical Stim · 1 × hoodzombie:medical_stim · 9 × Supply Tokens, 1 × Medical Supplies · Medical Laboratory · available\nTemporary medical support. A finite dose; grants neither permanent immunity nor resurrection.\n\nAdrenaline Injector · 1 × firstaid:adrenaline_injector · 9 × Supply Tokens, 1 × Medical Supplies · Medical Laboratory · available\nFirst Aid emergency stimulant. Effects follow the mod; does not cure zombie infection.\n\nZombie Antidote · 1 × hoodzombie:zombie_antidote · 16 × Supply Tokens, 3 × Medical Supplies · Research Center · available\nRare actual cure for zombie infection. Each dose also requires medical supplies.\n\nSurgical Kit · 1 × hoodzombie:surgical_kit · 16 × Supply Tokens, 2 × Medical Supplies · Research Center · available\nRare kit for advanced injury treatment. A finite dose; does not grant free resurrection.\n\nDefibrillator · 1 × firstaid:defibrillator · 24 × Supply Tokens, 3 × Medical Supplies · Research Center · available\nRare First Aid device. Operation and limits follow the mod and server settings.\n\nLab production: Sterile Dressings ×4 · 4 × firstaid:bandage · 1 × Supply Tokens, 4 × Plasters, 1 × Disinfectant · Medical Laboratory · available\nProcesses basic dressings and disinfectant into four sterile dressings. Production and research are paid separately.\n\nLab production: Antibiotics ×2 · 2 × hoodzombie:antibiotics · 2 × Supply Tokens, 1 × Medical Supplies, 2 × Glass Bottles · Medical Laboratory · available\nProcesses scarce medical supplies into two medicines. Antibiotics delay a zombie infection once; they do not cure it."
+      },
+      "status": "available"
+    },
+    {
+      "id": "catalog-supplies",
+      "title": {
+        "de": "Versorgung, Kleidung und Handel",
+        "en": "Supplies, clothing and trade"
+      },
+      "body": {
+        "de": "Konfigurierte persönliche Käufe nach separater Clanforschung. Mengen und Preise sind vorläufige Testwerte. Gesperrte Einträge sind kein Verfügbarkeitsversprechen.\n\nKochtopf · 1 × farmersdelight:cooking_pot · 8 × Versorgungsmarken · Feldküche · aktiv\nKocht mehrportionige Mahlzeiten aus mehreren Zutaten. Benötigt eine passende Wärmequelle.\n\nHerd · 1 × farmersdelight:stove · 6 × Versorgungsmarken · Feldküche · aktiv\nWärmequelle zum Kochen und Braten; versorgt den Kochtopf darüber.\n\nKühlschrank · 1 × cookingforblockheads:fridge · 20 × Versorgungsmarken · Kühlkette · aktiv\nZutatenlager für das Küchennetzwerk. Dieses Paket hat derzeit kein Verderbnis-System.\n\nKüchentheke · 1 × cookingforblockheads:counter · 3 × Versorgungsmarken · Kühlkette · aktiv\nStauraum für Zutaten im verbundenen Küchennetzwerk.\n\nKochtisch · 1 × cookingforblockheads:cooking_table · 12 × Versorgungsmarken · Kühlkette · aktiv\nZeigt mit den Zutaten eurer verbundenen Küche herstellbare Mahlzeiten.\n\nOfen · 1 × cookingforblockheads:oven · 10 × Versorgungsmarken · Kühlkette · aktiv\nOfen für das verbundene Küchennetzwerk; Brennstoff und Zutaten separat bereitstellen.\n\nSpüle · 1 × cookingforblockheads:sink · 8 × Versorgungsmarken · Kühlkette · aktiv\nWasserversorgung für verbundene Küchenrezepte.\n\nBaumaterial: 64 Bruchstein · 64 × minecraft:cobblestone · 2 × Versorgungsmarken · Versorgungsmarkt · aktiv\n\n\nUnterlagen auswerten · 1 × hoodzombie:technical_manual · 12 × Forschungsunterlagen · keine · aktiv\nWertet echte Forschungsunterlagen zu einem universellen technischen Handbuch aus.\n\nTaktische Weste · 1 × minecraft:leather_chestplate · keine · Militärversorgung · geplant / gesperrt\nGeplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.\n\nKleiner Rucksack · 1 × sophisticatedbackpacks:backpack · 15 × Versorgungsmarken · keine · aktiv\n9 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.\n\nWanderrucksack · 1 × sophisticatedbackpacks:iron_backpack · 35 × Versorgungsmarken · Logistikwege · aktiv\n18 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.\n\nExpeditionsrucksack · 1 × sophisticatedbackpacks:gold_backpack · 80 × Versorgungsmarken · Fahrzeuggarage · aktiv\n27 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.\n\nTaktischer Rucksack · 1 × sophisticatedbackpacks:diamond_backpack · 160 × Versorgungsmarken · Mechanikerwerkstatt · aktiv\n36 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.\n\nMilitärrucksack · 1 × sophisticatedbackpacks:netherite_backpack · 300 × Versorgungsmarken · Hangar und Transportflug · aktiv\n45 zusätzliche Plätze. Tragbarer Rucksack; bei endgültigem Tod über die Leiche plünderbar.",
+        "en": "Configured personal purchases after separate clan research. Quantities and prices are provisional test values. Locked entries do not promise availability.\n\nCooking Pot · 1 × farmersdelight:cooking_pot · 8 × Supply Tokens · Field Kitchen · available\nCooks multi-serving meals from several ingredients. Requires a suitable heat source.\n\nStove · 1 × farmersdelight:stove · 6 × Supply Tokens · Field Kitchen · available\nHeat source for cooking and frying; heats a cooking pot placed above it.\n\nFridge · 1 × cookingforblockheads:fridge · 20 × Supply Tokens · Cold Storage · available\nIngredient storage for the kitchen network. This pack currently has no food spoilage mechanic.\n\nKitchen Counter · 1 × cookingforblockheads:counter · 3 × Supply Tokens · Cold Storage · available\nIngredient storage for a connected kitchen network.\n\nCooking Table · 1 × cookingforblockheads:cooking_table · 12 × Supply Tokens · Cold Storage · available\nShows meals craftable from ingredients in your connected kitchen.\n\nOven · 1 × cookingforblockheads:oven · 10 × Supply Tokens · Cold Storage · available\nOven for the connected kitchen network; supply fuel and ingredients separately.\n\nSink · 1 × cookingforblockheads:sink · 8 × Supply Tokens · Cold Storage · available\nWater supply for connected kitchen recipes.\n\nBuilding Supplies: 64 Cobblestone · 64 × minecraft:cobblestone · 2 × Supply Tokens · Supply Market · available\n\n\nCompile Research Notes · 1 × hoodzombie:technical_manual · 12 × Research Notes · none · available\nCompiles real research notes into a universal technical manual.\n\nTactical Vest · 1 × minecraft:leather_chestplate · none · Military Supply · planned / locked\nPlanned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately.\n\nSmall backpack · 1 × sophisticatedbackpacks:backpack · 15 × Supply Tokens · none · available\n9 extra slots. Portable backpack; lootable with its contents from the corpse after final death.\n\nHiking backpack · 1 × sophisticatedbackpacks:iron_backpack · 35 × Supply Tokens · Logistics Routes · available\n18 extra slots. Portable backpack; lootable with its contents from the corpse after final death.\n\nExpedition backpack · 1 × sophisticatedbackpacks:gold_backpack · 80 × Supply Tokens · Vehicle Garage · available\n27 extra slots. Portable backpack; lootable with its contents from the corpse after final death.\n\nTactical backpack · 1 × sophisticatedbackpacks:diamond_backpack · 160 × Supply Tokens · Mechanic Workshop · available\n36 extra slots. Portable backpack; lootable with its contents from the corpse after final death.\n\nMilitary backpack · 1 × sophisticatedbackpacks:netherite_backpack · 300 × Supply Tokens · Hangar and Air Transport · available\n45 extra slots. Portable backpack; lootable with its contents from the corpse after final death."
+      },
+      "status": "available"
+    },
+    {
+      "id": "catalog-services",
+      "title": {
+        "de": "Fahrzeug-, Personal- und Ausbaukatalog",
+        "en": "Vehicle, personnel and development catalog"
+      },
+      "body": {
+        "de": "Konfigurierte persönliche Käufe nach separater Clanforschung. Mengen und Preise sind vorläufige Testwerte. Gesperrte Einträge sind kein Verfügbarkeitsversprechen.\n\nSchallplatte Cat · 1 × minecraft:music_disc_cat · 8 × Versorgungsmarken · Aufenthaltsraum · aktiv\n\n\nGenerator · 1 × minecraft:blast_furnace · keine · Stromversorgung · geplant / gesperrt\nGeplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.\n\nGeschützturm · 1 × minecraft:dispenser · keine · Automatische Verteidigung · geplant / gesperrt\nGeplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.\n\nPickup · 1 × hoodzombie:vehicle_contract · 220 × Versorgungsmarken, 8 × Motor- und Maschinenteile, 4 × Elektronikschrott · Fahrzeuggarage · aktiv\nEinmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.\n\nAH-6 Transporthelikopter (unbewaffnet) · 1 × hoodzombie:vehicle_contract · 1600 × Versorgungsmarken, 24 × Motor- und Maschinenteile, 12 × Elektronikschrott, 4 × Militärische Komponenten, 2 × Technisches Handbuch · Hangar und Transportflug · aktiv\nEinmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.\n\nWache · 1 × hoodzombie:recruitment_contract · 36 × Versorgungsmarken, 1 × Militärische Komponenten · Wachmannschaft · aktiv\nTier-1-Wache für eure Siedlung. Vertrag enthält den NPC, keine neu erzeugte TaCZ-Waffe oder Munition.\n\nCasino-Tisch · 1 × minecraft:green_wool · keine · Casino · geplant / gesperrt\nGeplant: Mod und geprüfte Anbindung fehlen noch. Icon ist nur eine Vorschau; Preis wird separat festgelegt.\n\nWachposten · 1 × hoodzombie:recruitment_contract · 18 × Versorgungsmarken, 4 × Eisenbarren · Personalverwaltung · aktiv\nEchter Tier-1-NPC für feste Position und Bewachung. Startet ohne erzeugte Beuteausrüstung; eigene Waffen und Rüstung separat übergeben.\n\nPatrouillensoldat · 1 × hoodzombie:recruitment_contract · 42 × Versorgungsmarken, 1 × Motor- und Maschinenteile · Wachmannschaft · aktiv\nTier-1-NPC mit nativer Patrouillensteuerung. Keine Chunk-Dauerladung und keine garantierte Arbeit in ungeladenen Gebieten.\n\nSchütze · 1 × hoodzombie:recruitment_contract · 70 × Versorgungsmarken, 2 × Militärische Komponenten · Kaserne & Ausbildung · aktiv\nTier-2-Kämpfer mit echten nativen Tierwerten. Passende TaCZ-Waffe, Munition und Rüstung müssen aus euren Beständen stammen.\n\nPersönlicher Begleitschutz · 1 × hoodzombie:recruitment_contract · 80 × Versorgungsmarken, 2 × Militärische Komponenten · Kaserne & Ausbildung · aktiv\nTier-2-NPC mit nativer Begleitschutzfunktion. Eskorte bleibt durch das persönliche Begleiterlimit begrenzt.\n\nVeteranenwache · 1 × hoodzombie:recruitment_contract · 120 × Versorgungsmarken, 3 × Militärische Komponenten · Fraktionskommando · aktiv\nFortgeschrittenes Tier-3-Profil. Der einzelne neue Soldat beginnt mit neuer persönlicher Erfahrung; kein Ersatz erbt Werte eines Verstorbenen.\n\nLastwagen · 1 × hoodzombie:vehicle_contract · 480 × Versorgungsmarken, 14 × Motor- und Maschinenteile, 8 × Elektronikschrott · Mechanikerwerkstatt · aktiv\nEinmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.\n\nVersiegelter Fahrzeugkanister · 1 × hoodzombie:vehicle_fuel_canister · 3 × Versorgungsmarken · Provisorische Werkstatt · aktiv\nVerbrauchsgegenstand für den nativen FE-Tank. Exakte Energie je Kanister erst nach Tank-/Verbrauchsprüfung festlegen.\n\nFahrzeug-Reparaturset · 1 × hoodzombie:vehicle_repair_kit · 2 × Versorgungsmarken, 1 × Motor- und Maschinenteile · Provisorische Werkstatt · aktiv\nBegrenzte echte Karosserie-Reparatur an einem stillstehenden Fahrzeug. Keine Wiederbelebung zerstörter Fahrzeuge.\n\nPickup (persönlich) · 1 × hoodzombie:vehicle_contract · 220 × Versorgungsmarken, 8 × Motor- und Maschinenteile, 4 × Elektronikschrott · Fahrzeuggarage · aktiv\nEinmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.\n\nAH-6 Transporthelikopter (unbewaffnet) (persönlich) · 1 × hoodzombie:vehicle_contract · 1600 × Versorgungsmarken, 24 × Motor- und Maschinenteile, 12 × Elektronikschrott, 4 × Militärische Komponenten, 2 × Technisches Handbuch · Hangar und Transportflug · aktiv\nEinmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.\n\nLastwagen (persönlich) · 1 × hoodzombie:vehicle_contract · 480 × Versorgungsmarken, 14 × Motor- und Maschinenteile, 8 × Elektronikschrott · Mechanikerwerkstatt · aktiv\nEinmaliger, clan- und kaufgebundener Fahrzeugvertrag. Fahrzeug, Treibstoff und Reparaturen werden separat bezahlt.",
+        "en": "Configured personal purchases after separate clan research. Quantities and prices are provisional test values. Locked entries do not promise availability.\n\nMusic Disc Cat · 1 × minecraft:music_disc_cat · 8 × Supply Tokens · Common Room · available\n\n\nGenerator · 1 × minecraft:blast_furnace · none · Power Grid · planned / locked\nPlanned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately.\n\nAutomated Turret · 1 × minecraft:dispenser · none · Automated Defense · planned / locked\nPlanned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately.\n\nPickup · 1 × hoodzombie:vehicle_contract · 220 × Supply Tokens, 8 × Mechanical Parts, 4 × Electronic Salvage · Vehicle Garage · available\nOne-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately.\n\nAH-6 Transport Helicopter (unarmed) · 1 × hoodzombie:vehicle_contract · 1600 × Supply Tokens, 24 × Mechanical Parts, 12 × Electronic Salvage, 4 × Military Components, 2 × Technical Manual · Hangar and Air Transport · available\nOne-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately.\n\nGuard · 1 × hoodzombie:recruitment_contract · 36 × Supply Tokens, 1 × Military Components · Guard Detail · available\nA tier-1 settlement guard. The contract supplies the NPC, not a newly generated TaCZ weapon or ammunition.\n\nCasino Table · 1 × minecraft:green_wool · none · Casino · planned / locked\nPlanned: The mod and verified integration are not installed yet. Preview icon only; pricing will be decided separately.\n\nLookout · 1 × hoodzombie:recruitment_contract · 18 × Supply Tokens, 4 × Iron Ingots · Personnel Office · available\nA real tier-1 NPC for holding a position and guarding. Starts without generated loot equipment; supply owned weapons and armor separately.\n\nPatrol Soldier · 1 × hoodzombie:recruitment_contract · 42 × Supply Tokens, 1 × Mechanical Parts · Guard Detail · available\nA tier-1 NPC with native patrol controls. Does not force-load chunks or promise work in unloaded areas.\n\nRifleman · 1 × hoodzombie:recruitment_contract · 70 × Supply Tokens, 2 × Military Components · Barracks & Training · available\nA tier-2 fighter with actual native tier stats. Compatible TaCZ weapons, ammunition and armor must come from your stocks.\n\nPersonal Bodyguard · 1 × hoodzombie:recruitment_contract · 80 × Supply Tokens, 2 × Military Components · Barracks & Training · available\nA tier-2 NPC with the native bodyguard function. Escorts remain subject to the personal companion limit.\n\nVeteran Guard · 1 × hoodzombie:recruitment_contract · 120 × Supply Tokens, 3 × Military Components · Faction Command · available\nAn advanced tier-3 profile. Each new soldier starts with fresh personal experience; replacements inherit no dead soldier’s progress.\n\nTruck · 1 × hoodzombie:vehicle_contract · 480 × Supply Tokens, 14 × Mechanical Parts, 8 × Electronic Salvage · Mechanic Workshop · available\nOne-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately.\n\nSealed Vehicle Fuel Canister · 1 × hoodzombie:vehicle_fuel_canister · 3 × Supply Tokens · Provisional Workshop · available\nConsumable for the native FE tank. Exact energy per canister remains pending capacity/consumption verification.\n\nVehicle Repair Kit · 1 × hoodzombie:vehicle_repair_kit · 2 × Supply Tokens, 1 × Mechanical Parts · Provisional Workshop · available\nLimited real hull repair on a stationary vehicle. Does not restore destroyed vehicles.\n\nPickup (personal) · 1 × hoodzombie:vehicle_contract · 220 × Supply Tokens, 8 × Mechanical Parts, 4 × Electronic Salvage · Vehicle Garage · available\nOne-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately.\n\nAH-6 Transport Helicopter (unarmed) (personal) · 1 × hoodzombie:vehicle_contract · 1600 × Supply Tokens, 24 × Mechanical Parts, 12 × Electronic Salvage, 4 × Military Components, 2 × Technical Manual · Hangar and Air Transport · available\nOne-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately.\n\nTruck (personal) · 1 × hoodzombie:vehicle_contract · 480 × Supply Tokens, 14 × Mechanical Parts, 8 × Electronic Salvage · Mechanic Workshop · available\nOne-use vehicle contract bound to its clan and purchase. Vehicle, fuel and repairs are paid separately."
+      },
+      "status": "available"
+    },
+    {
+      "id": "recipes",
+      "title": {
+        "de": "Rezepte und getrennte Freischaltungen",
+        "en": "Recipes and separate unlocks"
+      },
+      "body": {
+        "de": "Einfache Verbände bleiben ohne Clan herstellbar: 1 weiße Wolle + 2 Papier + 1 Faden → 4 firstaid:plaster, formlos. Weiterführende Medizin wird separat im erforschten Katalog nachgekauft. Strategische Maschinen und TaCZ-Aufsätze kommen nach Forschung aus dem Katalog; ihre normalen Rezepte sind entfernt. Der Notizen-Handbuch-Tausch besitzt nur den Katalogpreis. Rucksäcke und deren Automation werden nicht hergestellt; Umfärben derselben Tasche bleibt erlaubt. Superb-Warfare-Rezepte sind entfernt: eigene bezahlte Verträge und Versorgung verwenden. Gewöhnliches Freebuild, Werkzeuge, Landwirtschaft und einfache Nahrung bleiben möglich. Der Launcher ändert keine Rezepte; diese Angaben beschreiben den freigegebenen Gameplaystand.",
+        "en": "Basic dressings remain craftable without a clan: 1 white wool + 2 paper + 1 string → 4 firstaid:plaster, shapeless. Advanced medicine is separately restocked through the researched catalog. Strategic machines and TaCZ attachments come from the catalog after research; their ordinary recipes are removed. The notes-to-manual exchange has only its catalog price. Backpacks and their automation cannot be crafted; dyeing the same bag remains allowed. Superb Warfare recipes are removed: use owned paid contracts and supplies. Ordinary free building, tools, farming and simple food remain possible. The launcher changes no recipes; these statements describe the released gameplay state."
+      },
+      "status": "available"
+    },
+    {
+      "id": "migration",
+      "title": {
+        "de": "Updatekonflikte und sichere Wiederherstellung",
+        "en": "Update conflicts and safe recovery"
+      },
+      "body": {
+        "de": "0.9.2 migration.1 bringt die vollständigen 38 Hordes-Dateien und gültige native Metadata 12 zusammen. Bekannte alte Fingerprints werden gezielt migriert. Genau bekannte persönliche Hordentabellen bleiben nach Keep-Policy bytegleich. Unbekannte Abweichungen stoppen vor der Übernahme; der Launcher setzt keine fremden Werte auf Verdacht zurück.\n\nBei Konflikten Minecraft regulär schließen, die genannte Datei unverändert aufbewahren und mit dem Betreiber samt Sicherung prüfen. Nicht den ganzen Konfigurationsordner löschen. Erst mit einem unterstützten geklärten Ausgangsstand erneut versuchen. Vollständige lokale Profilsicherungen erlauben die bewusste Wiederherstellung des passenden früheren Dateistands; zuvor wird der heutige Stand gesichert. Der vollständige aktuelle Ordner hoodzombie-client/ bleibt erhalten, auch bei ungültigen oder unbekannten Dateien. Ein Restore erteilt keine Spielzulassung: aktuelle Releasefreigabe vor Spielstart erneut prüfen.",
+        "en": "0.9.2 migration.1 binds all 38 Hordes files and valid native metadata 12 together. Known old fingerprints are migrated narrowly. Exact known personal horde tables remain byte-for-byte unchanged under a keep policy. Unknown differences stop before activation; the launcher does not guess replacements for custom values.\n\nFor conflicts, close Minecraft normally, keep the named file unchanged and review it with the operator and a backup. Do not delete the entire configuration folder. Retry only after resolving a supported starting state. Complete local profile snapshots allow deliberate restoration of a matching earlier file set; the current set is archived first. The entire current hoodzombie-client/ directory is preserved, including invalid or unknown files. Restoring data does not grant permission to play: check current release approval again before launch."
+      },
+      "status": "available"
+    },
+    {
+      "id": "troubleshooting",
+      "title": {
+        "de": "Fehlerbehebung und erste Schritte",
+        "en": "Troubleshooting and first steps"
+      },
+      "body": {
+        "de": "Anmeldung gesperrt: Die eigene Minecraft-Dienstfreigabe fehlt weiterhin; keine fremden Client-IDs oder Sitzungen importieren. Falsche Version: Paketversion und Installationsrevision prüfen, nicht nur die historische Core-Modnummer. FirstAid.3 braucht exakt Protokoll 7.1-hz2 auf beiden Seiten.\n\nDatei fehlt oder ist beschädigt: Installation unter Downloads überprüfen und gezielt reparieren. Hordes-Konflikt: Datei bewahren und Betreiberprüfung statt blindem Löschen. Laufender Client: regulär schließen; der Launcher beendet keine fremde Spielsitzung. Unbekannter Serverstatus ist keine bestätigte Erreichbarkeit. 127.0.0.1 bezeichnet immer diesen Rechner und ist keine Adresse für Freunde im Internet.\n\nSkin unverändert: manuelle Priorität, freiwilliges Opt-in, tatsächlichen Beitritt und Cachezustand prüfen. Persönliche Minecraft-Tasten haben Vorrang vor der Vorgabenübersicht. Spiel-/Updatefehler über die lokale Diagnose und passende Logs untersuchen; keine Tokens oder privaten Sicherungen veröffentlichen.",
+        "en": "Sign-in blocked: approval for the own Minecraft service application is still pending; do not import borrowed client IDs or sessions. Wrong version: check package version and installer revision, not just the historical Core mod number. FirstAid.3 requires exactly protocol 7.1-hz2 on both sides.\n\nMissing or damaged file: verify the installation in Downloads and repair selectively. Hordes conflict: preserve the file for operator review instead of blindly deleting it. Running client: close normally; the launcher does not terminate another game session. Unknown server status does not confirm reachability. 127.0.0.1 always means this computer and is not an Internet address for friends.\n\nUnchanged skin: check manual priority, optional opt-in, an actual join and cache status. Personal Minecraft bindings take priority over the defaults page. Investigate game/update problems through local diagnostics and appropriate logs; never publish tokens or private backups."
+      },
+      "status": "available"
+    }
+  ],
+  "guideSteps": [
+    {
+      "id": "versions",
+      "title": {
+        "de": "Freigegebenes Clientpaket prüfen",
+        "en": "Check the approved client package"
+      },
+      "body": {
+        "de": "Launcher 0.5.1, Client/Server 0.9.2 und Installationsrevision migration.1 gehören zusammen. Minecraft 1.20.1, Forge 47.4.32, Java 17; 37 Client-JARs. Unter Downloads installieren/aktualisieren und Spielkomponenten vorbereiten. Die eigene Minecraft-Anmeldung wartet weiterhin auf die Dienstfreigabe.",
+        "en": "Launcher 0.5.1, client/server 0.9.2 and installer revision migration.1 belong together. Minecraft 1.20.1, Forge 47.4.32, Java 17; 37 client JARs. Install/update in Downloads and prepare game components. Own Minecraft sign-in is still awaiting service approval."
+      }
+    },
+    {
+      "id": "prepare",
+      "title": {
+        "de": "Installieren und Spielkomponenten vorbereiten",
+        "en": "Install and prepare game components"
+      },
+      "body": {
+        "de": "Minecraft vor Dateiänderungen regulär schließen. Packinstallation, Prüfung und Vorbereitung sind unter Downloads erreichbar. Persönliche Optionen und bewusste Tastenbelegungen erhalten; keine fremden neueren JARs dazumischen.",
+        "en": "Close Minecraft normally before file changes. Pack installation, verification and preparation are available under Downloads. Preserve personal options and deliberate keybindings; do not mix in unrelated newer JARs."
+      }
+    },
+    {
+      "id": "account",
+      "title": {
+        "de": "Eigene Anmeldung und Freigabe beachten",
+        "en": "Respect sign-in and service approval"
+      },
+      "body": {
+        "de": "Jeder Spieler benötigt ein echtes Java-Spielrecht. Die Microsoft-App ist registriert, die Minecraft-Dienstfreigabe bleibt ausstehend. Die Brücke und ein kosmetisches Profil ersetzen keine Anmeldung. Eine reale Anmeldung erfolgt persönlich, sobald die Dienste freigegeben sind.",
+        "en": "Every player needs a real Java game entitlement. The Microsoft app is registered, but Minecraft service approval remains pending. The bridge and cosmetic profiles do not replace sign-in. Real sign-in is performed personally once the services are approved."
+      }
+    },
+    {
+      "id": "terminal",
+      "title": {
+        "de": "Im Spiel mit F6 orientieren",
+        "en": "Find your way with F6 in game"
+      },
+      "body": {
+        "de": "F6 öffnet das Feldterminal; H die Körperansicht und B den vorhandenen Rucksack. Starte mit Medizin, Vorräten und einem sicheren Platz. Deine in Minecraft gespeicherten eigenen Tasten haben Vorrang vor dieser Vorgabenliste.",
+        "en": "F6 opens the field terminal; H opens the body view and B an equipped backpack. Start with medicine, supplies and a safe place. Your own saved Minecraft bindings take priority over this list of defaults."
+      }
+    },
+    {
+      "id": "progress",
+      "title": {
+        "de": "Gemeinsam fortschreiten",
+        "en": "Progress together"
+      },
+      "body": {
+        "de": "Clan-Kasse und Materialbeiträge finanzieren Forschung; Gegenstände werden anschließend getrennt bezahlt. Missionen verlangen Beitritt und echte aktive Beteiligung. Lootr-Vorräte gelten nur für markierte eigene Orte; Rucksack und echte Leiche bleiben plünderbar.",
+        "en": "Clan funds and material contributions pay for research; items are paid for separately afterwards. Missions require joining and real active contribution. Lootr supplies apply only to marked custom sites; backpacks and real corpses remain lootable."
+      }
+    },
+    {
+      "id": "preview",
+      "title": {
+        "de": "Skin-Brücke freiwillig verwenden",
+        "en": "Use the skin bridge voluntarily"
+      },
+      "body": {
+        "de": "Nach einem echten Beitritt kann ein lokaler kosmetischer Hinweis vorliegen. Automatische Erkennung in Personalisierung bewusst aktivieren, wenn gewünscht. Eine manuelle Auswahl bleibt vorrangig; der nächste Start ins Hauptmenü allein erzeugt keine neue Identität.",
+        "en": "A local cosmetic hint may exist after a real join. Deliberately enable automatic detection under Personalization if desired. Manual selection keeps priority; merely starting the main menu again does not create a new identity."
+      }
+    }
+  ],
+  "keybindings": [
+    {
+      "id": "terminal",
+      "key": "F6",
+      "action": {
+        "de": "Feldterminal",
+        "en": "Field terminal"
+      },
+      "note": {
+        "de": "Auch /menu, /menü oder /hz.",
+        "en": "Also /menu, /menü or /hz."
+      }
+    },
+    {
+      "id": "fire-mode",
+      "key": "G",
+      "action": {
+        "de": "TaCZ-Feuermodus",
+        "en": "TaCZ fire mode"
+      },
+      "note": {
+        "de": "Nur von der jeweiligen Waffe unterstützte Modi.",
+        "en": "Only modes supported by the equipped weapon."
+      }
+    },
+    {
+      "id": "body",
+      "key": "H",
+      "action": {
+        "de": "Native Körperansicht",
+        "en": "Native body view"
+      },
+      "note": {
+        "de": "Behandlungen über Medizin/Feldterminal auswählen.",
+        "en": "Select treatments through Medicine/the field terminal."
+      }
+    },
+    {
+      "id": "backpack",
+      "key": "B",
+      "action": {
+        "de": "Rucksack öffnen",
+        "en": "Open backpack"
+      },
+      "note": {
+        "de": "Vorhandenen Rucksack im Curios-Rückenslot verwenden.",
+        "en": "Use an equipped backpack in the Curios back slot."
+      }
+    },
+    {
+      "id": "corpse-history",
+      "key": "F7",
+      "action": {
+        "de": "Leichengeschichte",
+        "en": "Corpse history"
+      },
+      "note": {
+        "de": "Persönliche Umbelegung bleibt erhalten.",
+        "en": "Personal rebindings are preserved."
+      }
+    },
+    {
+      "id": "surrender",
+      "key": "F9",
+      "action": {
+        "de": "Aufgeben bei erlaubter Bewusstlosigkeit",
+        "en": "Give up during permitted unconsciousness"
+      },
+      "note": {
+        "de": "Gedrückt halten; nach Tod, Respawn oder Fokuswechsel zuerst loslassen.",
+        "en": "Hold; release after death, respawn or a focus change."
+      }
+    },
+    {
+      "id": "free-camera",
+      "key": "F10",
+      "action": {
+        "de": "SBW-Freikamera",
+        "en": "SBW free camera"
+      },
+      "note": {
+        "de": "Gedrückt halten. Bekannte alte C-Belegung wird einmalig migriert.",
+        "en": "Hold. A known old C binding is migrated once."
+      }
+    },
+    {
+      "id": "move",
+      "key": "W A S D",
+      "action": {
+        "de": "Bewegen",
+        "en": "Move"
+      },
+      "note": {
+        "de": "Minecraft-Grundsteuerung; individuell anpassbar.",
+        "en": "Minecraft basic control; can be rebound."
+      }
+    },
+    {
+      "id": "jump",
+      "key": "Space",
+      "action": {
+        "de": "Springen",
+        "en": "Jump"
+      },
+      "note": {
+        "de": "Minecraft-Vorgabe.",
+        "en": "Minecraft default."
+      }
+    },
+    {
+      "id": "sneak",
+      "key": "Shift",
+      "action": {
+        "de": "Schleichen",
+        "en": "Sneak"
+      },
+      "note": {
+        "de": "Auch Zustimmung eines wachen Patienten und Spezialinteraktionen.",
+        "en": "Also awake-patient consent and special interactions."
+      }
+    },
+    {
+      "id": "sprint",
+      "key": "Ctrl",
+      "action": {
+        "de": "Sprinten",
+        "en": "Sprint"
+      },
+      "note": {
+        "de": "Minecraft-Vorgabe.",
+        "en": "Minecraft default."
+      }
+    },
+    {
+      "id": "inventory",
+      "key": "E",
+      "action": {
+        "de": "Inventar",
+        "en": "Inventory"
+      },
+      "note": {
+        "de": "Minecraft-Vorgabe.",
+        "en": "Minecraft default."
+      }
+    },
+    {
+      "id": "chat",
+      "key": "T / /",
+      "action": {
+        "de": "Chat und Befehle",
+        "en": "Chat and commands"
+      },
+      "note": {
+        "de": "Bewusst geöffnetes Chatfenster bleibt benutzbar.",
+        "en": "A deliberately opened chat window remains usable."
+      }
+    },
+    {
+      "id": "pause",
+      "key": "Esc",
+      "action": {
+        "de": "Spielmenü",
+        "en": "Game menu"
+      },
+      "note": {
+        "de": "Ein Mehrspielerserver wird dadurch nicht angehalten.",
+        "en": "This does not pause a multiplayer server."
+      }
+    }
+  ],
+  "commands": [
+    {
+      "id": "terminal",
+      "command": "/menu · /menü · /hz",
+      "description": {
+        "de": "Feldterminal",
+        "en": "Field terminal"
+      }
+    },
+    {
+      "id": "medicine",
+      "command": "/medizin · /medical",
+      "description": {
+        "de": "Patient und Behandlung wählen",
+        "en": "Choose patient and treatment"
+      }
+    },
+    {
+      "id": "personnel",
+      "command": "/personal · /personnel",
+      "description": {
+        "de": "Clan-NPCs und Verträge",
+        "en": "Clan NPCs and contracts"
+      }
+    },
+    {
+      "id": "diplomacy",
+      "command": "/diplomatie · /diplomacy",
+      "description": {
+        "de": "Fraktionen und Ruf",
+        "en": "Factions and reputation"
+      }
+    },
+    {
+      "id": "research",
+      "command": "/forschung · /research",
+      "description": {
+        "de": "Gemeinsame Forschung",
+        "en": "Shared research"
+      }
+    },
+    {
+      "id": "treasury",
+      "command": "/kasse · /treasury",
+      "description": {
+        "de": "Clan-Kasse und Beiträge",
+        "en": "Clan treasury and contributions"
+      }
+    },
+    {
+      "id": "backpack",
+      "command": "/rucksack · /backpack",
+      "description": {
+        "de": "Eigenen Rucksack öffnen",
+        "en": "Open your backpack"
+      }
+    },
+    {
+      "id": "missions",
+      "command": "/missionen · /missions",
+      "description": {
+        "de": "Physische Aufträge und Lieferungen",
+        "en": "Physical missions and deliveries"
+      }
+    },
+    {
+      "id": "garage",
+      "command": "/garage · /vehicles · /werkstatt",
+      "description": {
+        "de": "Fahrzeuge und Service",
+        "en": "Vehicles and service"
+      }
+    }
+  ],
+  "faq": [
+    {
+      "id": "versions",
+      "question": {
+        "de": "Welche Versionen gehören zu 0.9.2 migration.1?",
+        "en": "Which versions belong to 0.9.2 migration.1?"
+      },
+      "answer": {
+        "de": "Client und Server sind 0.9.2, Installationsrevision migration.1, mit 37/32 JARs. Historische Core-Metadata 0.9.0 und die unveränderte Client-Brücke 0.9.1 sind beabsichtigt. Paketversion, Revision, Laufzeit und Dateihashes müssen zusammenpassen. Andere Versionen sind nicht pauschal kompatibel.",
+        "en": "Client and server are 0.9.2, installer revision migration.1, with 37/32 JARs. Historical Core metadata 0.9.0 and the unchanged client bridge 0.9.1 are intentional. Package version, revision, runtime and file hashes must match. Other versions are not universally compatible."
+      }
+    },
+    {
+      "id": "approval",
+      "question": {
+        "de": "Warum ist die eigene Minecraft-Anmeldung noch gesperrt?",
+        "en": "Why is the launcher's Minecraft sign-in still blocked?"
+      },
+      "answer": {
+        "de": "Die eigene Microsoft-App ist registriert, aber ihre Minecraft-Dienstfreigabe steht aus. Die öffentliche Client-ID, ein Skinprofil und die lokale Brücke ersetzen diese Freigabe nicht. Keine fremden Client-IDs oder Anmeldesitzungen verwenden. Reale Anmeldung und Spielberechtigung werden erst im freigegebenen persönlichen Ablauf geprüft.",
+        "en": "The own Microsoft app is registered, but Minecraft service approval is pending. Its public client ID, a skin profile and the local bridge do not replace that approval. Do not use borrowed client IDs or login sessions. Real sign-in and entitlement are checked only through the approved personal flow."
+      }
+    },
+    {
+      "id": "identity",
+      "question": {
+        "de": "Warum fehlt die Identitätsdatei oder ändert mein Skin sich nicht?",
+        "en": "Why is the identity file missing or my skin unchanged?"
+      },
+      "answer": {
+        "de": "Die Mod schreibt erst nach einem erfolgreichen Beitritt, nicht im Hauptmenü. Ihre lokale Datei kann auch bei ausgeschalteter Erkennung existieren. Automatische Verwendung ist standardmäßig aus und braucht dein Opt-in; eine manuelle Auswahl bleibt dauerhaft vorrangig. Ungültige Hinweise werden nicht als Login verwendet. Öffentliche Skinabfrage kann bei Netzwerkproblemen fehlschlagen; vorhandener Cache und eine echte erfolgreiche Aktualisierung sind unterschiedliche Zustände.",
+        "en": "The mod writes only after a successful join, not in the main menu. Its local file may exist even when detection is disabled. Automatic use is off by default and requires your opt-in; manual selection keeps permanent priority. Invalid hints are never treated as login. Public skin lookup can fail during network problems; an existing cache and a genuinely successful refresh are different states."
+      }
+    },
+    {
+      "id": "controls",
+      "question": {
+        "de": "Werden meine eigenen Tasten beim Update überschrieben?",
+        "en": "Will an update overwrite my personal keybindings?"
+      },
+      "answer": {
+        "de": "Bewusste eigene Einstellungen bleiben erhalten. Nur bekannte alte Konflikte werden einmalig migriert: alte Rucksack-C-Automation ungebunden, bekannte SBW-Freikamera-C nach F10. Eine abgeschlossene Migration wird nicht erneut über spätere eigene Änderungen gelegt. Die Launcher-Tastenübersicht zeigt Vorgaben, nicht ausgelesene persönliche Belegungen.",
+        "en": "Deliberate personal settings are preserved. Only known old conflicts are migrated once: old backpack C automation is unbound and a known SBW free-camera C binding moves to F10. A completed migration is not reapplied over later personal changes. The launcher controls page shows defaults, not your personal bindings read from disk."
+      }
+    },
+    {
+      "id": "loot",
+      "question": {
+        "de": "Füllt ein Neustart meine Lootr-Kiste wieder auf?",
+        "en": "Does a restart refill my Lootr chest?"
+      },
+      "answer": {
+        "de": "Nein. Nur eigene markierte POI-Truhen besitzen persönliche einmalige Vorräte; Wiederöffnen erhält den Rest. Wiedereinlegen, Missionen und normaler Neustart würfeln keine neue Beute. Normale Stadttruhen, eure Lager, Leichen und Fahrzeugladeräume bleiben gemeinsame echte Behälter.",
+        "en": "No. Only marked custom POI chests have personal one-time supplies; reopening preserves the remainder. Reinserting items, missions and normal restarts do not reroll loot. Ordinary city chests, player storage, corpses and vehicle cargo remain real shared containers."
+      }
+    },
+    {
+      "id": "missions",
+      "question": {
+        "de": "Warum erhalte ich keine ganze Missionsprämie?",
+        "en": "Why do I not receive the entire mission reward?"
+      },
+      "answer": {
+        "de": "Der feste Gruppenpool wird unter berechtigten anwesenden Teilnehmern aufgeteilt. Beitritt, eigener Beitrag und mehr als 30 bestätigte aktive Sekunden sind erforderlich. Herumstehen reicht nicht. Bei vollem Inventar bleibt derselbe Anspruch zur späteren Abholung offen; ein erneuter Klick erzeugt keinen zweiten Pool. Tages- und Weltlimits können weitere Starts verhindern.",
+        "en": "The fixed group pool is shared between eligible participants present at completion. Joining, personal contribution and more than 30 verified active seconds are required. Standing idle is insufficient. A full inventory leaves the same claim open for later collection; clicking again does not create a second pool. Daily and world limits can prevent more starts."
+      }
+    },
+    {
+      "id": "backpack-death",
+      "question": {
+        "de": "Schützt der Rucksack meinen Inhalt beim Tod?",
+        "en": "Does the backpack protect its contents when I die?"
+      },
+      "answer": {
+        "de": "Er bietet zusätzliche Plätze, keine Versicherung. Nach endgültigem Tod kann der ganze ausgerüstete Rucksack mit Inhalt aus der echten Leiche gestohlen werden. Tatsächliche Zerstörung, Lava und Void behalten Verlustrisiken. Bewusstlosigkeit allein entfernt den Rucksack noch nicht.",
+        "en": "It provides extra slots, not insurance. After final death the entire equipped backpack and its contents can be stolen from the real corpse. Actual destruction, lava and the void retain loss risks. Unconsciousness alone does not remove the backpack."
+      }
+    },
+    {
+      "id": "npc",
+      "question": {
+        "de": "Warum öffnet sich die NPC-Ausrüstung nicht?",
+        "en": "Why will NPC equipment not open?"
+      },
+      "answer": {
+        "de": "Innerhalb von acht Blöcken mit Sichtkontakt bleiben. Das echte lebende Ziel muss geladen sein, aktuelle Clanrechte müssen passen und kein anderer Spieler darf die Ausrüstung exklusiv bearbeiten. Ein bereits ausgegebener ungeladener NPC wird nicht automatisch ersetzt. Waffen, Munition und Rüstung selbst bereitstellen.",
+        "en": "Stay within eight blocks and in line of sight. The real live target must be loaded, your current clan permissions must match and another player must not hold exclusive editing access. An already issued unloaded NPC is not automatically replaced. Supply weapons, ammunition and armor yourself."
+      }
+    },
+    {
+      "id": "vehicle",
+      "question": {
+        "de": "Warum schaltet mein AH-6 nicht ab oder hat keine Waffen?",
+        "en": "Why will my AH-6 not shut down or carry weapons?"
+      },
+      "answer": {
+        "de": "Motor aus ist nur mit Bodenkontakt, Stillstand, aktuellen Rechten und zulässigem Fahrer-/Cockpitzustand erlaubt; nicht im Flug. Ein nachlaufender Rotor kann weiter hörbar sein. Der freigegebene Stufe-7-AH-6 ist absichtlich unbewaffnet. Die bewaffnete Stufe-8-Variante ist noch geplant.",
+        "en": "Engine off requires ground contact, a complete stop, current permissions and an allowed driver/cockpit state; not in flight. A spinning-down rotor may remain audible. The approved level-7 AH-6 is intentionally unarmed. The armed level-8 variant is still planned."
+      }
+    },
+    {
+      "id": "research-purchase",
+      "question": {
+        "de": "Warum muss ich nach Forschung noch bezahlen?",
+        "en": "Why do I pay again after research?"
+      },
+      "answer": {
+        "de": "Forschung ist die einmalige Clan-Freischaltung aus gemeinsamer Kasse und beigetragenen Materialien. Der anschließende Gegenstand ist ein eigener Kauf aus persönlichen Beständen. Verlust löscht die Forschung nicht, erzeugt aber auch keinen kostenlosen Ersatz. Geplante Technologien bleiben gesperrt, selbst wenn sie im Katalog sichtbar sind.",
+        "en": "Research is a one-time clan unlock paid from shared funds and contributed materials. The subsequent item is a separate purchase from personal supplies. A loss does not remove research or create a free replacement. Planned technologies stay blocked even when visible in the catalog."
+      }
+    },
+    {
+      "id": "economy-hours",
+      "question": {
+        "de": "Wie schnell verdiene ich genug für den Helikopter?",
+        "en": "How quickly can I earn enough for the helicopter?"
+      },
+      "answer": {
+        "de": "Es gibt noch keine gemessene Zusage pro menschlicher Spielstunde. Forschung, Materialsuche, Reisen, Medizin und geteilte Missionspools begrenzen den Fortschritt. Preise sind vorläufige Konfigurationswerte. Automatische Statistiken ändern sie nicht; vorgeschlagene Quoten-/Preisänderungen sind nicht aktiv.",
+        "en": "There is no measured guarantee per human play hour yet. Research, finding materials, travel, medicine and shared mission pools limit progress. Prices are provisional configuration values. Automatic statistics do not change them; proposed quota/price changes are not active."
+      }
+    },
+    {
+      "id": "restore",
+      "question": {
+        "de": "Was bedeutet vollständige Profilwiederherstellung?",
+        "en": "What does a full profile restore mean?"
+      },
+      "answer": {
+        "de": "Ein vollständiger Sicherungsstand stellt das zusammenpassende frühere Spielprofil wieder her. Optionen, lokale Welten und andere Profildaten kehren zum Sicherungszeitpunkt zurück; spätere Änderungen können verloren gehen. Die neueste persönliche Ablage hoodzombie-client/ muss separat erhalten bleiben. Nur einen Versionszeiger zurückzustellen ist kein vollständiger sicherer Rollback. Minecraft vorher regulär schließen und die Wiederherstellung bewusst bestätigen.",
+        "en": "A full snapshot restores a matching earlier game profile. Options, local worlds and other profile data return to the snapshot time; later changes can be lost. The latest personal hoodzombie-client/ directory must be preserved separately. Merely changing a version pointer is not a complete safe rollback. Close Minecraft normally first and deliberately confirm the restore."
+      }
+    },
+    {
+      "id": "hordes-conflict",
+      "question": {
+        "de": "Warum hält ein Hordes-Konflikt das Update an?",
+        "en": "Why does a Hordes conflict stop the update?"
+      },
+      "answer": {
+        "de": "0.9.2 migration.1 bringt die vollständigen 38 Hordes-Dateien und gültige native Metadata 12 zusammen. Bekannte alte Fingerprints werden gezielt migriert. Genau bekannte persönliche Hordentabellen bleiben nach Keep-Policy bytegleich. Unbekannte Abweichungen stoppen vor der Übernahme; der Launcher setzt keine fremden Werte auf Verdacht zurück.\n\nBei Konflikten Minecraft regulär schließen, die genannte Datei unverändert aufbewahren und mit dem Betreiber samt Sicherung prüfen. Nicht den ganzen Konfigurationsordner löschen. Erst mit einem unterstützten geklärten Ausgangsstand erneut versuchen. Vollständige lokale Profilsicherungen erlauben die bewusste Wiederherstellung des passenden früheren Dateistands; zuvor wird der heutige Stand gesichert. Der vollständige aktuelle Ordner hoodzombie-client/ bleibt erhalten, auch bei ungültigen oder unbekannten Dateien. Ein Restore erteilt keine Spielzulassung: aktuelle Releasefreigabe vor Spielstart erneut prüfen.",
+        "en": "0.9.2 migration.1 binds all 38 Hordes files and valid native metadata 12 together. Known old fingerprints are migrated narrowly. Exact known personal horde tables remain byte-for-byte unchanged under a keep policy. Unknown differences stop before activation; the launcher does not guess replacements for custom values.\n\nFor conflicts, close Minecraft normally, keep the named file unchanged and review it with the operator and a backup. Do not delete the entire configuration folder. Retry only after resolving a supported starting state. Complete local profile snapshots allow deliberate restoration of a matching earlier file set; the current set is archived first. The entire current hoodzombie-client/ directory is preserved, including invalid or unknown files. Restoring data does not grant permission to play: check current release approval again before launch."
+      }
+    },
+    {
+      "id": "apples",
+      "question": {
+        "de": "Heilen goldene Äpfel die Infektion?",
+        "en": "Do golden apples cure infection?"
+      },
+      "answer": {
+        "de": "Nein. In 0.9.2 heilen weder normale noch verzauberte goldene Äpfel die Infektion. Das vorgesehene Gegenmittel über die reguläre Medizinbehandlung verwenden. Antibiotika verzögern nur den Verlauf.",
+        "en": "No. In 0.9.2 neither ordinary nor enchanted golden apples cure infection. Use the intended antidote through regular medical treatment. Antibiotics only delay progression."
+      }
+    },
+    {
+      "id": "contract-delivery",
+      "question": {
+        "de": "Warum erscheint nach Forschung oder Kauf kein Fahrzeug?",
+        "en": "Why is there no vehicle after research or purchase?"
+      },
+      "answer": {
+        "de": "Forschung schaltet nur den Kauf frei. Der persönliche Kauf liefert zunächst einen gebundenen Vertrag. Erst zulässige Einlösung mit aktuellen Rechten, Forschung, Stufe, Kapazität und freier Fläche im eigenen Claim erzeugt das reale Fahrzeug. Ein verlorenes Fahrzeug wird nicht automatisch ersetzt.",
+        "en": "Research only unlocks purchasing. A personal purchase first delivers a bound contract. Eligible redemption with current permissions, research, level, capacity and clearance in an owned claim produces the actual vehicle. Lost vehicles are not automatically replaced."
+      }
+    },
+    {
+      "id": "bank",
+      "question": {
+        "de": "Warum werden meine Marken nicht für Forschung erkannt?",
+        "en": "Why are my tokens not counted for research?"
+      },
+      "answer": {
+        "de": "Persönliche Marken und Clan-Kasse sind getrennt. Gemeinsame Forschung und Stufen verlangen eingezahltes Clanguthaben und echte Materialabgaben. Persönliche Käufe verwenden eigene Bestände. Ein Officer darf standardmäßig forschen, aber keine Marken entnehmen.",
+        "en": "Personal tokens and the clan treasury are separate. Shared research and levels require deposited clan funds and real material contributions. Personal purchases use your own inventory. Officers can research by default but cannot withdraw tokens."
+      }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+---
+import reference from '../content/imported/gameplay-0.9.2-reference.json';
+import type { Locale } from '../content/types';
+import { t } from '../i18n';
+const {lang,articleId}=Astro.props as {lang:Locale;articleId:string};
+type Names={de_de:string;en_us:string};
+type Cost={item:string;count:number};
+type Row={id:string;name:string;cost:string;requirements:string;available:boolean;detail:string};
+const local=(value:Names)=>value[lang==='de'?'de_de':'en_us'];
+const number=(value:number)=>new Intl.NumberFormat(lang==='de'?'de-DE':'en-GB').format(value);
+const materials:Record<string,[string,string]>={
+  'minecraft:cobblestone':['Bruchstein','Cobblestone'],'minecraft:oak_planks':['Eichenbretter','Oak planks'],
+  'minecraft:iron_ingot':['Eisenbarren','Iron ingots'],'hoodzombie:supply_token':['Versorgungsmarken','Supply tokens'],
+  'minecraft:stone_bricks':['Steinziegel','Stone bricks'],'minecraft:redstone':['Redstone','Redstone'],
+  'minecraft:diamond':['Diamanten','Diamonds'],'firstaid:plaster':['Pflaster','Plasters'],
+  'hoodzombie:disinfectant':['Desinfektionsmittel','Disinfectant'],'minecraft:glass_bottle':['Glasflaschen','Glass bottles'],
+};
+const material=(id:string)=>{const component=reference.components.find(c=>c.id===id);return component?local(component.name):materials[id]?.[lang==='de'?0:1]??id};
+const cost=(items:Cost[])=>items.length?items.map(item=>`${number(item.count)} ${material(item.item)}`).join(' · '):t(lang,'Keine Kosten','No cost');
+const technology=(id:string|null)=>id?local(reference.technologies.find(item=>item.id===id)?.name??{de_de:id,en_us:id}):t(lang,'Keine Forschung','No research');
+const level=(value:number)=>value>0?t(lang,`Siedlungsstufe ${value}`,`Settlement level ${value}`):t(lang,'Keine Siedlungsstufe','No settlement level');
+const categoryMap:Record<string,string[]>={
+  'catalog-arms':['arms','attachments'], 'catalog-medical':['medicine'],
+  'catalog-supplies':['food','trade','entertainment','clothing'],
+  'catalog-services':['settlement','industry','defense','vehicles','personnel'],
+};
+let title='';let kind='';let rows:Row[]=[];
+if(articleId==='research'){
+  title=t(lang,'Forschungsreferenz: 38 Technologien','Research reference: 38 technologies');kind='technologies';
+  rows=reference.technologies.map(item=>({id:item.id,name:local(item.name),cost:cost(item.cost),requirements:[level(item.level),...item.requires.map(technology)].join(' · '),available:item.available,detail:t(lang,`Technologiestufe ${item.tier}`,`Technology tier ${item.tier}`)}));
+}else if(articleId==='settlement'){
+  title=t(lang,'Alle acht Siedlungsstufen','All eight settlement levels');kind='levels';
+  rows=reference.levels.map(item=>({id:String(item.level),name:`${item.level} · ${local(item.name)}`,cost:cost(item.cost),requirements:item.level>1?level(item.level-1):t(lang,'Startstufe','Starting level'),available:true,detail:t(lang,`${item.claims} Gebietsansprüche`,`${item.claims} territory claims`)}));
+}else if(categoryMap[articleId]){
+  title=t(lang,'Konfigurierte Käufe und Freischaltungen','Configured purchases and unlocks');kind='catalog';
+  rows=reference.catalog.filter(item=>categoryMap[articleId].includes(item.category)).map(item=>({id:item.id,name:local(item.name),cost:cost(item.price),requirements:technology(item.tech),available:item.available,detail:[`${item.count} ×`,item.description?local(item.description):''].filter(Boolean).join(' ')}));
+}else if(articleId==='npc-classes'){
+  title=t(lang,'Sechs NPC-Klassen','Six NPC classes');kind='npcClasses';
+  rows=reference.npcClasses.map(item=>({id:item.id,name:local(item.name),cost:cost(item.price),requirements:[level(item.minimumLevel),technology(item.requiredTech),t(lang,`Mindestruf ${item.minimumReputation}`,`Minimum reputation ${item.minimumReputation}`),local(reference.factions.find(f=>f.id===item.originFaction)!.name)].join(' · '),available:item.enabledAfterAdapterVerification,detail:local(item.description)}));
+}else if(articleId==='vehicles'){
+  title=t(lang,'Drei unbewaffnete Transportfahrzeuge','Three unarmed transport vehicles');kind='vehicles';
+  rows=reference.vehicles.map(item=>({id:item.id,name:local(item.name),cost:cost(item.price),requirements:[level(item.minimumLevel),technology(item.requiredTech)].join(' · '),available:item.available,detail:t(lang,`${item.cargoSlots} Frachtplätze · ${number(item.nativeFuelCapacityFE)} FE Tank. Bei Ausgabe ohne Treibstoff und Fracht.`,`${item.cargoSlots} cargo slots · ${number(item.nativeFuelCapacityFE)} FE tank. Issued without fuel or cargo.`)}));
+}else if(articleId==='backpacks'){
+  title=t(lang,'Fünf Rucksackgrößen','Five backpack sizes');kind='backpacks';
+  rows=reference.backpacks.map(item=>({id:item.id,name:item[lang],cost:cost([{item:'hoodzombie:supply_token',count:item.price}]),requirements:[level(item.level),technology(item.tech)].join(' · '),available:true,detail:t(lang,`${item.slots} Plätze`,`${item.slots} slots`)}));
+}
+---
+{rows.length>0&&<section id="reference" class="gameplay-reference" data-reference={kind}>
+  <h2>{title}</h2>
+  <p class="source-note">{t(lang,'Exakte Konfigurationswerte für 0.9.2 / migration.1. Vorläufige Testpreise; keine Zusage über Einnahmen oder Spielzeit. „Aktiv“ bezeichnet den dokumentierten Spielinhalt, keinen öffentlichen Download oder Serverzugang.','Exact configuration values for 0.9.2 / migration.1. Provisional test prices, with no promise about income or play time. “Active” describes documented gameplay, not a public download or server access.')}</p>
+  <p class="source-note">{t(lang,'Forschung schaltet gemeinsam frei. Ein persönlicher Kauf wird separat bezahlt; NPC- und Fahrzeugkäufe liefern zunächst einen gebundenen Vertrag. Erst dessen zulässige Einlösung erzeugt die Einheit. Persönliche Marken und Clan-Kasse sind getrennt.','Research provides a shared unlock. Personal purchases are paid separately; NPC and vehicle purchases first issue a bound contract. Only eligible redemption creates the unit. Personal tokens and clan treasury funds are separate.')}</p>
+  <div class="reference-scroll" role="region" aria-label={title} tabindex="0">
+    <table><caption class="sr-only">{title} · {rows.length} {t(lang,'Einträge','entries')}</caption><thead><tr><th scope="col">{t(lang,'Eintrag und Umfang','Entry and scope')}</th><th scope="col">{t(lang,'Kosten','Cost')}</th><th scope="col">{t(lang,'Voraussetzungen','Requirements')}</th><th scope="col">Status</th></tr></thead><tbody>
+      {rows.map(row=><tr data-record-id={row.id}><th scope="row"><strong>{row.name}</strong><span>{row.detail}</span></th><td>{row.cost}</td><td>{row.requirements}</td><td><span class:list={['reference-status',{blocked:!row.available}]}>{row.available?t(lang,'Aktiv','Active'):t(lang,'Geplant / gesperrt','Planned / locked')}</span></td></tr>)}
+    </tbody></table>
+  </div>
+</section>}
+<style>
+  .gameplay-reference{margin-block:46px;min-width:0}.gameplay-reference p{margin-block:12px}.reference-scroll{max-width:100%;overflow-x:auto;border:1px solid var(--line);margin-top:24px}.reference-scroll:focus-visible{outline:2px solid var(--accent);outline-offset:3px}table{width:100%;min-width:680px;border-collapse:collapse;font-size:14px;line-height:1.55}th,td{text-align:left;vertical-align:top;padding:16px;border-bottom:1px solid var(--line)}thead{background:var(--panel)}thead th{font-weight:600;color:var(--olive)}tbody th{width:32%;font-weight:400}tbody th strong{display:block;color:#eeeae0}tbody th span{display:block;color:var(--muted);font-size:13px;margin-top:8px}td{width:24%;color:#d7decd}td:last-child{width:20%}.reference-status{display:inline-block;font-size:12px;color:#cadab0}.reference-status.blocked{color:#eeb384}
+</style>

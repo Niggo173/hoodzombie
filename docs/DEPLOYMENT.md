@@ -1,6 +1,6 @@
 # Website veröffentlichen und aktualisieren
 
-Ziel: neues separates öffentliches Repository `Niggo173/hoodzombie`, Website `https://niggo173.github.io/hoodzombie/`. Diese Anleitung ist keine Bestätigung eines bereits erfolgten Uploads. Der geprüfte öffentliche Stand wird nach der tatsächlichen Bereitstellung separat dokumentiert.
+Das separate öffentliche Repository `Niggo173/hoodzombie` wurde angelegt und enthält bereits die anfängliche Quellfassung mit 82 Website-Payloaddateien. Ziel der ersten Pages-Bereitstellung bleibt `https://niggo173.github.io/hoodzombie/`. Der Workflow wurde für diese Erstveröffentlichung noch nicht ausgeführt: Zuerst werden die neuen Inhalte zum lokal abgeschlossenen Launcher 0.5.1 geprüft und in die Website-Quellfassung übernommen. Diese Anleitung behauptet keine bereits erreichbare Website.
 
 ## Kosten und Umfang
 
@@ -8,7 +8,7 @@ GitHub Pages und Actions für dieses öffentliche Repository sind mit GitHub Fre
 
 ## Betreiberangaben ausschließlich beim Build
 
-Die freigegebenen persönlichen Werte gehören weder in Quellcode, Tests, README noch Git-Commits. Lokal stehen sie ausschließlich in der ignorierten `.env.production.local`. In GitHub unter **Settings → Secrets and variables → Actions → New repository secret** drei Secrets einrichten:
+Die freigegebenen persönlichen Werte gehören weder in Quellcode, Tests, README noch Git-Commits. Lokal stehen sie ausschließlich in der ignorierten `.env.production.local`. Die drei erforderlichen Secrets sind im separaten Repository bereits gesetzt. Sie werden bei Bedarf unter **Settings → Secrets and variables → Actions** gepflegt:
 
 - `HOODZOMBIE_OPERATOR_NAME`: freigegebener vollständiger Name
 - `HOODZOMBIE_OPERATOR_ADDRESS`: vollständige freigegebene Postanschrift mit Land
@@ -22,8 +22,8 @@ Ein Build ohne Angaben bleibt als lokale Vorschau möglich; `build:pages` und de
 
 1. `npm run check`, `npm run build`, `npm run build:pages`, `npm test` und die relevanten Browserprüfungen durchführen. Alle Dateien/Links müssen für `/hoodzombie/` funktionieren.
 2. `npm run export:repository` erstellt unter `publication` eine neue erlaubnisbasierte Quellkopie mit `PUBLICATION-MANIFEST.json` und `SHA256SUMS.txt`. Den tatsächlichen Export und dessen Prüfsummen prüfen. Keine alte private Historie übernehmen.
-3. Ausschließlich aus diesem Export ein eigenes neues Repository initialisieren. `git rev-parse --show-toplevel`, `git ls-files`, Commitumfang und Git-Metadaten vor Push kontrollieren. Für den Git-Autor eine geeignete GitHub-noreply-Adresse verwenden. Den Elternordner niemals hinzufügen. Bestehende Repositories unverändert lassen.
-4. Im neuen öffentlichen Repository die drei Build-Secrets setzen. Repositoryvariable `PUBLICATION_APPROVED=true` setzen. `ALLOW_INDEXING=false` beibehalten; `SITE_URL` und `BASE_PATH` können die zentrale Konfiguration überschreiben, sind für das Ziel nicht nötig.
+3. Ausschließlich die geprüften Websiteänderungen aus diesem Export in das bereits bestehende separate Website-Repository übernehmen. `git rev-parse --show-toplevel`, `git ls-files`, Commitumfang und Git-Metadaten vor Push kontrollieren. Für den Git-Autor eine geeignete GitHub-noreply-Adresse verwenden. Den Elternordner niemals hinzufügen; keine private Entwicklungshistorie oder fremde Projekte übernehmen.
+4. Die drei bereits gesetzten Build-Secrets erhalten und die Repositoryvariable `PUBLICATION_APPROVED=true` prüfen. `ALLOW_INDEXING=false` beibehalten; `SITE_URL` und `BASE_PATH` können die zentrale Konfiguration überschreiben, sind für das Ziel nicht nötig.
 5. Unter **Settings → Pages → Build and deployment → Source** `GitHub Actions` wählen. Kein Branch mit fertigem HTML wird erstellt; so landen die Betreiberwerte nicht in einer öffentlichen Build-Branch-Historie.
 6. **Actions → Reviewed website publication → Run workflow**, `confirmation=PUBLISH`. Es gibt keinen automatischen Push-Trigger. Der Workflow prüft Freigaben, Typen/Inhalte und Buildumfang, erzeugt `dist-pages` und lädt ausschließlich diesen statischen Ordner als Pages-Artefakt hoch. [Offizieller Pages-Workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
 7. Erst nach erfolgreichem Deployment die tatsächliche öffentliche Website mit gültigem HTTPS prüfen: DE/EN, alle Direktrouten, Navigation, mobile Ansichten, Wiki/Suche, Galerie, Bilder, 404, Impressum und Datenschutz. Die Indexierungssperre bleibt aktiv. Sie ist keine Zugangssperre.
@@ -32,7 +32,7 @@ Der englische Anwendungsbereich liegt unter `/hoodzombie/en/launcher/application
 
 ## Spätere Updates
 
-Inhalte unter `src/content`, Versionsdaten unter `src/config.ts` bearbeiten. Launcher 0.5.1 erst nach abgeschlossenem Hand-off als fertig markieren. `docs/CONTENT-EXCHANGE.md` erklärt den getrennten Review zukünftiger Launcherexporte.
+Inhalte unter `src/content`, Versionsdaten unter `src/config.ts` bearbeiten. Launcher 0.5.1 ist nach abgeschlossener Übergabe lokal fertig mit Client/Server 0.9.2 / migration.1; daraus folgen weder öffentliche Launcherdownloads noch Minecraft-Dienstfreigabe. Für zukünftige Versionen ist jeweils eine eigene abgeschlossene Übergabe erforderlich. `docs/CONTENT-EXCHANGE.md` erklärt die eingebundenen kanonischen Inhalte und den getrennten Review späterer Launcherexporte.
 
 Danach prüfen, neu bauen, einen neuen Quellkandidaten inventarisieren und ausschließlich geprüfte Änderungen in das Website-Repository übernehmen. Die drei persönlichen Build-Werte bleiben unverändert in Secrets. Den manuellen Workflow wie oben ausführen und die öffentliche Website erneut prüfen. Keine Abhängigkeiten, lokalen Belege, Backups oder `.env` committen.
 

@@ -24,7 +24,7 @@ test('language detection, manual persistence and translated deep links',async({p
 test('bilingual full-text wiki search, categories, empty state and reset',async({page,baseURL})=>{
   await page.goto(path(baseURL!,'de/wiki/'));const query=page.locator('#wiki-query');await query.fill('helicopter');await expect(page.locator('.wiki-card:visible')).not.toHaveCount(0);await expect(page.locator('.wiki-card:visible').filter({hasText:'Helikopter'})).not.toHaveCount(0);
   await query.fill('Kanister');await expect(page.locator('.wiki-card:visible')).not.toHaveCount(0);
-  await query.fill('xyzneverfoundabc');await expect(page.locator('[data-empty]')).toBeVisible();await page.locator('button[type=reset]').click();await expect(page.locator('.wiki-card:visible')).toHaveCount(25);
+  await query.fill('xyzneverfoundabc');await expect(page.locator('[data-empty]')).toBeVisible();await page.locator('button[type=reset]').click();await expect(page.locator('.wiki-card:visible')).toHaveCount(wikiArticles.length);
   await page.locator('[data-category=vehicles]').click();await expect(page.locator('.wiki-card:visible')).toHaveCount(wikiArticles.filter(a=>a.category==='vehicles').length);await page.reload();await expect(page.locator('[data-category=vehicles]')).toHaveAttribute('aria-pressed','true');
 });
 
@@ -60,3 +60,4 @@ test('representative pages meet WCAG A/AA automated checks',async({page,baseURL}
 test('designed 404 and no public download/login actions',async({page,baseURL})=>{
   const response=await page.goto(path(baseURL!,'missing-page/'));expect(response?.status()).toBe(404);await expect(page.locator('h1')).toContainText('Keine Spur');await page.goto(path(baseURL!,'en/launcher/'));expect(await page.locator('a[href$=".exe"],form[action*=login],input[type=password]').count()).toBe(0);
 });
+

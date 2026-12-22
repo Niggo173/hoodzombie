@@ -1,6 +1,6 @@
 {
   "websiteVersion": "1.0.1",
-  "createdAt": "2026-12-22T22:11:40.605Z",
+  "createdAt": "2026-12-22T22:38:52.454Z",
   "note": "Reviewed website-only source export. No Git history, credentials, parent projects, binaries or deployment included. Approved operator details are injected only at build time, outside repository history.",
   "metadataFiles": [
     "PUBLICATION-MANIFEST.json",
@@ -15,8 +15,8 @@
     },
     {
       "file": "README.md",
-      "bytes": 3626,
-      "sha256": "e83ca588fc805c44bee7515fb64b3dbb8175eb2b2c931e6eda5ba0f8547a27a8"
+      "bytes": 4280,
+      "sha256": "d84e40418c7db32ef2b46b504d1c98e09e70a7575cbf58f78ef3ba314f9f1796"
     },
     {
       "file": "package.json",
@@ -75,18 +75,18 @@
     },
     {
       "file": "docs/ARCHITECTURE.md",
-      "bytes": 5491,
-      "sha256": "d5a1ad6dd049fabb7edb31d719a5b2a81434ea5e3b6e4c33bbb0b5367f685aa1"
+      "bytes": 7089,
+      "sha256": "e92f706b92afe041fbf737f2f8d393c95582dce75d4c012d44cf7c02e9e670fe"
     },
     {
       "file": "docs/CONTENT.md",
-      "bytes": 5037,
-      "sha256": "49507cc1cb6e597222e42f68cdb508d4497aa0944a9db7465c81be9c5f611788"
+      "bytes": 7485,
+      "sha256": "3066705f8ee41e17432aa91b75a3843512160e3a599e6f6c2aae375ca0fe0ae6"
     },
     {
       "file": "docs/DEPLOYMENT.md",
-      "bytes": 5982,
-      "sha256": "f98ff03479ca2717bc425181ec2e23f6ba6fdf67cacbb0771bed137148ec127c"
+      "bytes": 6561,
+      "sha256": "a5863fa69fe380f3d7b49ec9495b3b0d7df0f6a9306e4e827f0d5a764d04fe47"
     },
     {
       "file": "docs/RIGHTS.md",
@@ -100,8 +100,8 @@
     },
     {
       "file": "docs/CONTENT-EXCHANGE.md",
-      "bytes": 3212,
-      "sha256": "3358b626964c6bc3b00a13d8170de54ed98b5414a4dae9446d78305dd6396b57"
+      "bytes": 6964,
+      "sha256": "dfe2fde1e8390ff6661f29a90040662dbd89815175465d818513f4ff32ce7dab"
     },
     {
       "file": "tools/workspace.mjs",
@@ -145,8 +145,8 @@
     },
     {
       "file": "tools/stage-launcher-content.mjs",
-      "bytes": 6693,
-      "sha256": "4117ef977c87bc45bea01cc9fe3922ac6d9e326aae73c63784443995947b6012"
+      "bytes": 6712,
+      "sha256": "1bb7c59b1468ac09d86aae59e3b6139bbc57da670c9670d201888590292637d4"
     },
     {
       "file": "tools/open-preview.mjs",
@@ -159,6 +159,11 @@
       "sha256": "6532507a7a9a11ec15d2c6a7d904817d26986e53e8ad0d1e219d421b0068e963"
     },
     {
+      "file": "src/components/ControlsReference.astro",
+      "bytes": 2518,
+      "sha256": "5dcc69bb0ec4da09cd5cef5100e816c3b94d08852384cb35ee0d4de1d63a8ede"
+    },
+    {
       "file": "src/components/Features.astro",
       "bytes": 4080,
       "sha256": "42d03367a15194e72e78781fb57e353f438cb56ee8c10248db4f5bbdd787923f"
@@ -169,9 +174,14 @@
       "sha256": "9cf681163af8864b078360b555e101593c795ec2ac7897579495a630137b83cd"
     },
     {
+      "file": "src/components/GameplayReference.astro",
+      "bytes": 7712,
+      "sha256": "ba8adbb4069ce720fe4a78e82a8958e252ba157bd36eae33bac4a49f6691a502"
+    },
+    {
       "file": "src/components/Home.astro",
-      "bytes": 8743,
-      "sha256": "b2b3ea4110194657ce93e51cd22e2c936574d614b7bca46d0de0c3facbf773ba"
+      "bytes": 8918,
+      "sha256": "50a47bb072cc8695a35697ae962a34ed80c74266050f6784369c117aa3246d5a"
     },
     {
       "file": "src/components/Icon.astro",
@@ -180,13 +190,13 @@
     },
     {
       "file": "src/components/Information.astro",
-      "bytes": 12871,
-      "sha256": "bcfaf5aaee15576573b79be0b15c50684a9314c95cb8773cf826011ca7b59280"
+      "bytes": 12990,
+      "sha256": "c4c8f0c34a4e13611de2b2282099b5991ed700de8f4f54c01aefdbc726150e7f"
     },
     {
       "file": "src/components/Launcher.astro",
-      "bytes": 8296,
-      "sha256": "3fa026dea0e70cf9fd1db238d1e832b7a69fdaca16ba32a0230c9b63657ea2ae"
+      "bytes": 7412,
+      "sha256": "f99c7518f3c35a4b19023b49cfed3a9f9e896ab5c12ec0b8074b4055f9b497ca"
     },
     {
       "file": "src/components/OperatorDetails.astro",
@@ -205,8 +215,8 @@
     },
     {
       "file": "src/components/Wiki.astro",
-      "bytes": 5469,
-      "sha256": "09dd3e63c0fe9758be24c6bf0ee97e4939330ac499cdcc2625586b79f6791a06"
+      "bytes": 6129,
+      "sha256": "e52875dc06c1f02f73d5508f1a2aeb888bff7ecf509eef3823678ded3535cc7d"
     },
     {
       "file": "src/components/Wordmark.astro",
@@ -215,13 +225,13 @@
     },
     {
       "file": "src/config.ts",
-      "bytes": 1634,
-      "sha256": "acd0a52e4611693c8610fe4abbe2031ca4c26f51afd470e8aa80948d1d0c6a08"
+      "bytes": 1645,
+      "sha256": "cac746ff3c93dd68108d573e82097260b3653bf322c24238af4a77b276c18a53"
     },
     {
       "file": "src/content/features.ts",
-      "bytes": 10026,
-      "sha256": "d39451f718ed7bae598e38328e9e416ea6f6ef25bfa3bebf6a8cad26bf12bf11"
+      "bytes": 10172,
+      "sha256": "e07755525fe13466c9d4f41d8bbacb6011285e100bca6035da36c13597e60589"
     },
     {
       "file": "src/content/gallery.ts",
@@ -229,14 +239,24 @@
       "sha256": "aaf3a8199d056fb809b332ad38bee51a30cfa62296af5384532f05086de8740b"
     },
     {
+      "file": "src/content/imported/gameplay-0.9.2-reference.json",
+      "bytes": 122258,
+      "sha256": "328fb85acdf8e835972165867e2e8198a01a1b5ac3bafd4ec9d5e6d2ab862be7"
+    },
+    {
+      "file": "src/content/imported/gameplay-0.9.2-v2.json",
+      "bytes": 137516,
+      "sha256": "3d3960bab2ce85565067b6460f48caf1e73837487bf87c5a81fbabb8b61549dd"
+    },
+    {
       "file": "src/content/information.ts",
-      "bytes": 29377,
-      "sha256": "c8174a567eb262316ecb95201fa372dd99c4f76bc351b3a17bfee2e734e85c24"
+      "bytes": 30235,
+      "sha256": "164b412f2fe8935831fb0bd68eba906f2fc44a86e2fc5e2e22cda47c4e82e576"
     },
     {
       "file": "src/content/project.ts",
-      "bytes": 72455,
-      "sha256": "8256e895ce9252146991330ce72411fff400cd12d199ab24fb8c6112158e9a1c"
+      "bytes": 79504,
+      "sha256": "7d2902ad31ca397fdc072b05a89776644f4101cd91bc5abdf9ae3932f16ebd53"
     },
     {
       "file": "src/content/types.ts",
@@ -245,8 +265,8 @@
     },
     {
       "file": "src/content/wiki.ts",
-      "bytes": 93952,
-      "sha256": "c172d89e4fac8e8af2c309431fd73d77882063cc30c0bc0dfde494484fb7cc9e"
+      "bytes": 111129,
+      "sha256": "f500b6c8b725aaf89a83bce6a363ceb7effe28270b211910b8c763d21e9c0286"
     },
     {
       "file": "src/i18n.ts",
@@ -375,13 +395,18 @@
     },
     {
       "file": "tests/browser/content-101.spec.ts",
-      "bytes": 3088,
-      "sha256": "0c2842af084b933ea8d208ceb02aa8b77d13150873bc09179af6640d30ec48b2"
+      "bytes": 3033,
+      "sha256": "4258d7fcf64ea16cc677655c18fc9f6fe58a46bc9445855c1ebcf0fc3950fc8a"
     },
     {
       "file": "tests/browser/extra.spec.ts",
       "bytes": 2245,
       "sha256": "2868755688e2f8529550e1a0341fca3872f90aa0c2e2a2041860f34901ab424d"
+    },
+    {
+      "file": "tests/browser/launcher-051.spec.ts",
+      "bytes": 3135,
+      "sha256": "ef0649b8a735c1e6f1f5d351accbb2f2e01fc021902a5e068b3c394471645310"
     },
     {
       "file": "tests/browser/publication.spec.ts",
@@ -390,13 +415,13 @@
     },
     {
       "file": "tests/browser/website.spec.ts",
-      "bytes": 8502,
-      "sha256": "4cad014f66f5ca5c099ab2cab42631955c1b2a3817ee78b03d1dc77aa2ec3e88"
+      "bytes": 8521,
+      "sha256": "a6fdb56579e11d5398de640d2b08229737ee0fc8c5dfe55f8bc5dbf856c5861e"
     },
     {
       "file": "tests/content.test.mjs",
-      "bytes": 1878,
-      "sha256": "fb55f636ab5a999eeeb755e0b2bf8ddbca91b0954752dce76f798a012ae2d14c"
+      "bytes": 2022,
+      "sha256": "6ab34a2e8a90fd7b41a14432470f5f9f684433f317d477b87e7fa0d610736353"
     },
     {
       "file": "tests/import.test.mjs",
@@ -404,9 +429,14 @@
       "sha256": "642b36fee292b5508f1cbc57e61a739b4da900f4afef175f6e32ad3f4604e943"
     },
     {
+      "file": "tests/launcher-051.test.mjs",
+      "bytes": 2416,
+      "sha256": "4c3d07338a82ded52067f11c6b479f7a9155421d069c5adb0fa158b24e412549"
+    },
+    {
       "file": "tests/launcher-content.test.mjs",
-      "bytes": 2504,
-      "sha256": "3e161038d1b2dda3b81e25bad48eae33eab0c9294138582dd8ceb4df1c033943"
+      "bytes": 2564,
+      "sha256": "95e262f0f468f126ec5748b0f446f34080a66c7403e4893bbacdbc9f458f3a42"
     },
     {
       "file": "tests/operator.test.mjs",

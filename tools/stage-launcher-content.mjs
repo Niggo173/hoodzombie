@@ -27,7 +27,7 @@ export function reviewLauncherContent(data,{now=Date.now()}={}){
   for(const item of data.items){
     if(!['news','development','gameplayPatchnotes','launcherPatchnotes','maintenance','versionNotice'].includes(item.kind)||!['draft','approved','published'].includes(item.status)||!['public','unlisted','hidden'].includes(item.visibility))fail('items: invalid classification');
     string(item.category,100,'item.category');timestamp(item.publishedAt,'item.publishedAt');if(item.version!==undefined)string(item.version,100,'item.version');
-    if(item.image!==undefined)fail('images need separate local asset review; no imported remote images');
+    if(item.image!==undefined&&item.image!==null)fail('images need separate local asset review; no imported remote images');
   }
   list(data.wiki,100,['id','status','title','body'],[],{title:256,body:50000},'wiki');for(const entry of data.wiki)if(!['available','planned'].includes(entry.status))fail('wiki: invalid status');
   list(data.guideSteps,100,['id','title','body'],[],{title:256,body:50000},'guideSteps');

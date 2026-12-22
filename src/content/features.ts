@@ -123,8 +123,8 @@ export const features: Feature[] = [
       "en": "Shared research opens new possibilities. Salvaged components become the next steps for your settlement."
     },
     "detail": {
-      "de": "Die 22 aktiven Forschungen gehören dem Clan und bleiben nach Ausrüstungs- oder Fahrzeugverlust erhalten. Eine Freischaltung liefert keinen Gegenstand: Jeder spätere Kauf wird getrennt bezahlt. Auch ein Ein-Personen-Clan kann fortschreiten. Preise sind unveränderte vorläufige Testwerte, keine Langzeit-Balancezusage.",
-      "en": "The 22 active research technologies belong to the clan and survive equipment or vehicle loss. An unlock does not deliver an item: every later purchase is paid separately. A one-person clan can also progress. Prices are unchanged provisional test values, not a long-term balance promise."
+      "de": "Acht Siedlungsstufen, 38 Technologien mit 22 aktiven und 16 geplanten oder gesperrten Einträgen sowie 77 Katalogangebote strukturieren den Fortschritt. Forschung wird aus der Clan-Kasse bezahlt und liefert keinen Gegenstand. Persönlicher Kauf, gebundener Vertrag und tatsächliche Ausgabe bleiben getrennt. Preise sind vorläufige Testwerte.",
+      "en": "Eight settlement levels, 38 technologies with 22 active and 16 planned or locked entries, and 77 catalog offers structure progression. Research is paid from the clan treasury and does not deliver an item. Personal purchase, a bound contract and actual delivery remain separate. Prices are provisional test values."
     }
   },
   {
@@ -159,8 +159,8 @@ export const features: Feature[] = [
       "en": "Five backpack sizes expand your storage. Their contents remain a real part of what you risk."
     },
     "detail": {
-      "de": "In 0.9.2 gibt es 9 bis 45 Plätze, eine einfache Tasche ohne Clan und größere forschungsgebundene Varianten. B öffnet deinen eigenen physischen Rucksack. Beim endgültigen Tod liegt er mit Inhalt in der plünderbaren Spielerleiche. Upgrades, verschachtelte Taschen und Fernzugriff sind gesperrt.",
-      "en": "0.9.2 includes 9 to 45 slots, a basic bag without a clan requirement and larger research-gated versions. B opens your own physical backpack. On final death it goes into the lootable player corpse with its contents. Upgrades, nested bags and remote access are disabled."
+      "de": "9/18/27/36/45 Plätze kosten derzeit 15/35/80/160/300 persönliche Marken. Größere Taschen brauchen die passende Clanforschung und Stufe. B öffnet deinen physischen Rucksack; bei endgültigem Tod ist er samt Inhalt über die Leiche plünderbar. Alle Varianten haben null Upgradeplätze; nur Umfärben derselben Tasche bleibt als Rezept erlaubt.",
+      "en": "9/18/27/36/45 slots currently cost 15/35/80/160/300 personal tokens. Larger bags require the matching clan research and level. B opens your physical backpack; on final death it can be looted with its contents from the corpse. Every version has zero upgrade slots; only dyeing the same bag remains a permitted recipe."
     }
   }
 ];
